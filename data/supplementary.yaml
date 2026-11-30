@@ -2230,3 +2230,57 @@
     official_url: https://arxiv.org/abs/2611.31613
     paper_url: https://arxiv.org/abs/2611.31613
     arxiv_id: '2611.31613'
+
+- work_id: w-a73c925b93a5
+  title: Using AI Predictions to Augment Rather Than Replace Surveys
+  authors:
+  - Lai Wei
+  - Yifei Zhu
+  venue: arXiv
+  venue_group: other
+  year: 2026
+  track: other
+  publication_status: preprint
+  official_url: https://arxiv.org/abs/2611.06743
+  paper_url: https://arxiv.org/abs/2611.06743
+  doi: null
+  arxiv_id: '2611.06743'
+  openreview_id: null
+  topics:
+  - stats-inference
+  - simulation
+  - synthetic-data
+  summary_zh: 将调查数据与大规模辅助信息结合，用预测辅助推断评价AI预测能否提高总体均值估计效率，而不是直接用合成回答替代调查。作者比较监督预测器和LLM代理，报告后者也有较小的正向效率收益。
+  llm_role_zh: 预测调查回答作为辅助变量，与真实调查和外部总体信息共同支持估计；不是研究采用LLM的现实因果效果。
+  method_zh: 在GSS与NHIS结果上使用PPI，并以ACS作辅助文件，区分预测表现与下游均值估计效率。
+  evidence_basis: official-abstract
+  evidence_locator: Official arXiv metadata and abstract;two orderedauthors,firstsubmission2026-11-04,v1. No formalvenue
+    inferred.
+  scope_decision: supplement
+  decision_reason_zh: 直接检验LLM代理的统计推断价值及调查增强边界；仅核验预印本，列补充而非正式顶会顶刊主目录。
+  limitations_zh: 仅读摘要与书目，未审计抽样权重、跨调查变量对应、覆盖条件或实验。受测均值估计收益不能推广为调查可被替代、因果识别成立或所有人群均有效；未核验正式录用、代码或复现实验。
+  verified_on: '2026-11-30'
+  discovered_via:
+  - web
+  source_urls:
+  - https://arxiv.org/abs/2611.06743
+  code_url: null
+  verification_status: needs-official-verification
+  fulltext_status: abstract-only
+  estimand_zh: 受测社会调查结果的总体均值；完整抽样与目标总体定义待正文核验。
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets:
+  - General Social Survey
+  - National Health Interview Survey
+  - American Community Survey
+  publication_dates:
+    first_preprint: '2026-11-04'
+  publication_records:
+  - venue: arXiv
+    year: 2026
+    track: other
+    publication_status: preprint
+    official_url: https://arxiv.org/abs/2611.06743
+    paper_url: https://arxiv.org/abs/2611.06743
+    arxiv_id: '2611.06743'
