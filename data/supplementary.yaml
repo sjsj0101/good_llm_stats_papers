@@ -2284,3 +2284,57 @@
     official_url: https://arxiv.org/abs/2611.06743
     paper_url: https://arxiv.org/abs/2611.06743
     arxiv_id: '2611.06743'
+
+- work_id: w-a8b038154e38
+  title: Necessary for What? Auditing Demographic Disclosure to LLM Synthetic Respondents
+  authors:
+  - Aspen Wang
+  - Yen Yu Shan
+  - Lun-Wei Ku
+  venue: arXiv
+  venue_group: other
+  year: 2026
+  track: other
+  publication_status: preprint
+  official_url: https://arxiv.org/abs/2611.20606
+  paper_url: https://arxiv.org/abs/2611.20606
+  doi: null
+  arxiv_id: '2611.20606'
+  openreview_id: null
+  topics:
+  - simulation
+  - synthetic-data
+  - marketing-behavior
+  summary_zh: 通过替换受访者画像来源、归属和字段数量，分别审计个人回答预测、总体估计和群体比较。作者发现人口属性对不同用途的帮助不同，群体差异的复现仍可能主要依赖提示中的群体标签，不能据此认定个人代理可信。
+  llm_role_zh: 作为合成受访者，在真实调查和同信息统计模型参照下评价输入画像的必要性与推断偏差。
+  method_zh: 在两项美国调查中比较不同画像配置和多种LLM，区分个人预测、分布估计、群体差异及数据最小化目的。
+  evidence_basis: abstract-and-project-readme
+  evidence_locator: Official arXiv v1 metadata,threeorderedauthors and2026-11-16 firstsubmission;abstract only,no
+    formal acceptance inferred. ArXiv Comments links authorcode;GitHubREADME confirms samepaper/authors and separate
+    data access;code not run.
+  scope_decision: supplement
+  decision_reason_zh: 直接研究合成受访者的验证对象、群体推断与人口属性输入边界；仅核验预印本，列补充，不进入正式venue主目录。
+  limitations_zh: 仅读摘要与元数据，未审计画像干预设计、变量匹配、统计基线或实验。受测群体差异并不构成普遍代表性或公平保证，统计模型参照亦非无误差金标准；未核验正式录用或复现；作者代码链接已确认、未执行，README说明不随代码分发调查数据，部分数据需另行授权。数据最小化讨论不作法律合规建议。
+  verified_on: '2026-12-01'
+  discovered_via:
+  - web
+  source_urls:
+  - https://arxiv.org/abs/2611.20606
+  - https://github.com/aspenywang/necessary-for-what
+  code_url: https://github.com/aspenywang/necessary-for-what
+  verification_status: needs-official-verification
+  fulltext_status: abstract-only
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    first_preprint: '2026-11-16'
+  publication_records:
+  - venue: arXiv
+    year: 2026
+    track: other
+    publication_status: preprint
+    official_url: https://arxiv.org/abs/2611.20606
+    paper_url: https://arxiv.org/abs/2611.20606
+    arxiv_id: '2611.20606'

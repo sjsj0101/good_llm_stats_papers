@@ -50,6 +50,7 @@
 | 2026 · SSRN · 预印本 | [Completions, Not Convictions: Can LLM Outputs Proxy for Human Expectations?](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7265538) | 对照预测市场、分析师预测和家庭调查，检验LLM生成预期能否替代人类测量。作者报告替代会扭曲部分群体差异与下游回归结论，真人验证数据可减小部分估计偏差。 |
 | 2026 · arXiv · 预印本 | [Training decision models for simulating human respondents](https://arxiv.org/abs/2611.31613) | 用历史个体选择数据训练决策模型，再在未参与训练的研究中评估合成受访者对下游偏好与处理效应的恢复。作者报告跨研究训练能降低部分任务误差，但更低的选择预测损失不必然带来更准确的效应估计。 |
 | 2026 · arXiv · 预印本 | [Using AI Predictions to Augment Rather Than Replace Surveys](https://arxiv.org/abs/2611.06743) | 将调查数据与大规模辅助信息结合，用预测辅助推断评价AI预测能否提高总体均值估计效率，而不是直接用合成回答替代调查。作者比较监督预测器和LLM代理，报告后者也有较小的正向效率收益。 |
+| 2026 · arXiv · 预印本 | [Necessary for What? Auditing Demographic Disclosure to LLM Synthetic Respondents](https://arxiv.org/abs/2611.20606) | 通过替换受访者画像来源、归属和字段数量，分别审计个人回答预测、总体估计和群体比较。作者发现人口属性对不同用途的帮助不同，群体差异的复现仍可能主要依赖提示中的群体标签，不能据此认定个人代理可信。 |
 
 ## 范围与证据
 
@@ -95,3 +96,4 @@
 - **Completions, Not Convictions: Can LLM Outputs Proxy for Human Expectations?**（preprint）：直接验证LLM生成预期的测量有效性和下游推断偏差，符合合成调查与行为模拟研究范围；当前仅核实工作论文，列为重点补充，不计主目录。
 - **Training decision models for simulating human respondents**（preprint）：直接研究市场调查与联合分析中合成受访者训练和下游估计有效性；仅核验预印本，列补充，不扩大主目录venue。
 - **Using AI Predictions to Augment Rather Than Replace Surveys**（preprint）：直接检验LLM代理的统计推断价值及调查增强边界；仅核验预印本，列补充而非正式顶会顶刊主目录。
+- **Necessary for What? Auditing Demographic Disclosure to LLM Synthetic Respondents**（preprint）：直接研究合成受访者的验证对象、群体推断与人口属性输入边界；仅核验预印本，列补充，不进入正式venue主目录。
