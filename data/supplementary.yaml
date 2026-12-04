@@ -2338,3 +2338,161 @@
     official_url: https://arxiv.org/abs/2611.20606
     paper_url: https://arxiv.org/abs/2611.20606
     arxiv_id: '2611.20606'
+- work_id: w-c7b25e63a9a3
+  title: 'Answering the persona, not the person: Over-determination in the construction of synthetic respondents'
+  authors:
+  - Konrad Suchecki
+  - Laurent Florès
+  venue: arXiv
+  venue_group: other
+  year: 2026
+  track: other
+  publication_status: preprint
+  official_url: https://arxiv.org/abs/2611.27449
+  paper_url: https://arxiv.org/abs/2611.27449
+  doi: null
+  arxiv_id: '2611.27449'
+  openreview_id: null
+  topics:
+  - simulation
+  - synthetic-data
+  summary_zh: 把合成受访者与提供画像的真实个人逐一匹配，作者发现模型回答更接近该画像的典型反应，却较少保留个体差异。聚合结果相似不足以验证个人数字孪生，还需检查条件变异和回答结构。
+  llm_role_zh: 根据真实调查画像生成回答，并比较画像线索、群体平均与个人反应之间的关系。
+  method_zh: 以欧洲社会调查为基准，比较两种LLM的画像预测性、有效维度与重复生成差异。
+  evidence_basis: abstract-and-selected-introduction
+  evidence_locator: 'Official arXiv metadata confirms v1 submitted 2026-11-20. PDF page 1 resolves reversed name
+    display on the abstract page: Konrad Suchecki and Laurent Florès. Content read: abstract and selected introduction
+    only.'
+  scope_decision: supplement
+  decision_reason_zh: 直接讨论合成调查的验证对象与个体异质性；仅确认预印本，列入补充。
+  limitations_zh: 只读摘要、PDF首页与引言选段，未核验完整估计、稳健性或代码，未复现。模型行为的解释不等于内部机制或因果证明；未确认正式录用。
+  verified_on: '2026-12-04'
+  discovered_via:
+  - web
+  source_urls:
+  - https://arxiv.org/abs/2611.27449
+  - https://arxiv.org/pdf/2611.27449
+  code_url: null
+  verification_status: needs-official-verification
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    first_preprint: '2026-11-20'
+  publication_records:
+  - venue: arXiv
+    year: 2026
+    track: other
+    publication_status: preprint
+    doi: null
+    official_url: https://arxiv.org/abs/2611.27449
+    paper_url: https://arxiv.org/abs/2611.27449
+    arxiv_id: '2611.27449'
+- work_id: w-7e110f3b506a
+  title: Using AI to Simulate the Behaviour of European Populations
+  authors:
+  - Umair Mehmood Imam
+  venue: arXiv
+  venue_group: other
+  year: 2026
+  track: other
+  publication_status: preprint
+  official_url: https://arxiv.org/abs/2611.33503
+  paper_url: https://arxiv.org/abs/2611.33503
+  doi: null
+  arxiv_id: '2611.33503'
+  openreview_id: null
+  topics:
+  - simulation
+  - synthetic-data
+  summary_zh: 用公开群体回答分布微调语言模型，预测各群体相对参考分布的偏离，无须用个人访谈或个体记录训练。作者报告同类调查上的改进，同时指出新问题仍有泛化差距。
+  llm_role_zh: 学习人口群体的回答分布，作为群体行为模拟组件。
+  method_zh: 比较群体分布微调模型、人口统计基线和前沿模型，并提出与交通模拟结合的后续可检验预测。
+  evidence_basis: official-abstract
+  evidence_locator: Official arXiv v1 metadata, sole author and abstract; first submission 2026-11-24. No formal
+    acceptance established.
+  scope_decision: supplement
+  decision_reason_zh: 直接涉及群体模拟与统计基线验证；尚为预印本，列补充。
+  limitations_zh: 仅核验官方摘要与元数据，未读完整方法或复现。多数留出问题仍来自训练所见调查系列，不能等同跨情境泛化；交通关闭情境是待未来评分的预测，不是已验证政策效果。
+  verified_on: '2026-12-04'
+  discovered_via:
+  - web
+  source_urls:
+  - https://arxiv.org/abs/2611.33503
+  code_url: null
+  verification_status: needs-official-verification
+  fulltext_status: abstract-only
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    first_preprint: '2026-11-24'
+  publication_records:
+  - venue: arXiv
+    year: 2026
+    track: other
+    publication_status: preprint
+    doi: null
+    official_url: https://arxiv.org/abs/2611.33503
+    paper_url: https://arxiv.org/abs/2611.33503
+    arxiv_id: '2611.33503'
+- work_id: w-c5dff0a8e6d9
+  title: Artificial intelligence and the future of public opinion research
+  authors:
+  - D. Sunshine Hillygus
+  - David M. Rothschild
+  - Joshua D. Clinton
+  - Soubhik Barari
+  - Trent D. Buskirk
+  - Frauke Kreuter
+  - Jenny Marlar
+  - Steve Rathje
+  - Aaron Shaw
+  venue: Nature
+  venue_group: other
+  year: 2026
+  track: other
+  publication_status: published
+  official_url: https://www.nature.com/articles/s41586-026-11396-5
+  paper_url: https://www.nature.com/articles/s41586-026-11396-5
+  doi: 10.1038/s41586-026-11396-5
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - simulation
+  - synthetic-data
+  summary_zh: 区分生成式AI在调查设计、实施、分析和合成受访者中的角色，讨论何时可能支持或损害民意测量。文章主张按具体用途评价风险，并通过方法披露支持外部判断。
+  llm_role_zh: 作为调查流程中的设计、执行、分析工具以及合成回答来源。
+  method_zh: Perspective按调查工作环节组织方法机会、风险与透明度要求，不是新的统计估计器或效果实验。
+  evidence_basis: official-abstract
+  evidence_locator: 'Fresh publisher HTML GET 200 confirms nine ordered authors, Perspective, DOI and online publication
+    2026-12-02. Content: abstract only; browser reader failed, direct official HTML succeeded.'
+  scope_decision: supplement
+  decision_reason_zh: 与合成调查有效性和民意测量直接相关；正式发表的Perspective按贡献类型列补充，不计入主目录研究。
+  limitations_zh: 仅读官方摘要和书目信息，未通读正文或复现。透明度与披露是作者的方法建议，不是已实证证明可以消除偏差的保证。
+  verified_on: '2026-12-04'
+  discovered_via:
+  - web
+  source_urls:
+  - https://www.nature.com/articles/s41586-026-11396-5
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: abstract-only
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    online_first: '2026-12-02'
+  publication_records:
+  - venue: Nature
+    year: 2026
+    track: other
+    publication_status: published
+    doi: 10.1038/s41586-026-11396-5
+    official_url: https://www.nature.com/articles/s41586-026-11396-5
+    paper_url: https://www.nature.com/articles/s41586-026-11396-5
+  publication_type: perspective

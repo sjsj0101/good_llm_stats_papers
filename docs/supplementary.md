@@ -51,6 +51,9 @@
 | 2026 · arXiv · 预印本 | [Training decision models for simulating human respondents](https://arxiv.org/abs/2611.31613) | 用历史个体选择数据训练决策模型，再在未参与训练的研究中评估合成受访者对下游偏好与处理效应的恢复。作者报告跨研究训练能降低部分任务误差，但更低的选择预测损失不必然带来更准确的效应估计。 |
 | 2026 · arXiv · 预印本 | [Using AI Predictions to Augment Rather Than Replace Surveys](https://arxiv.org/abs/2611.06743) | 将调查数据与大规模辅助信息结合，用预测辅助推断评价AI预测能否提高总体均值估计效率，而不是直接用合成回答替代调查。作者比较监督预测器和LLM代理，报告后者也有较小的正向效率收益。 |
 | 2026 · arXiv · 预印本 | [Necessary for What? Auditing Demographic Disclosure to LLM Synthetic Respondents](https://arxiv.org/abs/2611.20606) | 通过替换受访者画像来源、归属和字段数量，分别审计个人回答预测、总体估计和群体比较。作者发现人口属性对不同用途的帮助不同，群体差异的复现仍可能主要依赖提示中的群体标签，不能据此认定个人代理可信。 |
+| 2026 · arXiv · 预印本 | [Answering the persona, not the person: Over-determination in the construction of synthetic respondents](https://arxiv.org/abs/2611.27449) | 把合成受访者与提供画像的真实个人逐一匹配，作者发现模型回答更接近该画像的典型反应，却较少保留个体差异。聚合结果相似不足以验证个人数字孪生，还需检查条件变异和回答结构。 |
+| 2026 · arXiv · 预印本 | [Using AI to Simulate the Behaviour of European Populations](https://arxiv.org/abs/2611.33503) | 用公开群体回答分布微调语言模型，预测各群体相对参考分布的偏离，无须用个人访谈或个体记录训练。作者报告同类调查上的改进，同时指出新问题仍有泛化差距。 |
+| 2026 · Nature | [Artificial intelligence and the future of public opinion research](https://www.nature.com/articles/s41586-026-11396-5) | 区分生成式AI在调查设计、实施、分析和合成受访者中的角色，讨论何时可能支持或损害民意测量。文章主张按具体用途评价风险，并通过方法披露支持外部判断。 |
 
 ## 范围与证据
 
@@ -97,3 +100,6 @@
 - **Training decision models for simulating human respondents**（preprint）：直接研究市场调查与联合分析中合成受访者训练和下游估计有效性；仅核验预印本，列补充，不扩大主目录venue。
 - **Using AI Predictions to Augment Rather Than Replace Surveys**（preprint）：直接检验LLM代理的统计推断价值及调查增强边界；仅核验预印本，列补充而非正式顶会顶刊主目录。
 - **Necessary for What? Auditing Demographic Disclosure to LLM Synthetic Respondents**（preprint）：直接研究合成受访者的验证对象、群体推断与人口属性输入边界；仅核验预印本，列补充，不进入正式venue主目录。
+- **Answering the persona, not the person: Over-determination in the construction of synthetic respondents**（preprint）：直接讨论合成调查的验证对象与个体异质性；仅确认预印本，列入补充。
+- **Using AI to Simulate the Behaviour of European Populations**（preprint）：直接涉及群体模拟与统计基线验证；尚为预印本，列补充。
+- **Artificial intelligence and the future of public opinion research**（published）：与合成调查有效性和民意测量直接相关；正式发表的Perspective按贡献类型列补充，不计入主目录研究。
