@@ -2496,3 +2496,60 @@
     official_url: https://www.nature.com/articles/s41586-026-11396-5
     paper_url: https://www.nature.com/articles/s41586-026-11396-5
   publication_type: perspective
+- work_id: w-e38230c7804d
+  title: Active Multiple-Prediction-Powered Inference
+  authors:
+  - Nicholas Brawand
+  - Nima Leclerc
+  - Anhthy Ngo
+  - Matthew Peterson
+  - Sriram Vishwanath
+  - Laith Alhussein
+  - Ben Wellner
+  venue: arXiv
+  venue_group: other
+  year: 2026
+  track: other
+  publication_status: preprint
+  official_url: https://arxiv.org/abs/2605.08429
+  paper_url: https://arxiv.org/abs/2605.08429
+  doi: null
+  arxiv_id: '2605.08429'
+  openreview_id: null
+  topics:
+  - stats-inference
+  - uncertainty
+  summary_zh: 在统一预算下，联合选择每个样本调用的预测器、真实标签抽样和预测组合权重，以提高总体参数估计效率。作者在包含不同成本LLM评审器的模拟监测任务中展示用途；收益依赖成本、误差结构和标签预算。
+  llm_role_zh: 作为成本与误差特征不同的辅助一致性评审器，用于预测辅助统计推断。
+  method_zh: 主动多预测器推断：按样本路由预测器子集、依残差不确定性分配标签并加权组合；阅读v2的摘要与临床一致性模拟实验选段。
+  evidence_basis: abstract-and-selected-experiment
+  evidence_locator: Official arXiv v2 metadata and abstract; first submission2026-05-08, revision2026-11-27. Selected
+    HTML clinical-consistency experiment confirms GPT-OSS-generated summaries and Nemotron predictors; labels encode
+    synthetic record perturbations, not expert clinical judgments.
+  scope_decision: supplement
+  decision_reason_zh: 直接研究多LLM预测与有限标签下的统计推断；仅核验预印本，列补充，不计入正式venue主目录。
+  limitations_zh: 只读摘要、引言相关段落与半合成监测实验选段，未通读证明、复现或执行模型。临床示例的标签表示记录是否被人为扰动，不是人工确认的临床正确性，也不构成医疗使用建议。v2明确把全局最优表述改为条件最优；未独立验证相应条件或渐近保证。
+  verified_on: '2026-12-05'
+  discovered_via:
+  - web
+  source_urls:
+  - https://arxiv.org/abs/2605.08429
+  - https://arxiv.org/html/2605.08429v2
+  code_url: null
+  verification_status: needs-official-verification
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    first_preprint: '2026-05-08'
+    latest_revision: '2026-11-27'
+  publication_records:
+  - venue: arXiv
+    year: 2026
+    track: other
+    publication_status: preprint
+    official_url: https://arxiv.org/abs/2605.08429
+    paper_url: https://arxiv.org/abs/2605.08429
+    arxiv_id: '2605.08429'

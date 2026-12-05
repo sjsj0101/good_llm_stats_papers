@@ -54,6 +54,7 @@
 | 2026 · arXiv · 预印本 | [Answering the persona, not the person: Over-determination in the construction of synthetic respondents](https://arxiv.org/abs/2611.27449) | 把合成受访者与提供画像的真实个人逐一匹配，作者发现模型回答更接近该画像的典型反应，却较少保留个体差异。聚合结果相似不足以验证个人数字孪生，还需检查条件变异和回答结构。 |
 | 2026 · arXiv · 预印本 | [Using AI to Simulate the Behaviour of European Populations](https://arxiv.org/abs/2611.33503) | 用公开群体回答分布微调语言模型，预测各群体相对参考分布的偏离，无须用个人访谈或个体记录训练。作者报告同类调查上的改进，同时指出新问题仍有泛化差距。 |
 | 2026 · Nature | [Artificial intelligence and the future of public opinion research](https://www.nature.com/articles/s41586-026-11396-5) | 区分生成式AI在调查设计、实施、分析和合成受访者中的角色，讨论何时可能支持或损害民意测量。文章主张按具体用途评价风险，并通过方法披露支持外部判断。 |
+| 2026 · arXiv · 预印本 | [Active Multiple-Prediction-Powered Inference](https://arxiv.org/abs/2605.08429) | 在统一预算下，联合选择每个样本调用的预测器、真实标签抽样和预测组合权重，以提高总体参数估计效率。作者在包含不同成本LLM评审器的模拟监测任务中展示用途；收益依赖成本、误差结构和标签预算。 |
 
 ## 范围与证据
 
@@ -103,3 +104,4 @@
 - **Answering the persona, not the person: Over-determination in the construction of synthetic respondents**（preprint）：直接讨论合成调查的验证对象与个体异质性；仅确认预印本，列入补充。
 - **Using AI to Simulate the Behaviour of European Populations**（preprint）：直接涉及群体模拟与统计基线验证；尚为预印本，列补充。
 - **Artificial intelligence and the future of public opinion research**（published）：与合成调查有效性和民意测量直接相关；正式发表的Perspective按贡献类型列补充，不计入主目录研究。
+- **Active Multiple-Prediction-Powered Inference**（preprint）：直接研究多LLM预测与有限标签下的统计推断；仅核验预印本，列补充，不计入正式venue主目录。
