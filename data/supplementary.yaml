@@ -2553,3 +2553,61 @@
     official_url: https://arxiv.org/abs/2605.08429
     paper_url: https://arxiv.org/abs/2605.08429
     arxiv_id: '2605.08429'
+- work_id: w-7f021ec70564
+  title: 'RankCert: Certifying Close Comparisons in AI Leaderboards with FDR-Controlled Deployment Decisions'
+  authors:
+  - Zhengtao Yao
+  - Hongbo Zhang
+  - Liuyang Song
+  - Haoyang Yao
+  - Rong Fu
+  - Jingyu Sun
+  - Chenhao Wei
+  - Lingyu Jiang
+  - Guang Yang
+  - Siheng Wang
+  venue: arXiv
+  venue_group: other
+  year: 2026
+  track: other
+  publication_status: preprint
+  official_url: https://arxiv.org/abs/2612.04061
+  paper_url: https://arxiv.org/abs/2612.04061
+  doi: null
+  arxiv_id: '2612.04061'
+  openreview_id: null
+  topics:
+  - stats-inference
+  - uncertainty
+  summary_zh: 把评审误差、污染预算和有限样本不确定性传递到模型比较区间、部分排序及部署筛选。作者在代码、指令遵循和LLM评审榜单中展示何时可以作出判断，何时应保留未决。
+  llm_role_zh: LLM既是被比较的系统，也可作为带误差的评审器；目标是排行榜比较与筛选的统计有效性。
+  method_zh: 以显式误差界修正分数，再构造区间和基于e值的多重筛选；肯定性准入与否定性判断依赖的条件不同。
+  evidence_basis: abstract-and-selected-experiment
+  evidence_locator: Official arXiv v1 metadata and abstract; selected HTML claim taxonomy, audit-bound discussion
+    and Arena-Hard evaluation. First submission 2026-12-02; no formal acceptance verified.
+  scope_decision: supplement
+  decision_reason_zh: 直接研究LLM评测中的统计不确定性与多重决策；目前仅核验预印本身份，列补充。
+  limitations_zh: 只读摘要及方法、实验选段，未审计证明或复现。肯定性认证需要有效的审计与污染上界及相应依赖条件；不依赖审计上界的否定性结论仍有分数上限等条件。评审器相对一致不等于绝对真值，也不证明系统部署安全。
+  verified_on: '2026-12-06'
+  discovered_via:
+  - web
+  source_urls:
+  - https://arxiv.org/abs/2612.04061
+  - https://arxiv.org/html/2612.04061v1
+  code_url: null
+  verification_status: needs-official-verification
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    first_preprint: '2026-12-02'
+  publication_records:
+  - venue: arXiv
+    year: 2026
+    track: other
+    publication_status: preprint
+    official_url: https://arxiv.org/abs/2612.04061
+    paper_url: https://arxiv.org/abs/2612.04061
+    arxiv_id: '2612.04061'
