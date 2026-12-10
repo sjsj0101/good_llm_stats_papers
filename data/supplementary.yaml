@@ -2611,3 +2611,55 @@
     official_url: https://arxiv.org/abs/2612.04061
     paper_url: https://arxiv.org/abs/2612.04061
     arxiv_id: '2612.04061'
+- work_id: w-b2bed12e307e
+  title: 'LLM-Generated Social-Desirability Ratings for Forced-Choice Questionnaire Construction: A Preregistered Downstream Validation'
+  authors:
+  - Yui Furukawa
+  - Kyosuke Bunji
+  - Kensuke Okada
+  venue: AACL-IJCNLP
+  venue_group: cs-conference
+  year: 2026
+  track: main
+  publication_status: published
+  official_url: https://aclanthology.org/2026.aacl-long.179/
+  paper_url: https://aclanthology.org/2026.aacl-long.179/
+  doi: 10.18653/2026.aacl-long.179
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - synthetic-data
+  - uncertainty
+  summary_zh: 把LLM给题项的社会赞许性评分输入强迫选择问卷构建流程，再比较人类作答后的潜在特质估计。作者发现评分对应较强，但题项配对并不完全一致，说明需要逐层验证最终测量结果。
+  llm_role_zh: 为人类问卷题项生成社会赞许性评分，替代部分构建输入；不是模拟受访者的人格回答。
+  method_zh: 预注册三阶段验证：评分一致性、约束优化得到的量表设计、真实人类作答后的Thurstonian IRT潜在特质估计。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: Official ACL Anthology long-paper proceedings, pp.3991–4020, November 2026; selected PDF introduction, methods and sections5–7. Human participants supply downstream responses; claims of interchangeability are explicitly limited.
+  scope_decision: supplement
+  decision_reason_zh: 直接检验LLM辅助调查输入与下游测量有效性；AACL-IJCNLP不在现有主目录venue名单，作为正式发表的补充研究，不改写主目录来源边界。
+  limitations_zh: 已读官方论文引言、方法及结论/限制选段。范围限于英语HEXACO题项、特定模型与构建规则；相关性不等于严格等值，尚未验证外部行为预测、跨群体等值或长期稳定性。人类完成最终问卷，LLM只提供题项评分；未复现。
+  verified_on: '2026-12-10'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.aacl-long.179/
+  - https://aclanthology.org/2026.aacl-long.179.pdf
+  code_url: https://osf.io/gmdf4/overview
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets:
+  - English HEXACO sentence and adjective item pools; human questionnaire responses
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: AACL-IJCNLP
+    year: 2026
+    track: main
+    publication_status: published
+    doi: 10.18653/2026.aacl-long.179
+    official_url: https://aclanthology.org/2026.aacl-long.179/
+    paper_url: https://aclanthology.org/2026.aacl-long.179/
+  publication_type: conference-paper

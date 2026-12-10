@@ -56,6 +56,7 @@
 | 2026 · Nature | [Artificial intelligence and the future of public opinion research](https://www.nature.com/articles/s41586-026-11396-5) | 区分生成式AI在调查设计、实施、分析和合成受访者中的角色，讨论何时可能支持或损害民意测量。文章主张按具体用途评价风险，并通过方法披露支持外部判断。 |
 | 2026 · arXiv · 预印本 | [Active Multiple-Prediction-Powered Inference](https://arxiv.org/abs/2605.08429) | 在统一预算下，联合选择每个样本调用的预测器、真实标签抽样和预测组合权重，以提高总体参数估计效率。作者在包含不同成本LLM评审器的模拟监测任务中展示用途；收益依赖成本、误差结构和标签预算。 |
 | 2026 · arXiv · 预印本 | [RankCert: Certifying Close Comparisons in AI Leaderboards with FDR-Controlled Deployment Decisions](https://arxiv.org/abs/2612.04061) | 把评审误差、污染预算和有限样本不确定性传递到模型比较区间、部分排序及部署筛选。作者在代码、指令遵循和LLM评审榜单中展示何时可以作出判断，何时应保留未决。 |
+| 2026 · AACL-IJCNLP | [LLM-Generated Social-Desirability Ratings for Forced-Choice Questionnaire Construction: A Preregistered Downstream Validation](https://aclanthology.org/2026.aacl-long.179/) | 把LLM给题项的社会赞许性评分输入强迫选择问卷构建流程，再比较人类作答后的潜在特质估计。作者发现评分对应较强，但题项配对并不完全一致，说明需要逐层验证最终测量结果。 |
 
 ## 范围与证据
 
@@ -107,3 +108,4 @@
 - **Artificial intelligence and the future of public opinion research**（published）：与合成调查有效性和民意测量直接相关；正式发表的Perspective按贡献类型列补充，不计入主目录研究。
 - **Active Multiple-Prediction-Powered Inference**（preprint）：直接研究多LLM预测与有限标签下的统计推断；仅核验预印本，列补充，不计入正式venue主目录。
 - **RankCert: Certifying Close Comparisons in AI Leaderboards with FDR-Controlled Deployment Decisions**（preprint）：直接研究LLM评测中的统计不确定性与多重决策；目前仅核验预印本身份，列补充。
+- **LLM-Generated Social-Desirability Ratings for Forced-Choice Questionnaire Construction: A Preregistered Downstream Validation**（published）：直接检验LLM辅助调查输入与下游测量有效性；AACL-IJCNLP不在现有主目录venue名单，作为正式发表的补充研究，不改写主目录来源边界。
