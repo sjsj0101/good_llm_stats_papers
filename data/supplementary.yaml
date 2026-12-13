@@ -2663,3 +2663,56 @@
     official_url: https://aclanthology.org/2026.aacl-long.179/
     paper_url: https://aclanthology.org/2026.aacl-long.179/
   publication_type: conference-paper
+- work_id: w-6e55bab55811
+  title: 'Mining Meaning: Measurement Error in AI-Assisted Literature Reviews'
+  authors:
+  - Jeffrey D. Michler
+  - Kieran Douglas
+  - Anna Josephson
+  venue: arXiv
+  venue_group: other
+  year: 2026
+  track: other
+  publication_status: preprint
+  official_url: https://arxiv.org/abs/2609.27686
+  paper_url: https://arxiv.org/abs/2609.27686
+  doi: null
+  arxiv_id: '2609.27686'
+  openreview_id: null
+  topics:
+  - stats-inference
+  - uncertainty
+  summary_zh: 把LLM辅助文献综述视为测量过程，在降雨工具变量文献中比较零样本、检索增强与监督微调生成的分类和关系抽取数据。作者发现粗粒度概括较稳定，但更细的变量与关系判断依赖测量系统，常用分类分数不足以支持下游推断。
+  llm_role_zh: 从论文文本提取分类、经济变量及工具变量关系，生成用于文献统计的数据。
+  method_zh: 在共同留出标注集上比较GPT-4.1零样本、RAG与SFT，并考察任务误差及不同粒度下游描述量对测量系统选择的敏感性。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: arXiv:2609.27686v2, revised 2026-12-02; selected sections 3, 4, 7 and 8. This is a preprint, not verified conference or journal acceptance.
+  scope_decision: supplement
+  decision_reason_zh: 直接连接LLM生成研究数据、测量误差与下游统计推断；仅核验预印本版本，列入补充。
+  limitations_zh: 本轮核验arXiv v2并读取语料构建、模型实现、讨论和结论选段，未核验正式录用。结果来自特定经济学文献与标注设计；多个系统相互一致仍可能共同出错，不能据此认定测量有效或证明所有LLM任务均如此。未复现。
+  verified_on: '2026-12-13'
+  discovered_via:
+  - web
+  source_urls:
+  - https://arxiv.org/abs/2609.27686
+  - https://arxiv.org/html/2609.27686v2
+  code_url: null
+  verification_status: preprint-verified
+  fulltext_status: available-partially-read
+  estimand_zh: 由论文分类与变量关系构成的不同粒度文献描述量。
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets:
+  - Rainfall instrumental-variable economics literature; common held-out human-labelled reference sample
+  publication_dates:
+    arxiv_original: '2026-09-23'
+    arxiv_updated: '2026-12-02'
+  publication_records:
+  - venue: arXiv
+    year: 2026
+    track: other
+    publication_status: preprint
+    doi: null
+    official_url: https://arxiv.org/abs/2609.27686
+    paper_url: https://arxiv.org/abs/2609.27686
+  publication_type: preprint
