@@ -2716,3 +2716,56 @@
     official_url: https://arxiv.org/abs/2609.27686
     paper_url: https://arxiv.org/abs/2609.27686
   publication_type: preprint
+- work_id: w-f23a45000c4d
+  title: 'Auditing the Validity of LLM-Generated Survey Responses: An Exploratory Evaluation of Nonresponse, Respondent Linkage, and Calibration'
+  authors:
+  - Paul Leger
+  - Agustín Olivares
+  - Daniel San Martín
+  - Dayana Jaque-Silva
+  venue: arXiv
+  venue_group: other
+  year: 2026
+  track: other
+  publication_status: preprint
+  official_url: https://arxiv.org/abs/2612.09959
+  paper_url: https://arxiv.org/abs/2612.09959
+  doi: null
+  arxiv_id: '2612.09959'
+  openreview_id: null
+  topics:
+  - synthetic-data
+  - uncertainty
+  summary_zh: 用真实调查的受访者资料生成缺失回答，并从不回应编码、个体资料错配、传统插补基线和重复生成多样性四方面审计。作者发现总体分布更接近并不等于回答与正确个体相连，提示需要分别验证边际分布、关联和不确定性。
+  llm_role_zh: 依据受访者资料模拟调查回答，评估生成回答是否可用于缺失值补充和个体层关系分析。
+  method_zh: 结合可比个体之间的资料重分配、回应编码审计、人工数据训练基线及重复输出比较，区分边际误差与个体联系。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: Official arXiv2612.09959v1, submitted2026-12-06; selected methods, discussion/limitations and data-availability sections. Submission to a journal is not acceptance.
+  scope_decision: supplement
+  decision_reason_zh: 直接检验LLM模拟受访者和合成调查数据的统计有效性；仅核验预印本，列补充。
+  limitations_zh: 探索性预印本：部分模型、题项和条件在开发中自适应选择，GSS保留测试集尚未打开，传统插补比较为事后加入。单一提供商、模型别名与不同设置限制归因；记录级资料和软件链接未随盲审版本公开，无法仅凭公开文件完整重现。仅读方法、讨论及数据可用性选段，未复现。
+  verified_on: '2026-12-14'
+  discovered_via:
+  - web
+  source_urls:
+  - https://arxiv.org/abs/2612.09959
+  - https://arxiv.org/html/2612.09959v1
+  code_url: null
+  verification_status: preprint-verified
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets:
+  - CEP91 and GSS2024 selected respondent profiles and questionnaire items
+  publication_dates:
+    arxiv_original: '2026-12-06'
+  publication_records:
+  - venue: arXiv
+    year: 2026
+    track: other
+    publication_status: preprint
+    doi: null
+    official_url: https://arxiv.org/abs/2612.09959
+    paper_url: https://arxiv.org/abs/2612.09959
+  publication_type: preprint

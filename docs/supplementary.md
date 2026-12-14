@@ -58,6 +58,7 @@
 | 2026 · arXiv · 预印本 | [RankCert: Certifying Close Comparisons in AI Leaderboards with FDR-Controlled Deployment Decisions](https://arxiv.org/abs/2612.04061) | 把评审误差、污染预算和有限样本不确定性传递到模型比较区间、部分排序及部署筛选。作者在代码、指令遵循和LLM评审榜单中展示何时可以作出判断，何时应保留未决。 |
 | 2026 · AACL-IJCNLP | [LLM-Generated Social-Desirability Ratings for Forced-Choice Questionnaire Construction: A Preregistered Downstream Validation](https://aclanthology.org/2026.aacl-long.179/) | 把LLM给题项的社会赞许性评分输入强迫选择问卷构建流程，再比较人类作答后的潜在特质估计。作者发现评分对应较强，但题项配对并不完全一致，说明需要逐层验证最终测量结果。 |
 | 2026 · arXiv · 预印本 | [Mining Meaning: Measurement Error in AI-Assisted Literature Reviews](https://arxiv.org/abs/2609.27686) | 把LLM辅助文献综述视为测量过程，在降雨工具变量文献中比较零样本、检索增强与监督微调生成的分类和关系抽取数据。作者发现粗粒度概括较稳定，但更细的变量与关系判断依赖测量系统，常用分类分数不足以支持下游推断。 |
+| 2026 · arXiv · 预印本 | [Auditing the Validity of LLM-Generated Survey Responses: An Exploratory Evaluation of Nonresponse, Respondent Linkage, and Calibration](https://arxiv.org/abs/2612.09959) | 用真实调查的受访者资料生成缺失回答，并从不回应编码、个体资料错配、传统插补基线和重复生成多样性四方面审计。作者发现总体分布更接近并不等于回答与正确个体相连，提示需要分别验证边际分布、关联和不确定性。 |
 
 ## 范围与证据
 
@@ -111,3 +112,4 @@
 - **RankCert: Certifying Close Comparisons in AI Leaderboards with FDR-Controlled Deployment Decisions**（preprint）：直接研究LLM评测中的统计不确定性与多重决策；目前仅核验预印本身份，列补充。
 - **LLM-Generated Social-Desirability Ratings for Forced-Choice Questionnaire Construction: A Preregistered Downstream Validation**（published）：直接检验LLM辅助调查输入与下游测量有效性；AACL-IJCNLP不在现有主目录venue名单，作为正式发表的补充研究，不改写主目录来源边界。
 - **Mining Meaning: Measurement Error in AI-Assisted Literature Reviews**（preprint）：直接连接LLM生成研究数据、测量误差与下游统计推断；仅核验预印本版本，列入补充。
+- **Auditing the Validity of LLM-Generated Survey Responses: An Exploratory Evaluation of Nonresponse, Respondent Linkage, and Calibration**（preprint）：直接检验LLM模拟受访者和合成调查数据的统计有效性；仅核验预印本，列补充。

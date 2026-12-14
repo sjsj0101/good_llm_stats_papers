@@ -470,8 +470,8 @@ coverage:
 - venue: NeurIPS
   venue_group: cs-conference
   year: 2026
-  status: search-only
-  included_count: 0
+  status: partial
+  included_count: 1
   official_issue_audit_complete: false
   search_logs:
   - venue: NeurIPS
@@ -492,11 +492,21 @@ coverage:
     - https://proceedings.neurips.cc/paper/2024
     - https://proceedings.neurips.cc/paper_files/paper/2025/hash/92e9846e694ccee9c80260d47053d8b5-Abstract-Conference.html
     status: partial
-    notes: Official proceedings verified one 2022 mechanism paper, five 2023 papers,
-      four 2024 papers, and one 2025 multimodal causal-discovery paper. 2026 was not
-      yet represented in the official proceedings at the cutoff.
-  verified_article_urls: []
-  gap_zh: 未逐项核对全部卷期/会议录及所有 track；零收录不代表零相关论文。2026 仅截至 9 月 9 日；尚未公开的录用/发表记录不计入。
+    notes: Official proceedings verified one 2022 mechanism paper, five 2023 papers, four 2024 papers, and one 2025 multimodal causal-discovery paper. 2026 was not yet represented in the official proceedings at the cutoff.
+  - venue: NeurIPS
+    years:
+    - 2026
+    queries:
+    - Prediction-Powered Inference Across Many Tasks
+    source_urls:
+    - https://neurips.cc/static/virtual/data/neurips-2026-orals-posters.json
+    - https://neurips.cc/virtual/2026/poster/149115
+    checked_on: '2026-12-14'
+    status: partial
+    notes: Official roster confirms Conference acceptance; one targeted record added. Global cutoff remains the historical baseline.
+  verified_article_urls:
+  - https://neurips.cc/virtual/2026/poster/149115
+  gap_zh: 2026-12-14定向核验官方主会名单中的1篇；原9月9日检索基线保留，未逐项筛查全部track或论文，不声称全年覆盖。
 - venue: ICLR
   venue_group: cs-conference
   year: 2022

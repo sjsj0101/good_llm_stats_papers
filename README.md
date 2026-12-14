@@ -8,7 +8,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 
 2022–2026 · 计算机、统计、经济与营销：方法和应用
 
-[![Papers](https://img.shields.io/badge/Papers-89-0B7285?style=flat-square)](#paper-index) [![Target%20venues](https://img.shields.io/badge/Target_venues-33-364FC7?style=flat-square)](docs/coverage.md) [![Verified](https://img.shields.io/badge/Verified-2026--09--09-5F3DC4?style=flat-square)](data/coverage.yaml) [![License](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
+[![Papers](https://img.shields.io/badge/Papers-90-0B7285?style=flat-square)](#paper-index) [![Target%20venues](https://img.shields.io/badge/Target_venues-33-364FC7?style=flat-square)](docs/coverage.md) [![Verified](https://img.shields.io/badge/Verified-2026--09--09-5F3DC4?style=flat-square)](data/coverage.yaml) [![License](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
 
 [**Suggest a Paper**](https://github.com/sjsj0101/good_llm_stats_papers/issues/new?template=paper-suggestion.yml)
 
@@ -28,9 +28,9 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 
 | Metric | Value |
 | --- | ---: |
-| 主目录论文 | 89 |
-| 正式发表 / 官方已接收稿 | 89 / 0 |
-| 补充 / 待核验 | 50 / 1 |
+| 主目录论文 | 90 |
+| 正式发表 / 官方已接收稿 | 89 / 1 |
+| 补充 / 待核验 | 51 / 1 |
 | 目标 venue / 年份单元 | 33 / 165 |
 | 基础检索截止日 | 2026-09-09 |
 
@@ -46,9 +46,9 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 
 ## Browse by Topic
 
-- [LLM 辅助统计推断](topics/stats-inference.md)：25 篇
+- [LLM 辅助统计推断](topics/stats-inference.md)：26 篇
 - [统计学习理论与上下文学习](topics/statistical-theory.md)：23 篇
-- [不确定性、校准与统计评测](topics/uncertainty.md)：26 篇
+- [不确定性、校准与统计评测](topics/uncertainty.md)：27 篇
 - [因果发现与识别](topics/causal-discovery.md)：12 篇
 - [因果估计与推断](topics/causal-estimation.md)：12 篇
 - [因果推理能力与评测](topics/causal-reasoning.md)：18 篇
@@ -64,7 +64,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 | Venue | 2026 | 2025 | 2024 | 2023 | 2022 |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | ICML | [1](papers/2026/icml.md) | [7](papers/2025/icml.md) | [1](papers/2024/icml.md) | [2](papers/2023/icml.md) | 0 |
-| NeurIPS | 0 | [7](papers/2025/neurips.md) | [8](papers/2024/neurips.md) | [7](papers/2023/neurips.md) | [2](papers/2022/neurips.md) |
+| NeurIPS | [1](papers/2026/neurips.md) | [7](papers/2025/neurips.md) | [8](papers/2024/neurips.md) | [7](papers/2023/neurips.md) | [2](papers/2022/neurips.md) |
 | ICLR | [1](papers/2026/iclr.md) | [2](papers/2025/iclr.md) | [3](papers/2024/iclr.md) | [1](papers/2023/iclr.md) | [1](papers/2022/iclr.md) |
 | AISTATS | [2](papers/2026/aistats.md) | [2](papers/2025/aistats.md) | 0 | 0 | 0 |
 | UAI | [1](papers/2026/uai.md) | [2](papers/2025/uai.md) | [1](papers/2024/uai.md) | 0 | 0 |
@@ -102,6 +102,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 ## Browse by Year and Venue
 
 - **2026** · [UAI](papers/2026/uai.md) — 1 篇
+- **2026** · [NeurIPS](papers/2026/neurips.md) — 1 篇
 - **2026** · [Marketing Science](papers/2026/marketing-science.md) — 1 篇
 - **2026** · [Journal of Marketing Research](papers/2026/journal-of-marketing-research.md) — 1 篇
 - **2026** · [JMLR](papers/2026/jmlr.md) — 1 篇
@@ -169,6 +170,12 @@ python3 scripts/render.py --check
 | 年份 / Venue | 论文 | 方法或应用与 LLM 的关系 |
 | --- | --- | --- |
 | 2026 · UAI | [Leveraging Large Language Models for Causal Discovery: a Constraint-based, Argumentation-driven Approach](https://proceedings.mlr.press/v337/li26e.html) | 提出 ABAPC-LLM，将 LLM 从变量名和描述提取的语义结构约束作为不完美专家意见，与统计证据通过因果假设论证框架保守整合。 |
+
+### NeurIPS 2026
+
+| 年份 / Venue | 论文 | 方法或应用与 LLM 的关系 |
+| --- | --- | --- |
+| 2026 · NeurIPS · 已接收稿 | [Prediction-Powered Inference Across Many Tasks for AI Evaluation and Social Science Research](https://neurips.cc/virtual/2026/poster/149115) | 在多个相关评测任务之间学习代理评分的重新校准关系，再用每个任务自己的人工标签校正估计。作者在语言模型选举信息回答的审计中检验少量标注下的区间效率，并强调单任务推断仍须依赖该任务的数据。 |
 
 ### Marketing Science 2026
 
