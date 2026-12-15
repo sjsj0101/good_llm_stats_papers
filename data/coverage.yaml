@@ -5098,7 +5098,7 @@ coverage:
   venue_group: marketing
   year: 2024
   status: partial
-  included_count: 2
+  included_count: 3
   official_issue_audit_complete: false
   search_logs:
   - date: '2026-09-09'
@@ -5110,21 +5110,27 @@ coverage:
     - 2025
     - 2026
     queries:
-    - 'EDITH all-years scan: large language model / ChatGPT / GPT-2–6 / generative
-      AI / prediction-powered / synthetic respondents / silicon samples / digital
-      twins / generative agents'
+    - 'EDITH all-years scan: large language model / ChatGPT / GPT-2–6 / generative AI / prediction-powered / synthetic respondents / silicon samples / digital twins / generative agents'
     source_urls:
     - https://pubsonline.informs.org/doi/10.1287/mksc.2023.0306
     - https://pubsonline.informs.org/doi/10.1287/mksc.2023.0454
-    notes: Read-only scan across all years of four marketing journals (7,562 records
-      total), plus targeted web search and individual official publication checks.
-      Local year fields were not trusted as a prefilter.
-    web_evidence: Relevant candidates checked individually on publisher pages; public
-      article URLs listed below.
+    notes: Read-only scan across all years of four marketing journals (7,562 records total), plus targeted web search and individual official publication checks. Local year fields were not trusted as a prefilter.
+    web_evidence: Relevant candidates checked individually on publisher pages; public article URLs listed below.
+  - venue: Marketing Science
+    years:
+    - 2024
+    queries:
+    - Can AI and AI-Hybrids Detect Persuasion Skills
+    source_urls:
+    - https://pubsonline.informs.org/doi/10.1287/mksc.2023.0149
+    checked_on: '2026-12-15'
+    status: partial
+    notes: Fresh EDITH title query plus official abstract and metadata check. Added one study by first online year 2024; issue year is 2025. No full issue audit.
   verified_article_urls:
   - https://pubsonline.informs.org/doi/10.1287/mksc.2023.0306
   - https://pubsonline.informs.org/doi/10.1287/mksc.2023.0454
-  gap_zh: 全部年份关键词扫描已完成，但未逐篇审读或穷尽在线发表目录；零主目录记录不代表无相关论文。
+  - https://pubsonline.informs.org/doi/10.1287/mksc.2023.0149
+  gap_zh: 全部年份关键词扫描已完成，但未逐篇审读或穷尽在线发表目录；零主目录记录不代表无相关论文。 2026-12-15定向补入说服力测量研究1篇，按2024首次在线年归档；原基线及逐篇审读缺口保持。
 - venue: Marketing Science
   venue_group: marketing
   year: 2025

@@ -8,7 +8,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 
 2022–2026 · 计算机、统计、经济与营销：方法和应用
 
-[![Papers](https://img.shields.io/badge/Papers-90-0B7285?style=flat-square)](#paper-index) [![Target%20venues](https://img.shields.io/badge/Target_venues-33-364FC7?style=flat-square)](docs/coverage.md) [![Verified](https://img.shields.io/badge/Verified-2026--09--09-5F3DC4?style=flat-square)](data/coverage.yaml) [![License](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
+[![Papers](https://img.shields.io/badge/Papers-91-0B7285?style=flat-square)](#paper-index) [![Target%20venues](https://img.shields.io/badge/Target_venues-33-364FC7?style=flat-square)](docs/coverage.md) [![Verified](https://img.shields.io/badge/Verified-2026--09--09-5F3DC4?style=flat-square)](data/coverage.yaml) [![License](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
 
 [**Suggest a Paper**](https://github.com/sjsj0101/good_llm_stats_papers/issues/new?template=paper-suggestion.yml)
 
@@ -28,8 +28,8 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 
 | Metric | Value |
 | --- | ---: |
-| 主目录论文 | 90 |
-| 正式发表 / 官方已接收稿 | 89 / 1 |
+| 主目录论文 | 91 |
+| 正式发表 / 官方已接收稿 | 90 / 1 |
 | 补充 / 待核验 | 51 / 1 |
 | 目标 venue / 年份单元 | 33 / 165 |
 | 基础检索截止日 | 2026-09-09 |
@@ -54,7 +54,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 - [因果推理能力与评测](topics/causal-reasoning.md)：18 篇
 - [LLM 的因果与概率分析](topics/causal-llm-analysis.md)：9 篇
 - [合成数据与调查有效性](topics/synthetic-data.md)：13 篇
-- [营销研究与消费者洞察](topics/marketing.md)：6 篇
+- [营销研究与消费者洞察](topics/marketing.md)：7 篇
 - [LLM 行为、经济与社会模拟](topics/simulation.md)：9 篇
 
 主题允许交叉，数量不可直接相加。
@@ -92,7 +92,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 | JRSS-B | 0 | [1](papers/2025/jrss-b.md) | 0 | 0 | 0 |
 | Annals of Statistics | 0 | [1](papers/2025/annals-of-statistics.md) | 0 | 0 | 0 |
 | Biometrika | [1](papers/2026/biometrika.md) | 0 | 0 | 0 | 0 |
-| Marketing Science | [1](papers/2026/marketing-science.md) | [1](papers/2025/marketing-science.md) | [2](papers/2024/marketing-science.md) | 0 | 0 |
+| Marketing Science | [1](papers/2026/marketing-science.md) | [1](papers/2025/marketing-science.md) | [3](papers/2024/marketing-science.md) | 0 | 0 |
 | Journal of Marketing Research | [1](papers/2026/journal-of-marketing-research.md) | 0 | 0 | 0 | 0 |
 | Journal of Marketing | 0 | 0 | [1](papers/2024/journal-of-marketing.md) | 0 | 0 |
 | Journal of Consumer Research | 0 | 0 | 0 | 0 | 0 |
@@ -134,7 +134,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 - **2024** · [TMLR](papers/2024/tmlr.md) — 2 篇
 - **2024** · [NeurIPS](papers/2024/neurips.md) — 8 篇
 - **2024** · [NAACL](papers/2024/naacl.md) — 2 篇
-- **2024** · [Marketing Science](papers/2024/marketing-science.md) — 2 篇
+- **2024** · [Marketing Science](papers/2024/marketing-science.md) — 3 篇
 - **2024** · [Journal of Marketing](papers/2024/journal-of-marketing.md) — 1 篇
 - **2024** · [JMLR](papers/2024/jmlr.md) — 1 篇
 - **2024** · [ICML](papers/2024/icml.md) — 1 篇
@@ -398,6 +398,7 @@ python3 scripts/render.py --check
 
 | 年份 / Venue | 论文 | 方法或应用与 LLM 的关系 |
 | --- | --- | --- |
+| 2024 · Marketing Science | [Can AI and AI-Hybrids Detect Persuasion Skills? Salesforce Hiring with Conversational Video Interviews](https://pubsonline.informs.org/doi/10.1287/mksc.2023.0149) | 把销售访谈的语言、互动和肢体线索转为理论驱动特征，以专家评分作为预测目标，比较AI与人机联合评价。提供LLM参与营销能力测量和人员筛选的应用案例。 |
 | 2024 · Marketing Science | [Frontiers: Can Large Language Models Capture Human Preferences?](https://pubsonline.informs.org/doi/10.1287/mksc.2023.0306) | 比较 LLM 与人类跨期偏好，并用 chain-of-thought conjoint 分析偏好差异。 |
 | 2024 · Marketing Science | [Frontiers: Determining the Validity of Large Language Models for Automated Perceptual Analysis](https://pubsonline.informs.org/doi/10.1287/mksc.2023.0454) | 研究 LLM 生成品牌感知数据与人类调查数据的一致性及适用范围。 |
 
