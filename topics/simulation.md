@@ -16,7 +16,7 @@
 | 2024 · Marketing Science | [Frontiers: Determining the Validity of Large Language Models for Automated Perceptual Analysis](https://pubsonline.informs.org/doi/10.1287/mksc.2023.0454) | 研究 LLM 生成品牌感知数据与人类调查数据的一致性及适用范围。 |
 | 2023 · ICML | [Using Large Language Models to Simulate Multiple Humans and Replicate Human Subject Studies](https://proceedings.mlr.press/v202/aher23a.html) | 用 Turing Experiments 模拟参与者群体，复现经济学、语言和社会心理实验并识别系统偏差。 |
 
-## 补充阅读（18 篇）
+## 补充阅读（19 篇）
 
 预印本、名单外 venue、特别轨或背景指南，均不计入上方主目录数。具体理由见[补充列表](../docs/supplementary.md)。
 
@@ -40,5 +40,6 @@
 | 2026 · arXiv · 预印本 | [Answering the persona, not the person: Over-determination in the construction of synthetic respondents](https://arxiv.org/abs/2611.27449) | 把合成受访者与提供画像的真实个人逐一匹配，作者发现模型回答更接近该画像的典型反应，却较少保留个体差异。聚合结果相似不足以验证个人数字孪生，还需检查条件变异和回答结构。 |
 | 2026 · arXiv · 预印本 | [Using AI to Simulate the Behaviour of European Populations](https://arxiv.org/abs/2611.33503) | 用公开群体回答分布微调语言模型，预测各群体相对参考分布的偏离，无须用个人访谈或个体记录训练。作者报告同类调查上的改进，同时指出新问题仍有泛化差距。 |
 | 2026 · Nature | [Artificial intelligence and the future of public opinion research](https://www.nature.com/articles/s41586-026-11396-5) | 区分生成式AI在调查设计、实施、分析和合成受访者中的角色，讨论何时可能支持或损害民意测量。文章主张按具体用途评价风险，并通过方法披露支持外部判断。 |
+| 2026 · Frontiers in Research Metrics and Analytics | [Using large language models to generate synthetic respondents in survey research: a scoping review of applications, validity, and methodological challenges](https://www.frontiersin.org/journals/research-metrics-and-analytics/articles/10.3389/frma.2026.1995393/full) | 梳理LLM模拟调查受访者的应用与验证证据，区分总体分布拟合、个体回答一致性、群体代表性及统计性质。综述指出，表面统计相似不能直接证明模型能替代真实受访者。 |
 
 [按应用场景阅读](../docs/marketing-simulation.md)。

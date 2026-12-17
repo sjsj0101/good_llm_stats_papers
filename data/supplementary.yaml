@@ -2769,3 +2769,54 @@
     official_url: https://arxiv.org/abs/2612.09959
     paper_url: https://arxiv.org/abs/2612.09959
   publication_type: preprint
+- work_id: w-1c1a2471d5fb
+  title: 'Using large language models to generate synthetic respondents in survey research: a scoping review of applications, validity, and methodological challenges'
+  authors:
+  - Manuel Goyanes
+  venue: Frontiers in Research Metrics and Analytics
+  venue_group: other
+  year: 2026
+  track: journal
+  publication_status: published
+  official_url: https://www.frontiersin.org/journals/research-metrics-and-analytics/articles/10.3389/frma.2026.1995393/full
+  paper_url: https://www.frontiersin.org/journals/research-metrics-and-analytics/articles/10.3389/frma.2026.1995393/full
+  doi: 10.3389/frma.2026.1995393
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - simulation
+  - synthetic-data
+  - uncertainty
+  summary_zh: 梳理LLM模拟调查受访者的应用与验证证据，区分总体分布拟合、个体回答一致性、群体代表性及统计性质。综述指出，表面统计相似不能直接证明模型能替代真实受访者。
+  llm_role_zh: 模拟受访者并生成调查回答，是被综述的测量与行为模拟工具。
+  method_zh: 以Web of Science为检索入口，按研究目的归类并综合文献；检索执行于2026-09-02。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: Official publisher abstract, Methods, Limitations and publication history; visible publication2026-12-11, acceptance2026-11-19.
+  scope_decision: supplement
+  decision_reason_zh: 直接讨论LLM合成调查的统计有效性；作为综述及名单外期刊文章列补充。
+  limitations_zh: 单一数据库、仅收同行评审研究、单作者筛选，未正式评估纳入研究的方法质量；不是穷尽清单或新的有效性实验。只读方法与限制选段，未复现。
+  verified_on: '2026-12-17'
+  discovered_via:
+  - web
+  source_urls:
+  - https://www.frontiersin.org/journals/research-metrics-and-analytics/articles/10.3389/frma.2026.1995393/full
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    published_online: '2026-12-11'
+    accepted: '2026-11-19'
+  publication_records:
+  - venue: Frontiers in Research Metrics and Analytics
+    year: 2026
+    track: journal
+    publication_status: published
+    doi: 10.3389/frma.2026.1995393
+    official_url: https://www.frontiersin.org/journals/research-metrics-and-analytics/articles/10.3389/frma.2026.1995393/full
+    paper_url: https://www.frontiersin.org/journals/research-metrics-and-analytics/articles/10.3389/frma.2026.1995393/full
+  publication_type: review
+  notes: 官方页面可见日期为2026-12-11发表、2026-11-19接受；HTML citation_online_date也记为11月19日，保留字段差异，采用页面明确标出的发表日期。
