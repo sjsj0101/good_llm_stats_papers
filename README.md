@@ -8,7 +8,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 
 2022–2026 · 计算机、统计、经济与营销：方法和应用
 
-[![Papers](https://img.shields.io/badge/Papers-91-0B7285?style=flat-square)](#paper-index) [![Target%20venues](https://img.shields.io/badge/Target_venues-33-364FC7?style=flat-square)](docs/coverage.md) [![Verified](https://img.shields.io/badge/Verified-2026--09--09-5F3DC4?style=flat-square)](data/coverage.yaml) [![License](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
+[![Papers](https://img.shields.io/badge/Papers-92-0B7285?style=flat-square)](#paper-index) [![Target%20venues](https://img.shields.io/badge/Target_venues-33-364FC7?style=flat-square)](docs/coverage.md) [![Verified](https://img.shields.io/badge/Verified-2026--09--09-5F3DC4?style=flat-square)](data/coverage.yaml) [![License](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
 
 [**Suggest a Paper**](https://github.com/sjsj0101/good_llm_stats_papers/issues/new?template=paper-suggestion.yml)
 
@@ -28,9 +28,9 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 
 | Metric | Value |
 | --- | ---: |
-| 主目录论文 | 91 |
-| 正式发表 / 官方已接收稿 | 90 / 1 |
-| 补充 / 待核验 | 52 / 1 |
+| 主目录论文 | 92 |
+| 正式发表 / 官方已接收稿 | 91 / 1 |
+| 补充 / 待核验 | 53 / 1 |
 | 目标 venue / 年份单元 | 33 / 165 |
 | 基础检索截止日 | 2026-09-09 |
 
@@ -46,9 +46,9 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 
 ## Browse by Topic
 
-- [LLM 辅助统计推断](topics/stats-inference.md)：26 篇
+- [LLM 辅助统计推断](topics/stats-inference.md)：27 篇
 - [统计学习理论与上下文学习](topics/statistical-theory.md)：23 篇
-- [不确定性、校准与统计评测](topics/uncertainty.md)：27 篇
+- [不确定性、校准与统计评测](topics/uncertainty.md)：28 篇
 - [因果发现与识别](topics/causal-discovery.md)：12 篇
 - [因果估计与推断](topics/causal-estimation.md)：12 篇
 - [因果推理能力与评测](topics/causal-reasoning.md)：18 篇
@@ -64,7 +64,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 | Venue | 2026 | 2025 | 2024 | 2023 | 2022 |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | ICML | [1](papers/2026/icml.md) | [7](papers/2025/icml.md) | [1](papers/2024/icml.md) | [2](papers/2023/icml.md) | 0 |
-| NeurIPS | [1](papers/2026/neurips.md) | [7](papers/2025/neurips.md) | [8](papers/2024/neurips.md) | [7](papers/2023/neurips.md) | [2](papers/2022/neurips.md) |
+| NeurIPS | [1](papers/2026/neurips.md) | [8](papers/2025/neurips.md) | [8](papers/2024/neurips.md) | [7](papers/2023/neurips.md) | [2](papers/2022/neurips.md) |
 | ICLR | [1](papers/2026/iclr.md) | [2](papers/2025/iclr.md) | [3](papers/2024/iclr.md) | [1](papers/2023/iclr.md) | [1](papers/2022/iclr.md) |
 | AISTATS | [2](papers/2026/aistats.md) | [2](papers/2025/aistats.md) | 0 | 0 | 0 |
 | UAI | [1](papers/2026/uai.md) | [2](papers/2025/uai.md) | [1](papers/2024/uai.md) | 0 | 0 |
@@ -116,7 +116,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 - **2026** · [ACL](papers/2026/acl.md) — 4 篇
 - **2026** · [AAAI](papers/2026/aaai.md) — 1 篇
 - **2025** · [UAI](papers/2025/uai.md) — 2 篇
-- **2025** · [NeurIPS](papers/2025/neurips.md) — 7 篇
+- **2025** · [NeurIPS](papers/2025/neurips.md) — 8 篇
 - **2025** · [Marketing Science](papers/2025/marketing-science.md) — 1 篇
 - **2025** · [KDD](papers/2025/kdd.md) — 1 篇
 - **2025** · [JRSS-B](papers/2025/jrss-b.md) — 1 篇
@@ -270,6 +270,7 @@ python3 scripts/render.py --check
 | 2025 · NeurIPS | [Conformal Prediction Beyond the Seen: A Missing Mass Perspective for Uncertainty Quantification in Generative Models](https://proceedings.neurips.cc/paper_files/paper/2025/hash/2e5911cb61db978c225cf62b6c029192-Abstract-Conference.html) | 在仅能查询黑箱生成模型时，以missing mass和Good–Turing估计构造CPQ，联合权衡覆盖、查询预算与预测集合信息量。 |
 | 2025 · NeurIPS | [Exploiting LLMs for Automatic Hypothesis Assessment via a Logit-Based Calibrated Prior](https://proceedings.neurips.cc/paper_files/paper/2025/hash/338b4df24eeed6767d6f72b983b845ce-Abstract-Conference.html) | 从LLM输出logit诱导变量对相关系数的连续校准先验，用先验预期程度衡量观察相关关系的新颖性，并报告可信区间覆盖。 |
 | 2025 · NeurIPS | [Revealing Multimodal Causality with Large Language Models](https://proceedings.neurips.cc/paper_files/paper/2025/hash/92e9846e694ccee9c80260d47053d8b5-Abstract-Conference.html) | 提出 MLLM-CD，从多模态非结构化数据发现因果因子与关系，结合对比因子发现、统计结构学习和多模态反事实迭代。 |
+| 2025 · NeurIPS | [Scaling Up Active Testing to Large Language Models](https://proceedings.neurips.cc/paper_files/paper/2025/hash/fdb11be1acf5e3724737dd585e590146-Abstract-Conference.html) | 评估大模型时，如何用有限的标注预算估计整个测试集的平均损失？作者用较小的模型挑选信息量高的样本，再按抽样方式调整权重。在所测任务中，这种方法通常比随机抽样估得更准。 |
 | 2025 · NeurIPS | [Self-Verification Provably Prevents Model Collapse in Recursive Synthetic Training](https://proceedings.neurips.cc/paper_files/paper/2025/hash/3380e8116452e0efbf36f35d95e88c94-Abstract-Conference.html) | 证明递归合成训练在缺少足量真实数据时产生指数误差增长，并给出仅靠模型内部置信度自验证即可避免崩溃的有限样本误差界。 |
 | 2025 · NeurIPS | [Signal and Noise: A Framework for Reducing Uncertainty in Language Model Evaluation](https://proceedings.neurips.cc/paper_files/paper/2025/hash/18b3b2947174ae9b1a8fc91ff89f4eb6-Abstract-Conference.html) | 定义基准区分模型的信号与对训练步随机性的噪声，分析信噪比对小规模决策和缩放律预测误差的影响，并测试降低噪声的干预。 |
 | 2025 · NeurIPS | [TwinMarket: A Scalable Behavioral and Social Simulation for Financial Markets](https://proceedings.neurips.cc/paper_files/paper/2025/hash/5bf234ecf83cd77bc5b77a24ba9338b0-Abstract-Conference.html) | 在股票市场与社交环境中模拟异质投资者，研究个体互动形成的市场集体现象。 |

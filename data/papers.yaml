@@ -4820,3 +4820,60 @@
     doi: 10.1287/mksc.2023.0149
     official_url: https://pubsonline.informs.org/doi/10.1287/mksc.2023.0149
     paper_url: https://pubsonline.informs.org/doi/10.1287/mksc.2023.0149
+- work_id: w-785040115382
+  title: Scaling Up Active Testing to Large Language Models
+  authors:
+  - Gabrielle Berrada
+  - Jannik Kossen
+  - Freddie Bickford Smith
+  - Muhammed Razzak
+  - Yarin Gal
+  - Thomas Rainforth
+  venue: NeurIPS
+  venue_group: cs-conference
+  year: 2025
+  track: main
+  publication_status: published
+  doi: 10.52202/085713-5777
+  official_url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/fdb11be1acf5e3724737dd585e590146-Abstract-Conference.html
+  paper_url: https://proceedings.neurips.cc/paper_files/paper/2025/file/fdb11be1acf5e3724737dd585e590146-Paper-Conference.pdf
+  arxiv_id: '2508.09093'
+  openreview_id: null
+  topics:
+  - stats-inference
+  - uncertainty
+  summary_zh: 评估大模型时，如何用有限的标注预算估计整个测试集的平均损失？作者用较小的模型挑选信息量高的样本，再按抽样方式调整权重。在所测任务中，这种方法通常比随机抽样估得更准。
+  llm_role_zh: 大模型是评估对象。较小的语言模型通过上下文示例辅助选样，可在多轮抽样中保持固定。
+  method_zh: 用主动抽样和加权损失估计风险，再对已加权的损失做自助重抽样，估计单次运行中风险估计的方差。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: NeurIPS 2025 main proceedings, volume 38, DOI and author list. Official PDF abstract, section 4 (especially equations 5–6), experiments and conclusion on pp. 5–10.
+  scope_decision: include
+  decision_reason_zh: 直接研究大模型测试风险估计的抽样效率和误差诊断，主会论文集可核验。
+  limitations_zh: 主动选样后的加权损失不满足常规独立同分布条件。重抽样结果只能辅助诊断，不能据此承诺所有任务都有相同精度或区间覆盖率。未复现实验。
+  verified_on: '2026-12-18'
+  discovered_via:
+  - web
+  source_urls:
+  - https://proceedings.neurips.cc/paper_files/paper/2025/hash/fdb11be1acf5e3724737dd585e590146-Abstract-Conference.html
+  - https://proceedings.neurips.cc/paper_files/paper/2025/file/fdb11be1acf5e3724737dd585e590146-Paper-Conference.pdf
+  - https://arxiv.org/abs/2508.09093
+  code_url: https://github.com/gabrielleberrada/scaling-up-active-testing
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: 固定测试集上目标模型的平均损失。
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2025
+    arxiv_original: '2025-08-12'
+    arxiv_updated: '2025-11-24'
+  publication_records:
+  - venue: NeurIPS
+    year: 2025
+    track: main
+    publication_status: published
+    doi: 10.52202/085713-5777
+    official_url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/fdb11be1acf5e3724737dd585e590146-Abstract-Conference.html
+    paper_url: https://proceedings.neurips.cc/paper_files/paper/2025/file/fdb11be1acf5e3724737dd585e590146-Paper-Conference.pdf
+  notes: 末位作者在会议目录为 Thomas Rainforth，PDF 和 arXiv 署名 Tom Rainforth，按会议目录记录。

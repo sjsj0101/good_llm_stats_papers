@@ -2820,3 +2820,57 @@
     paper_url: https://www.frontiersin.org/journals/research-metrics-and-analytics/articles/10.3389/frma.2026.1995393/full
   publication_type: review
   notes: 官方页面可见日期为2026-12-11发表、2026-11-19接受；HTML citation_online_date也记为11月19日，保留字段差异，采用页面明确标出的发表日期。
+- work_id: w-b2f0a7aaa8b6
+  title: 'FairSynth: Instrument-Relative Evaluation and Calibration of LLM Survey Simulations for Measurement Fairness'
+  authors:
+  - Guangrui Fan
+  - DanDan Liu
+  - Qian Guo
+  - Xueying Niu
+  - Pan Lihu
+  venue: 'Findings of the Association for Computational Linguistics: EMNLP'
+  venue_group: cs-conference
+  year: 2026
+  track: findings
+  publication_status: published
+  doi: 10.18653/2026.findings-emnlp.714
+  official_url: https://aclanthology.org/2026.findings-emnlp.714/
+  paper_url: https://aclanthology.org/2026.findings-emnlp.714.pdf
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - simulation
+  - synthetic-data
+  - uncertainty
+  summary_zh: 逐题回答比例接近真人时，合成受访者仍可能把题目间的相关关系或群体差异方向弄错。FairSynth 同时检查这些偏差，并以已有调查为参照校准作答概率。
+  llm_role_zh: 模拟受访者，在给定选项的调查题上生成回答。
+  method_zh: 对照参照调查的题间相关、边际分布及分组误差，用组内共享参数调整选项的对数几率，同时检查群体差异是否反向。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: ACL Anthology, Findings of EMNLP 2026, pp. 14992–15012. Abstract and official PDF pp. 1, 8 (conclusion and scope).
+  scope_decision: supplement
+  decision_reason_zh: 检验合成调查回答的统计结构和群体代表性，按 Findings 规则列入补充。
+  limitations_zh: 校准继承参照调查的抽样、无应答和测量偏差。只考察封闭式问卷，无法据此预测当前民意或替代真人调查。未复现。
+  verified_on: '2026-12-18'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.findings-emnlp.714/
+  - https://aclanthology.org/2026.findings-emnlp.714.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: 'Findings of the Association for Computational Linguistics: EMNLP'
+    year: 2026
+    track: findings
+    publication_status: published
+    doi: 10.18653/2026.findings-emnlp.714
+    official_url: https://aclanthology.org/2026.findings-emnlp.714/
+    paper_url: https://aclanthology.org/2026.findings-emnlp.714.pdf
+  notes: 按 ACL Anthology 作者字段保留 DanDan Liu 和 Pan Lihu。正式 PDF 对应署名为 Dandan Liu 和 Lihu Pan，顺序一致。

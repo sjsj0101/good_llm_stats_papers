@@ -409,7 +409,7 @@ coverage:
   venue_group: cs-conference
   year: 2025
   status: partial
-  included_count: 7
+  included_count: 8
   official_issue_audit_complete: false
   search_logs:
   - venue: NeurIPS
@@ -458,6 +458,12 @@ coverage:
     source_urls:
     - https://proceedings.neurips.cc/paper_files/paper/2025/hash/5bf234ecf83cd77bc5b77a24ba9338b0-Abstract-Conference.html
     notes: Supplemental search for LLM behavioral/economic simulation applications.
+  - date: '2026-12-18'
+    queries:
+    - Scaling Up Active Testing to Large Language Models
+    source_urls:
+    - https://proceedings.neurips.cc/paper_files/paper/2025/hash/fdb11be1acf5e3724737dd585e590146-Abstract-Conference.html
+    notes: Followed a reference from prediction-powered active testing. Verified the NeurIPS main track, DOI and risk estimation method. Coverage remains partial.
   verified_article_urls:
   - https://proceedings.neurips.cc/paper_files/paper/2025/hash/823a3d2cf462fb815978314023e48f65-Abstract-Conference.html
   - https://proceedings.neurips.cc/paper_files/paper/2025/hash/2e5911cb61db978c225cf62b6c029192-Abstract-Conference.html
@@ -466,6 +472,7 @@ coverage:
   - https://proceedings.neurips.cc/paper_files/paper/2025/hash/3380e8116452e0efbf36f35d95e88c94-Abstract-Conference.html
   - https://proceedings.neurips.cc/paper_files/paper/2025/hash/18b3b2947174ae9b1a8fc91ff89f4eb6-Abstract-Conference.html
   - https://proceedings.neurips.cc/paper_files/paper/2025/hash/5bf234ecf83cd77bc5b77a24ba9338b0-Abstract-Conference.html
+  - https://proceedings.neurips.cc/paper_files/paper/2025/hash/fdb11be1acf5e3724737dd585e590146-Abstract-Conference.html
   gap_zh: 未逐项核对全部卷期/会议录及所有 track；零收录不代表零相关论文。
 - venue: NeurIPS
   venue_group: cs-conference
