@@ -8,7 +8,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 
 2022–2026 · 计算机、统计、经济与营销：方法和应用
 
-[![Papers](https://img.shields.io/badge/Papers-92-0B7285?style=flat-square)](#paper-index) [![Target%20venues](https://img.shields.io/badge/Target_venues-33-364FC7?style=flat-square)](docs/coverage.md) [![Verified](https://img.shields.io/badge/Verified-2026--09--09-5F3DC4?style=flat-square)](data/coverage.yaml) [![License](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
+[![Papers](https://img.shields.io/badge/Papers-94-0B7285?style=flat-square)](#paper-index) [![Target%20venues](https://img.shields.io/badge/Target_venues-33-364FC7?style=flat-square)](docs/coverage.md) [![Verified](https://img.shields.io/badge/Verified-2026--09--09-5F3DC4?style=flat-square)](data/coverage.yaml) [![License](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
 
 [**Suggest a Paper**](https://github.com/sjsj0101/good_llm_stats_papers/issues/new?template=paper-suggestion.yml)
 
@@ -28,8 +28,8 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 
 | Metric | Value |
 | --- | ---: |
-| 主目录论文 | 92 |
-| 正式发表 / 官方已接收稿 | 91 / 1 |
+| 主目录论文 | 94 |
+| 正式发表 / 官方已接收稿 | 93 / 1 |
 | 补充 / 待核验 | 53 / 1 |
 | 目标 venue / 年份单元 | 33 / 165 |
 | 基础检索截止日 | 2026-09-09 |
@@ -48,14 +48,14 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 
 - [LLM 辅助统计推断](topics/stats-inference.md)：27 篇
 - [统计学习理论与上下文学习](topics/statistical-theory.md)：23 篇
-- [不确定性、校准与统计评测](topics/uncertainty.md)：28 篇
+- [不确定性、校准与统计评测](topics/uncertainty.md)：30 篇
 - [因果发现与识别](topics/causal-discovery.md)：12 篇
 - [因果估计与推断](topics/causal-estimation.md)：12 篇
 - [因果推理能力与评测](topics/causal-reasoning.md)：18 篇
 - [LLM 的因果与概率分析](topics/causal-llm-analysis.md)：9 篇
-- [合成数据与调查有效性](topics/synthetic-data.md)：13 篇
+- [合成数据与调查有效性](topics/synthetic-data.md)：15 篇
 - [营销研究与消费者洞察](topics/marketing.md)：7 篇
-- [LLM 行为、经济与社会模拟](topics/simulation.md)：9 篇
+- [LLM 行为、经济与社会模拟](topics/simulation.md)：11 篇
 
 主题允许交叉，数量不可直接相加。
 
@@ -70,7 +70,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 | UAI | [1](papers/2026/uai.md) | [2](papers/2025/uai.md) | [1](papers/2024/uai.md) | 0 | 0 |
 | COLT | [1](papers/2026/colt.md) | 0 | [1](papers/2024/colt.md) | 0 | 0 |
 | CLeaR | [2](papers/2026/clear.md) | [1](papers/2025/clear.md) | 0 | 0 | 0 |
-| ACL | [4](papers/2026/acl.md) | [1](papers/2025/acl.md) | [1](papers/2024/acl.md) | 0 | 0 |
+| ACL | [5](papers/2026/acl.md) | [1](papers/2025/acl.md) | [1](papers/2024/acl.md) | 0 | 0 |
 | EMNLP | 0 | [1](papers/2025/emnlp.md) | [1](papers/2024/emnlp.md) | [1](papers/2023/emnlp.md) | 0 |
 | NAACL | 0 | 0 | [2](papers/2024/naacl.md) | 0 | 0 |
 | AAAI | [1](papers/2026/aaai.md) | [1](papers/2025/aaai.md) | 0 | 0 | 0 |
@@ -78,7 +78,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 | KDD | 0 | [1](papers/2025/kdd.md) | 0 | 0 | 0 |
 | JMLR | [1](papers/2026/jmlr.md) | 0 | [1](papers/2024/jmlr.md) | 0 | 0 |
 | TMLR | 0 | 0 | [2](papers/2024/tmlr.md) | [1](papers/2023/tmlr.md) | 0 |
-| TACL | 0 | 0 | 0 | 0 | 0 |
+| TACL | [1](papers/2026/tacl.md) | 0 | 0 | 0 | 0 |
 | AER | 0 | 0 | 0 | 0 | 0 |
 | Econometrica | 0 | 0 | 0 | 0 | 0 |
 | QJE | 0 | 0 | 0 | 0 | 0 |
@@ -102,6 +102,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 ## Browse by Year and Venue
 
 - **2026** · [UAI](papers/2026/uai.md) — 1 篇
+- **2026** · [TACL](papers/2026/tacl.md) — 1 篇
 - **2026** · [NeurIPS](papers/2026/neurips.md) — 1 篇
 - **2026** · [Marketing Science](papers/2026/marketing-science.md) — 1 篇
 - **2026** · [Journal of Marketing Research](papers/2026/journal-of-marketing-research.md) — 1 篇
@@ -113,7 +114,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 - **2026** · [CLeaR](papers/2026/clear.md) — 2 篇
 - **2026** · [Biometrika](papers/2026/biometrika.md) — 1 篇
 - **2026** · [AISTATS](papers/2026/aistats.md) — 2 篇
-- **2026** · [ACL](papers/2026/acl.md) — 4 篇
+- **2026** · [ACL](papers/2026/acl.md) — 5 篇
 - **2026** · [AAAI](papers/2026/aaai.md) — 1 篇
 - **2025** · [UAI](papers/2025/uai.md) — 2 篇
 - **2025** · [NeurIPS](papers/2025/neurips.md) — 8 篇
@@ -170,6 +171,12 @@ python3 scripts/render.py --check
 | 年份 / Venue | 论文 | 方法或应用与 LLM 的关系 |
 | --- | --- | --- |
 | 2026 · UAI | [Leveraging Large Language Models for Causal Discovery: a Constraint-based, Argumentation-driven Approach](https://proceedings.mlr.press/v337/li26e.html) | 提出 ABAPC-LLM，将 LLM 从变量名和描述提取的语义结构约束作为不完美专家意见，与统计证据通过因果假设论证框架保守整合。 |
+
+### TACL 2026
+
+| 年份 / Venue | 论文 | 方法或应用与 LLM 的关系 |
+| --- | --- | --- |
+| 2026 · TACL | [Psychometric Item Validation Using Virtual Respondents with Trait-Response Mediators](https://aclanthology.org/2026.tacl-1.63/) | 相同心理特质可以通过不同途径影响作答。作者让虚拟受访者分别模拟这些途径，筛查回答与目标特质的关联能否保持稳定，并报告这种筛选有助于识别合适的量表题目。 |
 
 ### NeurIPS 2026
 
@@ -247,6 +254,7 @@ python3 scripts/render.py --check
 | 2026 · ACL | [Can Large Language Models Infer Causal Relationships from Real-World Text?](https://aclanthology.org/2026.acl-long.1003/) | 构建来自真实学术文献的 ReCITE 基准，按显式性、关系数量、文本长度和领域评估 LLM 从复杂文本推断因果关系。 |
 | 2026 · ACL | [METER: Evaluating Multi-Level Contextual Causal Reasoning in Large Language Models](https://aclanthology.org/2026.acl-long.1668/) | 提出 METER，在统一上下文中覆盖因果阶梯三层，并结合错误模式与内部信息流追踪分析 LLM 随层级上升的性能退化。 |
 | 2026 · ACL | [NoisyCausal: A Benchmark for Evaluating Causal Reasoning Under Structured Noise](https://aclanthology.org/2026.acl-long.1833/) | 构建从真值因果图生成、含干扰项、数值扰动、混杂与部分可观测性的 NoisyCausal，并提出显式构图后再推理的模块化方法。 |
+| 2026 · ACL | [Survey Response Generation: Generating Closed-Ended Survey Responses In-Silico with Large Language Models](https://aclanthology.org/2026.acl-long.1927/) | 同一份封闭式问卷，如何让模型选出答案会影响模拟结果。作者报告，在所测政治态度调查中，限定可选答案的生成方法总体表现较好，要求给出推理过程的收益并不稳定。 |
 | 2026 · ACL | [Valid Survey Simulations with Limited Human Data: The Roles of Prompting, Fine-Tuning, and Rectification](https://aclanthology.org/2026.acl-long.498/) | 比较LLM调查回答的提示、微调与PPI式事后校正，显示仅合成带来显著偏差，而把多数有限真人预算用于校正可大幅降低总体均值估计偏差。 |
 
 ### AAAI 2026

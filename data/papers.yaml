@@ -4877,3 +4877,107 @@
     official_url: https://proceedings.neurips.cc/paper_files/paper/2025/hash/fdb11be1acf5e3724737dd585e590146-Abstract-Conference.html
     paper_url: https://proceedings.neurips.cc/paper_files/paper/2025/file/fdb11be1acf5e3724737dd585e590146-Paper-Conference.pdf
   notes: 末位作者在会议目录为 Thomas Rainforth，PDF 和 arXiv 署名 Tom Rainforth，按会议目录记录。
+- work_id: w-4f8aa65323c9
+  title: 'Survey Response Generation: Generating Closed-Ended Survey Responses In-Silico with Large Language Models'
+  authors:
+  - Georg Ahnert
+  - Anna-Carolina Haensch
+  - Barbara Plank
+  - Markus Strohmaier
+  venue_group: cs-conference
+  venue: ACL
+  year: 2026
+  track: main
+  publication_status: published
+  doi: 10.18653/v1/2026.acl-long.1927
+  official_url: https://aclanthology.org/2026.acl-long.1927/
+  paper_url: https://aclanthology.org/2026.acl-long.1927.pdf
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - simulation
+  - synthetic-data
+  - uncertainty
+  summary_zh: 同一份封闭式问卷，如何让模型选出答案会影响模拟结果。作者报告，在所测政治态度调查中，限定可选答案的生成方法总体表现较好，要求给出推理过程的收益并不稳定。
+  llm_role_zh: 充当虚拟受访者，按不同作答规则选择问卷选项。
+  method_zh: 比较不同生成和选项读取方式，分别检查模型与真人在个体和亚群体层面的吻合程度。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: 'ACL 2026 main proceedings, Volume 1: Long Papers, pp. 41554–41577. Checked the abstract, response method table and selected comparisons in the official PDF.'
+  scope_decision: include
+  decision_reason_zh: 研究问卷模拟的作答规则如何影响统计比较，可用于设计生成与评估流程。
+  limitations_zh: 实验限于所选开放权重模型和政治态度调查。亚群体分布相近无法保证个体答案准确，未复现。
+  verified_on: '2026-12-20'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.acl-long.1927/
+  - https://aclanthology.org/2026.acl-long.1927.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: ACL
+    year: 2026
+    track: main
+    publication_status: published
+    doi: 10.18653/v1/2026.acl-long.1927
+    official_url: https://aclanthology.org/2026.acl-long.1927/
+    paper_url: https://aclanthology.org/2026.acl-long.1927.pdf
+- work_id: w-e9e406f11025
+  title: Psychometric Item Validation Using Virtual Respondents with Trait-Response Mediators
+  authors:
+  - Sungjib Lim
+  - Woojung Song
+  - Eun-Ju Lee
+  - Yohan Jo
+  venue_group: cs-journal
+  venue: TACL
+  year: 2026
+  track: journal
+  publication_status: published
+  doi: 10.1162/tacl.a.733
+  official_url: https://aclanthology.org/2026.tacl-1.63/
+  paper_url: https://aclanthology.org/2026.tacl-1.63.pdf
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - simulation
+  - synthetic-data
+  - uncertainty
+  summary_zh: 相同心理特质可以通过不同途径影响作答。作者让虚拟受访者分别模拟这些途径，筛查回答与目标特质的关联能否保持稳定，并报告这种筛选有助于识别合适的量表题目。
+  llm_role_zh: 生成连接特质与回答的中介因素，并模拟具有不同中介因素的受访者。
+  method_zh: 在不同中介情境下重复作答，比较题项与预设特质的相关性，考查题项筛选的稳健性。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: TACL 2026, vol. 14, pp. 1390–1412. ACL Anthology abstract and official PDF section 9 on limitations. The issue year is confirmed, the exact first online date was not verified.
+  scope_decision: include
+  decision_reason_zh: 把虚拟受访者用于量表题项效度评价，直接考察模拟数据支持测量决策的条件。
+  limitations_zh: 作者仅测试英文题项和所选心理理论。模型内部的稳定关联不足以确立真人样本或跨文化测量效度，未复现。
+  verified_on: '2026-12-20'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.tacl-1.63/
+  - https://aclanthology.org/2026.tacl-1.63.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    issue_year: 2026
+  publication_records:
+  - venue: TACL
+    year: 2026
+    track: journal
+    publication_status: published
+    doi: 10.1162/tacl.a.733
+    official_url: https://aclanthology.org/2026.tacl-1.63/
+    paper_url: https://aclanthology.org/2026.tacl-1.63.pdf

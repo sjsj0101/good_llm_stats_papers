@@ -1842,7 +1842,7 @@ coverage:
   venue_group: cs-conference
   year: 2026
   status: partial
-  included_count: 4
+  included_count: 5
   official_issue_audit_complete: false
   search_logs:
   - venue: ACL
@@ -1865,12 +1865,22 @@ coverage:
     status: partial
     notes: Main long-paper and Findings tracks were distinguished explicitly. Two
       Findings papers are stored with scope_decision=supplement.
+  - date: '2026-12-20'
+    years:
+    - 2026
+    queries:
+    - 'Survey Response Generation: Generating Closed-Ended Survey Responses In-Silico with Large Language Models'
+    source_urls:
+    - https://aclanthology.org/2026.acl-long.1927/
+    status: partial
+    notes: Checked the individual publication in ACL Anthology. The full volume was not screened.
   verified_article_urls:
   - https://aclanthology.org/2026.acl-long.1003/
   - https://aclanthology.org/2026.acl-long.1668/
   - https://aclanthology.org/2026.acl-long.1833/
   - https://aclanthology.org/2026.acl-long.498/
-  gap_zh: 未逐项核对全部卷期/会议录及所有 track；零收录不代表零相关论文。2026 仅截至 9 月 9 日；尚未公开的录用/发表记录不计入。
+  - https://aclanthology.org/2026.acl-long.1927/
+  gap_zh: 仅补核所列论文，尚未逐篇筛查 2026 年完整卷次或全部分轨。
 - venue: EMNLP
   venue_group: cs-conference
   year: 2022
@@ -3446,8 +3456,8 @@ coverage:
 - venue: TACL
   venue_group: cs-journal
   year: 2026
-  status: search-only
-  included_count: 0
+  status: partial
+  included_count: 1
   official_issue_audit_complete: false
   search_logs:
   - venue: TACL
@@ -3495,8 +3505,18 @@ coverage:
     source_urls: []
     status: search-only
     notes: 跨年份定向搜索；单篇发现后核验。没有逐年抓取全部目录；01/02 与 root-kdd-verification 日志共同保存结果。
-  verified_article_urls: []
-  gap_zh: 未逐项核对全部卷期/会议录及所有 track；零收录不代表零相关论文。2026 仅截至 9 月 9 日；尚未公开的录用/发表记录不计入。
+  - date: '2026-12-20'
+    years:
+    - 2026
+    queries:
+    - Psychometric Item Validation Using Virtual Respondents with Trait-Response Mediators
+    source_urls:
+    - https://aclanthology.org/2026.tacl-1.63/
+    status: partial
+    notes: Checked the individual publication in ACL Anthology. The full volume was not screened.
+  verified_article_urls:
+  - https://aclanthology.org/2026.tacl-1.63/
+  gap_zh: 仅补核所列论文，尚未逐篇筛查 2026 年完整卷次或全部分轨。
 - venue: AER
   venue_group: economics
   year: 2022
