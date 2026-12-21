@@ -1842,7 +1842,7 @@ coverage:
   venue_group: cs-conference
   year: 2026
   status: partial
-  included_count: 5
+  included_count: 7
   official_issue_audit_complete: false
   search_logs:
   - venue: ACL
@@ -1874,12 +1874,32 @@ coverage:
     - https://aclanthology.org/2026.acl-long.1927/
     status: partial
     notes: Checked the individual publication in ACL Anthology. The full volume was not screened.
+  - date: '2026-12-21'
+    years:
+    - 2026
+    queries:
+    - Quantifying Aleatoric Uncertainty of In-Context Learning for Robust Measure of LLM Prediction Confidence
+    source_urls:
+    - https://aclanthology.org/2026.acl-long.95/
+    status: partial
+    notes: Checked the individual publication in ACL Anthology. The full volume was not screened.
+  - date: '2026-12-21'
+    years:
+    - 2026
+    queries:
+    - 'Demystifying Uncertainty in LLMs: Active Calibration between Concepts and Human Evaluations'
+    source_urls:
+    - https://aclanthology.org/2026.acl-long.259/
+    status: partial
+    notes: Checked the individual publication in ACL Anthology. The full volume was not screened.
   verified_article_urls:
   - https://aclanthology.org/2026.acl-long.1003/
   - https://aclanthology.org/2026.acl-long.1668/
   - https://aclanthology.org/2026.acl-long.1833/
   - https://aclanthology.org/2026.acl-long.498/
   - https://aclanthology.org/2026.acl-long.1927/
+  - https://aclanthology.org/2026.acl-long.95/
+  - https://aclanthology.org/2026.acl-long.259/
   gap_zh: 仅补核所列论文，尚未逐篇筛查 2026 年完整卷次或全部分轨。
 - venue: EMNLP
   venue_group: cs-conference

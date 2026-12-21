@@ -4981,3 +4981,109 @@
     doi: 10.1162/tacl.a.733
     official_url: https://aclanthology.org/2026.tacl-1.63/
     paper_url: https://aclanthology.org/2026.tacl-1.63.pdf
+- work_id: w-10e39ad48ff6
+  title: Quantifying Aleatoric Uncertainty of In-Context Learning for Robust Measure of LLM Prediction Confidence
+  authors:
+  - Jinseok Chung
+  - Minkyoung Song
+  - Hyunji Jung
+  - Namhoon Lee
+  venue_group: cs-conference
+  venue: ACL
+  year: 2026
+  track: main
+  publication_status: published
+  doi: 10.18653/v1/2026.acl-long.95
+  official_url: https://aclanthology.org/2026.acl-long.95/
+  paper_url: https://aclanthology.org/2026.acl-long.95.pdf
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - uncertainty
+  - stats-inference
+  summary_zh: 少样本提示后的低置信度可能来自数据噪声，也可能来自模型没学会任务。作者用模型内部表示估计前一种不确定性，在合成任务和真实数据上分别检验两种来源。
+  llm_role_zh: LLM 根据上下文示例做预测，其内部表示提供潜在任务的信息。
+  method_zh: 用自函数向量近似对潜在任务的后验采样，再估计给定任务时预测中仍存在的随机性。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: ACL 2026 Long Papers, pp. 2090–2108, abstract and PDF p. 9 (Limitations).
+  scope_decision: include
+  decision_reason_zh: 直接研究如何从模型预测中分离数据噪声与模型认知不足，并设计可分别评估二者的实验。
+  limitations_zh: 函数向量对后验的近似是间接的，干预层和注意力头数量需逐模型调节。未复现。
+  verified_on: '2026-12-21'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.acl-long.95/
+  - https://aclanthology.org/2026.acl-long.95.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: ACL
+    year: 2026
+    track: main
+    publication_status: published
+    doi: 10.18653/v1/2026.acl-long.95
+    official_url: https://aclanthology.org/2026.acl-long.95/
+    paper_url: https://aclanthology.org/2026.acl-long.95.pdf
+- work_id: w-6efb1629dc5d
+  title: 'Demystifying Uncertainty in LLMs: Active Calibration between Concepts and Human Evaluations'
+  authors:
+  - Pengqi Li
+  - Lizhong Ding
+  - Zhehao Zhou
+  - Chunhui Zhang
+  - Jiarun Fu
+  - Hao Li
+  - Ye Yuan
+  - Guoren Wang
+  venue_group: cs-conference
+  venue: ACL
+  year: 2026
+  track: main
+  publication_status: published
+  doi: 10.18653/v1/2026.acl-long.259
+  official_url: https://aclanthology.org/2026.acl-long.259/
+  paper_url: https://aclanthology.org/2026.acl-long.259.pdf
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - uncertainty
+  - stats-inference
+  summary_zh: 信息不全时，模型可以先问一个澄清问题。作者用校准误差选择追问内容，报告互动后模型对任务的判断与评价信号更一致。
+  llm_role_zh: LLM 既是待校准的预测者，也在实验中扮演回答澄清问题的用户。
+  method_zh: 以模型密度估计与评价信号的偏差刻画不确定性，比较静态预测与按校准误差选择问题的交互策略。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: ACL 2026 Long Papers, pp. 5726–5759, abstract and PDF p. 9 (Limitations).
+  scope_decision: include
+  decision_reason_zh: 把概率校准与主动选取信息联系起来，可用于评估追问能否改善不完整输入下的预测。
+  limitations_zh: 实验用模型模拟人类回答，含糊问题可能让模拟者也出错。研究限于单个模型，真实用户场景仍需验证。未复现。
+  verified_on: '2026-12-21'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.acl-long.259/
+  - https://aclanthology.org/2026.acl-long.259.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: ACL
+    year: 2026
+    track: main
+    publication_status: published
+    doi: 10.18653/v1/2026.acl-long.259
+    official_url: https://aclanthology.org/2026.acl-long.259/
+    paper_url: https://aclanthology.org/2026.acl-long.259.pdf
