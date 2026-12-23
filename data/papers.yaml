@@ -5087,3 +5087,165 @@
     doi: 10.18653/v1/2026.acl-long.259
     official_url: https://aclanthology.org/2026.acl-long.259/
     paper_url: https://aclanthology.org/2026.acl-long.259.pdf
+- work_id: w-14f4587bdbc1
+  title: Conformalized Large Language Models under Configuration Shift
+  authors:
+  - Yuqicheng Zhu
+  - Jialin Yu
+  - Lin Li
+  - Gengyuan Zhang
+  - Zhen Yang
+  - Steffen Staab
+  - Puneet K. Dokania
+  - Philip Torr
+  - Jie Tang
+  - Evgeny Kharlamov
+  venue_group: cs-conference
+  venue: EMNLP
+  year: 2026
+  track: main
+  publication_status: published
+  doi: 10.18653/2026.emnlp-main.786
+  official_url: https://aclanthology.org/2026.emnlp-main.786/
+  paper_url: https://aclanthology.org/2026.emnlp-main.786.pdf
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - uncertainty
+  - stats-inference
+  summary_zh: 作者改变提示模板、解码温度和权重量化方式，发现沿用旧配置的校准结果时，预测集合可能漏掉更多正确答案，集合大小却变化不大。
+  llm_role_zh: 语言模型按不同推理配置生成答案和用于校准的分数。
+  method_zh: 比较校准和部署阶段的分数分布，用估计出的分布差异诊断覆盖率损失，再检验重新校准和组合校准结果的策略。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: EMNLP 2026 main, pp. 18261–18289, abstract and Limitations (PDF 9).
+  scope_decision: include
+  decision_reason_zh: 展示在输入分布相近的情况下，推理配置变化也可能破坏共形预测依赖的可交换性。
+  limitations_zh: 文中的总体界限与实验中使用的有限样本估计有区别，后者只能帮助判断偏移程度。未复现。
+  verified_on: '2026-12-23'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.emnlp-main.786/
+  - https://aclanthology.org/2026.emnlp-main.786.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: EMNLP
+    year: 2026
+    track: main
+    publication_status: published
+    doi: 10.18653/2026.emnlp-main.786
+    official_url: https://aclanthology.org/2026.emnlp-main.786/
+    paper_url: https://aclanthology.org/2026.emnlp-main.786.pdf
+- work_id: w-ade371ac9f60
+  title: Per-Step Conformal Calibration Does Not Transfer to Agent Trajectories
+  authors:
+  - Li Ning
+  - Yang Liu
+  - Dongxin Guo
+  - Yu Wu
+  - SM Yiu
+  - Jikun Wu
+  venue_group: cs-conference
+  venue: EMNLP
+  year: 2026
+  track: main
+  publication_status: published
+  doi: 10.18653/2026.emnlp-main.1808
+  official_url: https://aclanthology.org/2026.emnlp-main.1808/
+  paper_url: https://aclanthology.org/2026.emnlp-main.1808.pdf
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - uncertainty
+  - stats-inference
+  summary_zh: 逐步校准的智能体连续行动时，整条轨迹中至少一次超出阈值的概率会随步骤累积。作者报告，按步骤分配错误概率能改善所测任务的整段覆盖。
+  llm_role_zh: 语言模型智能体生成连续动作，前面的动作还可能改变后续状态。
+  method_zh: 分别分析独立重采样、协变量偏移和依赖状态的转移，用逐步分配的误差预算控制整条轨迹越界的风险。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: EMNLP 2026 main, pp. 41197–41215, abstract and Limitations (PDF 9–10).
+  scope_decision: include
+  decision_reason_zh: 区分单步边际覆盖与整段同时覆盖，说明多步系统需要单独确定校准目标。
+  limitations_zh: 需要检查初始状态的可交换性和分布漂移的估计质量。轨迹分数受控也不保证任务成功。未复现。
+  verified_on: '2026-12-23'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.emnlp-main.1808/
+  - https://aclanthology.org/2026.emnlp-main.1808.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: EMNLP
+    year: 2026
+    track: main
+    publication_status: published
+    doi: 10.18653/2026.emnlp-main.1808
+    official_url: https://aclanthology.org/2026.emnlp-main.1808/
+    paper_url: https://aclanthology.org/2026.emnlp-main.1808.pdf
+- work_id: w-2dc3c8e440f8
+  title: 'CAS: Conformalized Agentic Search via Adaptive Retrieval and Policy Weighting'
+  authors:
+  - Zixi Zhu
+  - Jiayuan Su
+  - Jian Zhang
+  - Yu Lin
+  - Hongwei Wang
+  venue_group: cs-conference
+  venue: EMNLP
+  year: 2026
+  track: main
+  publication_status: published
+  doi: 10.18653/2026.emnlp-main.1054
+  official_url: https://aclanthology.org/2026.emnlp-main.1054/
+  paper_url: https://aclanthology.org/2026.emnlp-main.1054.pdf
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - uncertainty
+  - stats-inference
+  summary_zh: 作者让搜索智能体随问题调整保留的文档数量，并用校准后的答案置信信息调整训练。文中报告，所测问答任务的准确率提高，重复搜索减少。
+  llm_role_zh: 语言模型决定下一次检索和最终回答，训练时利用整条检索轨迹的信息。
+  method_zh: 在检索阶段按自适应预测集选取文档，训练阶段用自适应共形推断衡量答案置信度，降低低置信轨迹的权重。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: EMNLP 2026 main, pp. 24191–24210, abstract and Limitations (PDF 9).
+  scope_decision: include
+  decision_reason_zh: 将证据集合的覆盖与答案置信度分别纳入检索和策略训练，便于分析校准如何改变决策。
+  limitations_zh: 主要证据来自开放域问答，专业文献检索中的证据完整性仍需单独评估。未复现。
+  verified_on: '2026-12-23'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.emnlp-main.1054/
+  - https://aclanthology.org/2026.emnlp-main.1054.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: EMNLP
+    year: 2026
+    track: main
+    publication_status: published
+    doi: 10.18653/2026.emnlp-main.1054
+    official_url: https://aclanthology.org/2026.emnlp-main.1054/
+    paper_url: https://aclanthology.org/2026.emnlp-main.1054.pdf

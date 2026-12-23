@@ -2026,8 +2026,8 @@ coverage:
 - venue: EMNLP
   venue_group: cs-conference
   year: 2026
-  status: search-only
-  included_count: 0
+  status: partial
+  included_count: 3
   official_issue_audit_complete: false
   search_logs:
   - venue: EMNLP
@@ -2049,8 +2049,38 @@ coverage:
     notes: One 2024 main paper and one 2025 Findings supplement retained. The 2023
       ChatGPT causal-reasoning Findings paper was verified but left in evidence notes
       to keep the catalog bounded.
-  verified_article_urls: []
-  gap_zh: 未逐项核对全部卷期/会议录及所有 track；零收录不代表零相关论文。2026 仅截至 9 月 9 日；尚未公开的录用/发表记录不计入。
+  - date: '2026-12-23'
+    years:
+    - 2026
+    queries:
+    - Conformalized Large Language Models under Configuration Shift
+    source_urls:
+    - https://aclanthology.org/2026.emnlp-main.786/
+    status: partial
+    notes: Checked the individual publication in ACL Anthology. The full volume was not screened.
+  - date: '2026-12-23'
+    years:
+    - 2026
+    queries:
+    - Per-Step Conformal Calibration Does Not Transfer to Agent Trajectories
+    source_urls:
+    - https://aclanthology.org/2026.emnlp-main.1808/
+    status: partial
+    notes: Checked the individual publication in ACL Anthology. The full volume was not screened.
+  - date: '2026-12-23'
+    years:
+    - 2026
+    queries:
+    - 'CAS: Conformalized Agentic Search via Adaptive Retrieval and Policy Weighting'
+    source_urls:
+    - https://aclanthology.org/2026.emnlp-main.1054/
+    status: partial
+    notes: Checked the individual publication in ACL Anthology. The full volume was not screened.
+  verified_article_urls:
+  - https://aclanthology.org/2026.emnlp-main.786/
+  - https://aclanthology.org/2026.emnlp-main.1808/
+  - https://aclanthology.org/2026.emnlp-main.1054/
+  gap_zh: 仅补核所列论文，尚未逐篇筛查 2026 年完整卷次或全部分轨。
 - venue: NAACL
   venue_group: cs-conference
   year: 2022

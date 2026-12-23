@@ -8,7 +8,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 
 2022–2026 · 计算机、统计、经济与营销：方法和应用
 
-[![Papers](https://img.shields.io/badge/Papers-96-0B7285?style=flat-square)](#paper-index) [![Target%20venues](https://img.shields.io/badge/Target_venues-33-364FC7?style=flat-square)](docs/coverage.md) [![Verified](https://img.shields.io/badge/Verified-2026--09--09-5F3DC4?style=flat-square)](data/coverage.yaml) [![License](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
+[![Papers](https://img.shields.io/badge/Papers-99-0B7285?style=flat-square)](#paper-index) [![Target%20venues](https://img.shields.io/badge/Target_venues-33-364FC7?style=flat-square)](docs/coverage.md) [![Verified](https://img.shields.io/badge/Verified-2026--09--09-5F3DC4?style=flat-square)](data/coverage.yaml) [![License](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
 
 [**Suggest a Paper**](https://github.com/sjsj0101/good_llm_stats_papers/issues/new?template=paper-suggestion.yml)
 
@@ -28,8 +28,8 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 
 | Metric | Value |
 | --- | ---: |
-| 主目录论文 | 96 |
-| 正式发表 / 官方已接收稿 | 95 / 1 |
+| 主目录论文 | 99 |
+| 正式发表 / 官方已接收稿 | 98 / 1 |
 | 补充 / 待核验 | 53 / 1 |
 | 目标 venue / 年份单元 | 33 / 165 |
 | 基础检索截止日 | 2026-09-09 |
@@ -46,9 +46,9 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 
 ## Browse by Topic
 
-- [LLM 辅助统计推断](topics/stats-inference.md)：29 篇
+- [LLM 辅助统计推断](topics/stats-inference.md)：32 篇
 - [统计学习理论与上下文学习](topics/statistical-theory.md)：23 篇
-- [不确定性、校准与统计评测](topics/uncertainty.md)：32 篇
+- [不确定性、校准与统计评测](topics/uncertainty.md)：35 篇
 - [因果发现与识别](topics/causal-discovery.md)：12 篇
 - [因果估计与推断](topics/causal-estimation.md)：12 篇
 - [因果推理能力与评测](topics/causal-reasoning.md)：18 篇
@@ -71,7 +71,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 | COLT | [1](papers/2026/colt.md) | 0 | [1](papers/2024/colt.md) | 0 | 0 |
 | CLeaR | [2](papers/2026/clear.md) | [1](papers/2025/clear.md) | 0 | 0 | 0 |
 | ACL | [7](papers/2026/acl.md) | [1](papers/2025/acl.md) | [1](papers/2024/acl.md) | 0 | 0 |
-| EMNLP | 0 | [1](papers/2025/emnlp.md) | [1](papers/2024/emnlp.md) | [1](papers/2023/emnlp.md) | 0 |
+| EMNLP | [3](papers/2026/emnlp.md) | [1](papers/2025/emnlp.md) | [1](papers/2024/emnlp.md) | [1](papers/2023/emnlp.md) | 0 |
 | NAACL | 0 | 0 | [2](papers/2024/naacl.md) | 0 | 0 |
 | AAAI | [1](papers/2026/aaai.md) | [1](papers/2025/aaai.md) | 0 | 0 | 0 |
 | IJCAI | 0 | [1](papers/2025/ijcai.md) | 0 | 0 | 0 |
@@ -110,6 +110,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 - **2026** · [JASA](papers/2026/jasa.md) — 2 篇
 - **2026** · [ICML](papers/2026/icml.md) — 1 篇
 - **2026** · [ICLR](papers/2026/iclr.md) — 1 篇
+- **2026** · [EMNLP](papers/2026/emnlp.md) — 3 篇
 - **2026** · [COLT](papers/2026/colt.md) — 1 篇
 - **2026** · [CLeaR](papers/2026/clear.md) — 2 篇
 - **2026** · [Biometrika](papers/2026/biometrika.md) — 1 篇
@@ -220,6 +221,14 @@ python3 scripts/render.py --check
 | 年份 / Venue | 论文 | 方法或应用与 LLM 的关系 |
 | --- | --- | --- |
 | 2026 · ICLR | [Multiple-Prediction-Powered Inference](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d79ead018586772763ee1e486bd12b3a-Abstract-Conference.html) | 在昂贵高质量测量与多个成本、精度和相关性不同的预测代理之间分配预算，构造多预测器辅助估计。作者在LLM评测中比较估计误差，并给出MultiPPI的条件性理论分析。 |
+
+### EMNLP 2026
+
+| 年份 / Venue | 论文 | 方法或应用与 LLM 的关系 |
+| --- | --- | --- |
+| 2026 · EMNLP | [CAS: Conformalized Agentic Search via Adaptive Retrieval and Policy Weighting](https://aclanthology.org/2026.emnlp-main.1054/) | 作者让搜索智能体随问题调整保留的文档数量，并用校准后的答案置信信息调整训练。文中报告，所测问答任务的准确率提高，重复搜索减少。 |
+| 2026 · EMNLP | [Conformalized Large Language Models under Configuration Shift](https://aclanthology.org/2026.emnlp-main.786/) | 作者改变提示模板、解码温度和权重量化方式，发现沿用旧配置的校准结果时，预测集合可能漏掉更多正确答案，集合大小却变化不大。 |
+| 2026 · EMNLP | [Per-Step Conformal Calibration Does Not Transfer to Agent Trajectories](https://aclanthology.org/2026.emnlp-main.1808/) | 逐步校准的智能体连续行动时，整条轨迹中至少一次超出阈值的概率会随步骤累积。作者报告，按步骤分配错误概率能改善所测任务的整段覆盖。 |
 
 ### COLT 2026
 
