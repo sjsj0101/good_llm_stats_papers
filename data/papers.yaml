@@ -5249,3 +5249,110 @@
     doi: 10.18653/2026.emnlp-main.1054
     official_url: https://aclanthology.org/2026.emnlp-main.1054/
     paper_url: https://aclanthology.org/2026.emnlp-main.1054.pdf
+- work_id: w-626cf8424776
+  title: Understanding Reliability in LLM-based Human Behavior Simulation
+  authors:
+  - Pei Wang
+  - Lei Wang
+  - Yuanzi Li
+  - Xu Chen
+  venue_group: cs-conference
+  venue: EMNLP
+  year: 2026
+  track: main
+  publication_status: published
+  doi: 10.18653/2026.emnlp-main.1269
+  official_url: https://aclanthology.org/2026.emnlp-main.1269/
+  paper_url: https://aclanthology.org/2026.emnlp-main.1269.pdf
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - simulation
+  - synthetic-data
+  - stats-inference
+  summary_zh: 作者用 ReliMap 分开考察模型能否模拟某个人的回答，以及汇总后的回答能否匹配群体分布。提供个人特征可以减少部分偏差，但个体预测改善时，群体分布也可能偏得更远。
+  llm_role_zh: 语言模型根据个人资料模拟受访者回答及行为反应。
+  method_zh: 改变模型能力、个人资料完整程度和群体覆盖范围，对比个体层面的预测与汇总分布误差，并用真实回答的抽样结果作参照。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: EMNLP 2026 main, pp. 28919–28936, abstract and PDF p. 8, Finding 6.
+  scope_decision: include
+  decision_reason_zh: 把合成样本数量造成的波动与模拟人群的系统性偏差分开评估，适合检查模拟调查的外推条件。
+  limitations_zh: 研究结论受任务、目标人群和可用资料限制。增加模拟人数仍可能保留系统性偏差。未复现。
+  verified_on: '2026-12-24'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.emnlp-main.1269/
+  - https://aclanthology.org/2026.emnlp-main.1269.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: EMNLP
+    year: 2026
+    track: main
+    publication_status: published
+    doi: 10.18653/2026.emnlp-main.1269
+    official_url: https://aclanthology.org/2026.emnlp-main.1269/
+    paper_url: https://aclanthology.org/2026.emnlp-main.1269.pdf
+- work_id: w-309e5542f279
+  title: 'When Accuracy Aligns and Fails: Diagnosing Human–LLM Response Alignment at Population Scale'
+  authors:
+  - Seoyoon Park
+  - Hyeji Choi
+  - Subin An
+  - Xiaonan Wang
+  - Heejae Kim
+  - Joeun Kang
+  - Hansaem Kim
+  venue_group: cs-conference
+  venue: EMNLP
+  year: 2026
+  track: main
+  publication_status: published
+  doi: 10.18653/2026.emnlp-main.1944
+  official_url: https://aclanthology.org/2026.emnlp-main.1944/
+  paper_url: https://aclanthology.org/2026.emnlp-main.1944.pdf
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - simulation
+  - synthetic-data
+  - stats-inference
+  summary_zh: 作者把韩国大学入学考试的群体答题分布与模型作答对照。模型正确率与选项分布的相似程度有关，但汇总多少模型、选用哪些模型也会改变测得的一致性。
+  llm_role_zh: 模型生成可与真实考生群体对照的选择题回答。
+  method_zh: CAPE 分开衡量题目难度、各选项作答份额和错误选项之间的分配，从不同角度诊断模拟偏差。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: EMNLP 2026 main, pp. 44234–44254, abstract and PDF p. 9, Limitations.
+  scope_decision: include
+  decision_reason_zh: 展示只按正确率判断模拟质量时会遗漏什么，并把群体构成纳入稳健性检查。
+  limitations_zh: 证据限于该考试和所测模型。选项比例相似也无法证明个体推理过程相同。未复现。
+  verified_on: '2026-12-24'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.emnlp-main.1944/
+  - https://aclanthology.org/2026.emnlp-main.1944.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: EMNLP
+    year: 2026
+    track: main
+    publication_status: published
+    doi: 10.18653/2026.emnlp-main.1944
+    official_url: https://aclanthology.org/2026.emnlp-main.1944/
+    paper_url: https://aclanthology.org/2026.emnlp-main.1944.pdf
