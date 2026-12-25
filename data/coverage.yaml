@@ -2027,7 +2027,7 @@ coverage:
   venue_group: cs-conference
   year: 2026
   status: partial
-  included_count: 5
+  included_count: 7
   official_issue_audit_complete: false
   search_logs:
   - venue: EMNLP
@@ -2094,12 +2094,32 @@ coverage:
     - https://aclanthology.org/2026.emnlp-main.1944/
     status: partial
     notes: Checked the individual publication in ACL Anthology. The full volume was not screened.
+  - date: '2026-12-25'
+    years:
+    - 2026
+    queries:
+    - 'PALMs: Using Multi-Construct Grounded Rationales for Modeling Population Preferences in LLMs'
+    source_urls:
+    - https://aclanthology.org/2026.emnlp-main.888/
+    status: partial
+    notes: Checked the individual publication in ACL Anthology. The full volume was not screened.
+  - date: '2026-12-25'
+    years:
+    - 2026
+    queries:
+    - 'CLASP: A Closed-Loop Behavior Alignment Framework for Social Media Agent Simulation'
+    source_urls:
+    - https://aclanthology.org/2026.emnlp-main.1426/
+    status: partial
+    notes: Checked the individual publication in ACL Anthology. The full volume was not screened.
   verified_article_urls:
   - https://aclanthology.org/2026.emnlp-main.786/
   - https://aclanthology.org/2026.emnlp-main.1808/
   - https://aclanthology.org/2026.emnlp-main.1054/
   - https://aclanthology.org/2026.emnlp-main.1269/
   - https://aclanthology.org/2026.emnlp-main.1944/
+  - https://aclanthology.org/2026.emnlp-main.888/
+  - https://aclanthology.org/2026.emnlp-main.1426/
   gap_zh: 仅补核所列论文，尚未逐篇筛查 2026 年完整卷次或全部分轨。
 - venue: NAACL
   venue_group: cs-conference

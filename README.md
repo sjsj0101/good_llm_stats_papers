@@ -8,7 +8,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 
 2022–2026 · 计算机、统计、经济与营销：方法和应用
 
-[![Papers](https://img.shields.io/badge/Papers-101-0B7285?style=flat-square)](#paper-index) [![Target%20venues](https://img.shields.io/badge/Target_venues-33-364FC7?style=flat-square)](docs/coverage.md) [![Verified](https://img.shields.io/badge/Verified-2026--09--09-5F3DC4?style=flat-square)](data/coverage.yaml) [![License](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
+[![Papers](https://img.shields.io/badge/Papers-103-0B7285?style=flat-square)](#paper-index) [![Target%20venues](https://img.shields.io/badge/Target_venues-33-364FC7?style=flat-square)](docs/coverage.md) [![Verified](https://img.shields.io/badge/Verified-2026--09--09-5F3DC4?style=flat-square)](data/coverage.yaml) [![License](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
 
 [**Suggest a Paper**](https://github.com/sjsj0101/good_llm_stats_papers/issues/new?template=paper-suggestion.yml)
 
@@ -28,9 +28,9 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 
 | Metric | Value |
 | --- | ---: |
-| 主目录论文 | 101 |
-| 正式发表 / 官方已接收稿 | 100 / 1 |
-| 补充 / 待核验 | 53 / 1 |
+| 主目录论文 | 103 |
+| 正式发表 / 官方已接收稿 | 102 / 1 |
+| 补充 / 待核验 | 56 / 1 |
 | 目标 venue / 年份单元 | 33 / 165 |
 | 基础检索截止日 | 2026-09-09 |
 
@@ -53,9 +53,9 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 - [因果估计与推断](topics/causal-estimation.md)：12 篇
 - [因果推理能力与评测](topics/causal-reasoning.md)：18 篇
 - [LLM 的因果与概率分析](topics/causal-llm-analysis.md)：9 篇
-- [合成数据与调查有效性](topics/synthetic-data.md)：17 篇
+- [合成数据与调查有效性](topics/synthetic-data.md)：18 篇
 - [营销研究与消费者洞察](topics/marketing.md)：7 篇
-- [LLM 行为、经济与社会模拟](topics/simulation.md)：13 篇
+- [LLM 行为、经济与社会模拟](topics/simulation.md)：15 篇
 
 主题允许交叉，数量不可直接相加。
 
@@ -71,7 +71,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 | COLT | [1](papers/2026/colt.md) | 0 | [1](papers/2024/colt.md) | 0 | 0 |
 | CLeaR | [2](papers/2026/clear.md) | [1](papers/2025/clear.md) | 0 | 0 | 0 |
 | ACL | [7](papers/2026/acl.md) | [1](papers/2025/acl.md) | [1](papers/2024/acl.md) | 0 | 0 |
-| EMNLP | [5](papers/2026/emnlp.md) | [1](papers/2025/emnlp.md) | [1](papers/2024/emnlp.md) | [1](papers/2023/emnlp.md) | 0 |
+| EMNLP | [7](papers/2026/emnlp.md) | [1](papers/2025/emnlp.md) | [1](papers/2024/emnlp.md) | [1](papers/2023/emnlp.md) | 0 |
 | NAACL | 0 | 0 | [2](papers/2024/naacl.md) | 0 | 0 |
 | AAAI | [1](papers/2026/aaai.md) | [1](papers/2025/aaai.md) | 0 | 0 | 0 |
 | IJCAI | 0 | [1](papers/2025/ijcai.md) | 0 | 0 | 0 |
@@ -110,7 +110,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 - **2026** · [JASA](papers/2026/jasa.md) — 2 篇
 - **2026** · [ICML](papers/2026/icml.md) — 1 篇
 - **2026** · [ICLR](papers/2026/iclr.md) — 1 篇
-- **2026** · [EMNLP](papers/2026/emnlp.md) — 5 篇
+- **2026** · [EMNLP](papers/2026/emnlp.md) — 7 篇
 - **2026** · [COLT](papers/2026/colt.md) — 1 篇
 - **2026** · [CLeaR](papers/2026/clear.md) — 2 篇
 - **2026** · [Biometrika](papers/2026/biometrika.md) — 1 篇
@@ -227,7 +227,9 @@ python3 scripts/render.py --check
 | 年份 / Venue | 论文 | 方法或应用与 LLM 的关系 |
 | --- | --- | --- |
 | 2026 · EMNLP | [CAS: Conformalized Agentic Search via Adaptive Retrieval and Policy Weighting](https://aclanthology.org/2026.emnlp-main.1054/) | 作者让搜索智能体随问题调整保留的文档数量，并用校准后的答案置信信息调整训练。文中报告，所测问答任务的准确率提高，重复搜索减少。 |
+| 2026 · EMNLP | [CLASP: A Closed-Loop Behavior Alignment Framework for Social Media Agent Simulation](https://aclanthology.org/2026.emnlp-main.1426/) | CLASP 按用户行为预测中的偏差更新人物画像，再用新画像生成下一步动作。作者报告，在 Bluesky 行为序列上，模拟与真实行为更接近，长序列的表现也更稳定。 |
 | 2026 · EMNLP | [Conformalized Large Language Models under Configuration Shift](https://aclanthology.org/2026.emnlp-main.786/) | 作者改变提示模板、解码温度和权重量化方式，发现沿用旧配置的校准结果时，预测集合可能漏掉更多正确答案，集合大小却变化不大。 |
+| 2026 · EMNLP | [PALMs: Using Multi-Construct Grounded Rationales for Modeling Population Preferences in LLMs](https://aclanthology.org/2026.emnlp-main.888/) | PALMs 用心理和文化构念解释群体偏好，把生成的理由用于偏好训练。作者报告，在所测国家的人格、价值观、规范和道德任务上，这种训练优于其对照方法。 |
 | 2026 · EMNLP | [Per-Step Conformal Calibration Does Not Transfer to Agent Trajectories](https://aclanthology.org/2026.emnlp-main.1808/) | 逐步校准的智能体连续行动时，整条轨迹中至少一次超出阈值的概率会随步骤累积。作者报告，按步骤分配错误概率能改善所测任务的整段覆盖。 |
 | 2026 · EMNLP | [Understanding Reliability in LLM-based Human Behavior Simulation](https://aclanthology.org/2026.emnlp-main.1269/) | 作者用 ReliMap 分开考察模型能否模拟某个人的回答，以及汇总后的回答能否匹配群体分布。提供个人特征可以减少部分偏差，但个体预测改善时，群体分布也可能偏得更远。 |
 | 2026 · EMNLP | [When Accuracy Aligns and Fails: Diagnosing Human–LLM Response Alignment at Population Scale](https://aclanthology.org/2026.emnlp-main.1944/) | 作者把韩国大学入学考试的群体答题分布与模型作答对照。模型正确率与选项分布的相似程度有关，但汇总多少模型、选用哪些模型也会改变测得的一致性。 |

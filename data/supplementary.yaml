@@ -2874,3 +2874,163 @@
     official_url: https://aclanthology.org/2026.findings-emnlp.714/
     paper_url: https://aclanthology.org/2026.findings-emnlp.714.pdf
   notes: 按 ACL Anthology 作者字段保留 DanDan Liu 和 Pan Lihu。正式 PDF 对应署名为 Dandan Liu 和 Lihu Pan，顺序一致。
+- work_id: w-5165771a1b13
+  title: Emulate or Estimate? The Divergent Strengths of Base and Post-Trained Language Models for Opinion Simulation
+  authors:
+  - Seth Grief-Albert
+  - Jessica Bo
+  - Difan Jiao
+  - Ashton Anderson
+  venue_group: cs-conference
+  venue: 'Findings of the Association for Computational Linguistics: EMNLP'
+  year: 2026
+  track: findings
+  publication_status: published
+  doi: 10.18653/2026.findings-emnlp.1379
+  official_url: https://aclanthology.org/2026.findings-emnlp.1379/
+  paper_url: https://aclanthology.org/2026.findings-emnlp.1379.pdf
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - simulation
+  - synthetic-data
+  summary_zh: 同一道调查题可以先模拟个人再汇总，也可以直接预测群体比例。作者在 Pew 调查上发现，基础模型更擅长前者，后训练模型通常更擅长后者。
+  llm_role_zh: 模拟受访者或直接估计答案分布。
+  method_zh: 按模型系列配对比较基础版和后训练版，同时检查分布误差与人口组差异。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: ACL Anthology, 2026.findings-emnlp.1379, pp. 29311–29320, abstract and PDF p. 5, Limitations.
+  scope_decision: supplement
+  decision_reason_zh: 两种任务对应不同的模型选择标准。发表于 EMNLP Findings，列入补充。
+  limitations_zh: 前沿模型的基础版本往往未公开，且各系列后训练方法不同，观察到的排序未必能外推。
+  verified_on: '2026-12-25'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.findings-emnlp.1379/
+  - https://aclanthology.org/2026.findings-emnlp.1379.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: 'Findings of the Association for Computational Linguistics: EMNLP'
+    year: 2026
+    track: findings
+    publication_status: published
+    doi: 10.18653/2026.findings-emnlp.1379
+    official_url: https://aclanthology.org/2026.findings-emnlp.1379/
+    paper_url: https://aclanthology.org/2026.findings-emnlp.1379.pdf
+  notes: 按正式分卷归入补充目录。
+- work_id: w-12fde8931302
+  title: Distribution Shift Alignment Helps LLMs Simulate Survey Response Distributions
+  authors:
+  - Ji Huang
+  - Mengfei LI
+  - Shuai Shao
+  venue_group: cs-conference
+  venue: 'Findings of the Association for Computational Linguistics: ACL'
+  year: 2026
+  track: findings
+  publication_status: published
+  doi: 10.18653/v1/2026.findings-acl.457
+  official_url: https://aclanthology.org/2026.findings-acl.457/
+  paper_url: https://aclanthology.org/2026.findings-acl.457.pdf
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - simulation
+  - synthetic-data
+  - stats-inference
+  summary_zh: 作者让模型先学习回答分布，再学习不同受访背景下比例如何变化，报告在所测公开调查上得到更接近目标分布的估计。
+  llm_role_zh: 用有限样本估计相同问卷在更大样本中的回答分布。
+  method_zh: 分两阶段对齐选项概率和群体间的分布差异，与直接拟合训练样本的方案比较。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: ACL Anthology, 2026.findings-acl.457, pp. 9395–9409, abstract and PDF p. 10, Limitations.
+  scope_decision: supplement
+  decision_reason_zh: 把跨组差异作为单独的训练目标。发表于 ACL Findings，列入补充。
+  limitations_zh: 理论讨论依赖背景变量独立等条件。问卷设计改变后的偏差仍须单独检验。
+  verified_on: '2026-12-25'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.findings-acl.457/
+  - https://aclanthology.org/2026.findings-acl.457.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: 'Findings of the Association for Computational Linguistics: ACL'
+    year: 2026
+    track: findings
+    publication_status: published
+    doi: 10.18653/v1/2026.findings-acl.457
+    official_url: https://aclanthology.org/2026.findings-acl.457/
+    paper_url: https://aclanthology.org/2026.findings-acl.457.pdf
+  notes: 按正式分卷归入补充目录。
+- work_id: w-a4fb6642bf9c
+  title: 'Alyas: Evidence-Grounded Synthetic Populations for Simulated Social and Market Research'
+  authors:
+  - Luigi Petrucco
+  - Samuel Bortolin
+  - Elena Leonelli
+  - Eric Suardi
+  - Elena Zorzi
+  - Daniele Miorandi
+  - Davide Piazza
+  venue_group: cs-conference
+  venue: EMNLP System Demonstrations
+  year: 2026
+  track: demo
+  publication_status: published
+  doi: 10.18653/2026.emnlp-demos.30
+  official_url: https://aclanthology.org/2026.emnlp-demos.30/
+  paper_url: https://aclanthology.org/2026.emnlp-demos.30.pdf
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - marketing
+  - simulation
+  - synthetic-data
+  summary_zh: Alyas 根据统计资料构造合成人群，再由语言模型生成受访者画像和回答。作者用意大利与美国留出数据核对人口结构，并在意大利样本上比较子群回答。
+  llm_role_zh: 辅助设计调查并扮演有特定背景的受访者。
+  method_zh: 分别检验联合人口结构的重建与给定画像后的回答分布。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: ACL Anthology, 2026.emnlp-demos.30, pp. 302–309, abstract and PDF p. 7, Limitations.
+  scope_decision: supplement
+  decision_reason_zh: 为市场调查预试提供可分步核查的实例。属于 EMNLP 系统演示，列入补充。
+  limitations_zh: 联合分布资料不全时需要额外假设，人口结构拟合良好也无法保证新问题的回答有效。
+  verified_on: '2026-12-25'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.emnlp-demos.30/
+  - https://aclanthology.org/2026.emnlp-demos.30.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: EMNLP System Demonstrations
+    year: 2026
+    track: demo
+    publication_status: published
+    doi: 10.18653/2026.emnlp-demos.30
+    official_url: https://aclanthology.org/2026.emnlp-demos.30/
+    paper_url: https://aclanthology.org/2026.emnlp-demos.30.pdf
+  notes: 按正式分卷归入补充目录。

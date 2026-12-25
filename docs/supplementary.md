@@ -61,6 +61,9 @@
 | 2026 · arXiv · 预印本 | [Auditing the Validity of LLM-Generated Survey Responses: An Exploratory Evaluation of Nonresponse, Respondent Linkage, and Calibration](https://arxiv.org/abs/2612.09959) | 用真实调查的受访者资料生成缺失回答，并从不回应编码、个体资料错配、传统插补基线和重复生成多样性四方面审计。作者发现总体分布更接近并不等于回答与正确个体相连，提示需要分别验证边际分布、关联和不确定性。 |
 | 2026 · Frontiers in Research Metrics and Analytics | [Using large language models to generate synthetic respondents in survey research: a scoping review of applications, validity, and methodological challenges](https://www.frontiersin.org/journals/research-metrics-and-analytics/articles/10.3389/frma.2026.1995393/full) | 梳理LLM模拟调查受访者的应用与验证证据，区分总体分布拟合、个体回答一致性、群体代表性及统计性质。综述指出，表面统计相似不能直接证明模型能替代真实受访者。 |
 | 2026 · Findings of the Association for Computational Linguistics: EMNLP · findings | [FairSynth: Instrument-Relative Evaluation and Calibration of LLM Survey Simulations for Measurement Fairness](https://aclanthology.org/2026.findings-emnlp.714/) | 逐题回答比例接近真人时，合成受访者仍可能把题目间的相关关系或群体差异方向弄错。FairSynth 同时检查这些偏差，并以已有调查为参照校准作答概率。 |
+| 2026 · Findings of the Association for Computational Linguistics: EMNLP · findings | [Emulate or Estimate? The Divergent Strengths of Base and Post-Trained Language Models for Opinion Simulation](https://aclanthology.org/2026.findings-emnlp.1379/) | 同一道调查题可以先模拟个人再汇总，也可以直接预测群体比例。作者在 Pew 调查上发现，基础模型更擅长前者，后训练模型通常更擅长后者。 |
+| 2026 · Findings of the Association for Computational Linguistics: ACL · findings | [Distribution Shift Alignment Helps LLMs Simulate Survey Response Distributions](https://aclanthology.org/2026.findings-acl.457/) | 作者让模型先学习回答分布，再学习不同受访背景下比例如何变化，报告在所测公开调查上得到更接近目标分布的估计。 |
+| 2026 · EMNLP System Demonstrations | [Alyas: Evidence-Grounded Synthetic Populations for Simulated Social and Market Research](https://aclanthology.org/2026.emnlp-demos.30/) | Alyas 根据统计资料构造合成人群，再由语言模型生成受访者画像和回答。作者用意大利与美国留出数据核对人口结构，并在意大利样本上比较子群回答。 |
 
 ## 范围与证据
 
@@ -117,3 +120,6 @@
 - **Auditing the Validity of LLM-Generated Survey Responses: An Exploratory Evaluation of Nonresponse, Respondent Linkage, and Calibration**（preprint）：直接检验LLM模拟受访者和合成调查数据的统计有效性；仅核验预印本，列补充。
 - **Using large language models to generate synthetic respondents in survey research: a scoping review of applications, validity, and methodological challenges**（published）：直接讨论LLM合成调查的统计有效性；作为综述及名单外期刊文章列补充。
 - **FairSynth: Instrument-Relative Evaluation and Calibration of LLM Survey Simulations for Measurement Fairness**（published）：检验合成调查回答的统计结构和群体代表性，按 Findings 规则列入补充。
+- **Emulate or Estimate? The Divergent Strengths of Base and Post-Trained Language Models for Opinion Simulation**（published）：两种任务对应不同的模型选择标准。发表于 EMNLP Findings，列入补充。
+- **Distribution Shift Alignment Helps LLMs Simulate Survey Response Distributions**（published）：把跨组差异作为单独的训练目标。发表于 ACL Findings，列入补充。
+- **Alyas: Evidence-Grounded Synthetic Populations for Simulated Social and Market Research**（published）：为市场调查预试提供可分步核查的实例。属于 EMNLP 系统演示，列入补充。

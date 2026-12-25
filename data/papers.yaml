@@ -5356,3 +5356,107 @@
     doi: 10.18653/2026.emnlp-main.1944
     official_url: https://aclanthology.org/2026.emnlp-main.1944/
     paper_url: https://aclanthology.org/2026.emnlp-main.1944.pdf
+- work_id: w-1cfe68d09353
+  title: 'PALMs: Using Multi-Construct Grounded Rationales for Modeling Population Preferences in LLMs'
+  authors:
+  - Priyanka Dey
+  - Brihi Joshi
+  - Preyashi Poddar
+  - Jieyu Zhao
+  - Emilio Ferrara
+  venue_group: cs-conference
+  venue: EMNLP
+  year: 2026
+  track: main
+  publication_status: published
+  doi: 10.18653/2026.emnlp-main.888
+  official_url: https://aclanthology.org/2026.emnlp-main.888/
+  paper_url: https://aclanthology.org/2026.emnlp-main.888.pdf
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - simulation
+  - synthetic-data
+  summary_zh: PALMs 用心理和文化构念解释群体偏好，把生成的理由用于偏好训练。作者报告，在所测国家的人格、价值观、规范和道德任务上，这种训练优于其对照方法。
+  llm_role_zh: 为各国样本拟合偏好，并生成模拟回答。
+  method_zh: 比较构念引导的训练、人口特征提示和调查微调，再考察向其他任务的迁移。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: ACL Anthology, 2026.emnlp-main.888, pp. 20475–20517, abstract and PDF p. 9, §7.
+  scope_decision: include
+  decision_reason_zh: 可检验群体模拟依赖哪些信息，尤其是人口特征之外的解释。
+  limitations_zh: 国家只是文化群体的近似划分，平均表现不能说明模型刻画了国内各个子群。
+  verified_on: '2026-12-25'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.emnlp-main.888/
+  - https://aclanthology.org/2026.emnlp-main.888.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: EMNLP
+    year: 2026
+    track: main
+    publication_status: published
+    doi: 10.18653/2026.emnlp-main.888
+    official_url: https://aclanthology.org/2026.emnlp-main.888/
+    paper_url: https://aclanthology.org/2026.emnlp-main.888.pdf
+- work_id: w-ed6047579899
+  title: 'CLASP: A Closed-Loop Behavior Alignment Framework for Social Media Agent Simulation'
+  authors:
+  - Laisong Li
+  - Shanfeng Wang
+  - Wei Xie
+  - Zhenhua Wang
+  - Zhenhao Luo
+  - Baosheng Wang
+  venue_group: cs-conference
+  venue: EMNLP
+  year: 2026
+  track: main
+  publication_status: published
+  doi: 10.18653/2026.emnlp-main.1426
+  official_url: https://aclanthology.org/2026.emnlp-main.1426/
+  paper_url: https://aclanthology.org/2026.emnlp-main.1426.pdf
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - simulation
+  summary_zh: CLASP 按用户行为预测中的偏差更新人物画像，再用新画像生成下一步动作。作者报告，在 Bluesky 行为序列上，模拟与真实行为更接近，长序列的表现也更稳定。
+  llm_role_zh: 分别承担画像更新与行为生成。
+  method_zh: 把画像调整与动作生成分开，用 BlueTrack 中的真实行为检验连续预测。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: ACL Anthology, 2026.emnlp-main.1426, pp. 32590–32609, abstract and PDF p. 9, Limitations.
+  scope_decision: include
+  decision_reason_zh: 能追踪多轮模拟中个体差异是否逐渐消失。
+  limitations_zh: 数据受平台采集条件限制，单个平台的行为拟合不足以验证跨平台迁移或政策干预效果。
+  verified_on: '2026-12-25'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.emnlp-main.1426/
+  - https://aclanthology.org/2026.emnlp-main.1426.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: EMNLP
+    year: 2026
+    track: main
+    publication_status: published
+    doi: 10.18653/2026.emnlp-main.1426
+    official_url: https://aclanthology.org/2026.emnlp-main.1426/
+    paper_url: https://aclanthology.org/2026.emnlp-main.1426.pdf

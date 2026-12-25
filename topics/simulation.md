@@ -2,12 +2,14 @@
 
 # LLM 行为、经济与社会模拟
 
-[返回目录](../README.md) · 13 篇主目录论文
+[返回目录](../README.md) · 15 篇主目录论文
 
 | 年份 / Venue | 论文 | 方法或应用与 LLM 的关系 |
 | --- | --- | --- |
 | 2026 · ACL | [Survey Response Generation: Generating Closed-Ended Survey Responses In-Silico with Large Language Models](https://aclanthology.org/2026.acl-long.1927/) | 同一份封闭式问卷，如何让模型选出答案会影响模拟结果。作者报告，在所测政治态度调查中，限定可选答案的生成方法总体表现较好，要求给出推理过程的收益并不稳定。 |
 | 2026 · ACL | [Valid Survey Simulations with Limited Human Data: The Roles of Prompting, Fine-Tuning, and Rectification](https://aclanthology.org/2026.acl-long.498/) | 比较LLM调查回答的提示、微调与PPI式事后校正，显示仅合成带来显著偏差，而把多数有限真人预算用于校正可大幅降低总体均值估计偏差。 |
+| 2026 · EMNLP | [CLASP: A Closed-Loop Behavior Alignment Framework for Social Media Agent Simulation](https://aclanthology.org/2026.emnlp-main.1426/) | CLASP 按用户行为预测中的偏差更新人物画像，再用新画像生成下一步动作。作者报告，在 Bluesky 行为序列上，模拟与真实行为更接近，长序列的表现也更稳定。 |
+| 2026 · EMNLP | [PALMs: Using Multi-Construct Grounded Rationales for Modeling Population Preferences in LLMs](https://aclanthology.org/2026.emnlp-main.888/) | PALMs 用心理和文化构念解释群体偏好，把生成的理由用于偏好训练。作者报告，在所测国家的人格、价值观、规范和道德任务上，这种训练优于其对照方法。 |
 | 2026 · EMNLP | [Understanding Reliability in LLM-based Human Behavior Simulation](https://aclanthology.org/2026.emnlp-main.1269/) | 作者用 ReliMap 分开考察模型能否模拟某个人的回答，以及汇总后的回答能否匹配群体分布。提供个人特征可以减少部分偏差，但个体预测改善时，群体分布也可能偏得更远。 |
 | 2026 · EMNLP | [When Accuracy Aligns and Fails: Diagnosing Human–LLM Response Alignment at Population Scale](https://aclanthology.org/2026.emnlp-main.1944/) | 作者把韩国大学入学考试的群体答题分布与模型作答对照。模型正确率与选项分布的相似程度有关，但汇总多少模型、选用哪些模型也会改变测得的一致性。 |
 | 2026 · Marketing Science | [Large Language Models for Market Research: A Data-Augmentation Approach](https://pubsonline.informs.org/doi/10.1287/mksc.2025.0009) | 用少量人类数据校正 LLM 合成选择数据，提高联合分析中的偏好估计效率。 |
@@ -20,7 +22,7 @@
 | 2024 · Marketing Science | [Frontiers: Determining the Validity of Large Language Models for Automated Perceptual Analysis](https://pubsonline.informs.org/doi/10.1287/mksc.2023.0454) | 研究 LLM 生成品牌感知数据与人类调查数据的一致性及适用范围。 |
 | 2023 · ICML | [Using Large Language Models to Simulate Multiple Humans and Replicate Human Subject Studies](https://proceedings.mlr.press/v202/aher23a.html) | 用 Turing Experiments 模拟参与者群体，复现经济学、语言和社会心理实验并识别系统偏差。 |
 
-## 补充阅读（20 篇）
+## 补充阅读（23 篇）
 
 预印本、名单外 venue、特别轨或背景指南，均不计入上方主目录数。具体理由见[补充列表](../docs/supplementary.md)。
 
@@ -46,5 +48,8 @@
 | 2026 · Nature | [Artificial intelligence and the future of public opinion research](https://www.nature.com/articles/s41586-026-11396-5) | 区分生成式AI在调查设计、实施、分析和合成受访者中的角色，讨论何时可能支持或损害民意测量。文章主张按具体用途评价风险，并通过方法披露支持外部判断。 |
 | 2026 · Frontiers in Research Metrics and Analytics | [Using large language models to generate synthetic respondents in survey research: a scoping review of applications, validity, and methodological challenges](https://www.frontiersin.org/journals/research-metrics-and-analytics/articles/10.3389/frma.2026.1995393/full) | 梳理LLM模拟调查受访者的应用与验证证据，区分总体分布拟合、个体回答一致性、群体代表性及统计性质。综述指出，表面统计相似不能直接证明模型能替代真实受访者。 |
 | 2026 · Findings of the Association for Computational Linguistics: EMNLP · findings | [FairSynth: Instrument-Relative Evaluation and Calibration of LLM Survey Simulations for Measurement Fairness](https://aclanthology.org/2026.findings-emnlp.714/) | 逐题回答比例接近真人时，合成受访者仍可能把题目间的相关关系或群体差异方向弄错。FairSynth 同时检查这些偏差，并以已有调查为参照校准作答概率。 |
+| 2026 · Findings of the Association for Computational Linguistics: EMNLP · findings | [Emulate or Estimate? The Divergent Strengths of Base and Post-Trained Language Models for Opinion Simulation](https://aclanthology.org/2026.findings-emnlp.1379/) | 同一道调查题可以先模拟个人再汇总，也可以直接预测群体比例。作者在 Pew 调查上发现，基础模型更擅长前者，后训练模型通常更擅长后者。 |
+| 2026 · Findings of the Association for Computational Linguistics: ACL · findings | [Distribution Shift Alignment Helps LLMs Simulate Survey Response Distributions](https://aclanthology.org/2026.findings-acl.457/) | 作者让模型先学习回答分布，再学习不同受访背景下比例如何变化，报告在所测公开调查上得到更接近目标分布的估计。 |
+| 2026 · EMNLP System Demonstrations | [Alyas: Evidence-Grounded Synthetic Populations for Simulated Social and Market Research](https://aclanthology.org/2026.emnlp-demos.30/) | Alyas 根据统计资料构造合成人群，再由语言模型生成受访者画像和回答。作者用意大利与美国留出数据核对人口结构，并在意大利样本上比较子群回答。 |
 
 [按应用场景阅读](../docs/marketing-simulation.md)。
