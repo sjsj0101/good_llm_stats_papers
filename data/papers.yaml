@@ -5460,3 +5460,161 @@
     doi: 10.18653/2026.emnlp-main.1426
     official_url: https://aclanthology.org/2026.emnlp-main.1426/
     paper_url: https://aclanthology.org/2026.emnlp-main.1426.pdf
+- work_id: w-43ccbc317360
+  title: 'Confidence Before Answering: A Paradigm Shift for Efficient LLM Uncertainty Estimation'
+  authors:
+  - Changcheng Li
+  - Jiancan Wu
+  - Hengheng Zhang
+  - Zhengsu Chen
+  - Guo An
+  - Junxiang Qiu
+  - Xiang Wang
+  - Qi Tian
+  venue_group: cs-conference
+  venue: EMNLP
+  year: 2026
+  track: main
+  publication_status: published
+  doi: 10.18653/2026.emnlp-main.1057
+  official_url: https://aclanthology.org/2026.emnlp-main.1057/
+  paper_url: https://aclanthology.org/2026.emnlp-main.1057.pdf
+  arxiv_id: '2603.05881'
+  openreview_id: null
+  topics:
+  - uncertainty
+  summary_zh: CoCA 让模型先报告本题答对的概率，再生成答案。作者报告，在数学、代码与事实问答测试中，置信度和实际正确率更接近，答案质量得以保持。
+  llm_role_zh: 在作答前估计当前策略答对问题的概率。
+  method_zh: 把置信度与答案划分成两个片段，分别计算训练奖励和相对优势。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: EMNLP 2026 main, pp. 24252–24270, official abstract, PDF p. 9, §6.
+  scope_decision: include
+  decision_reason_zh: 作答前的判断可用于决定是否把问题转交复核，需要用之后的实际正确率检验。
+  limitations_zh: 训练依赖可自动判分的任务，开放问题上的校准仍需验证。
+  verified_on: '2026-12-26'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.emnlp-main.1057/
+  - https://aclanthology.org/2026.emnlp-main.1057.pdf
+  - https://arxiv.org/abs/2603.05881
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: EMNLP
+    year: 2026
+    track: main
+    publication_status: published
+    doi: 10.18653/2026.emnlp-main.1057
+    official_url: https://aclanthology.org/2026.emnlp-main.1057/
+    paper_url: https://aclanthology.org/2026.emnlp-main.1057.pdf
+- work_id: w-d0d1426eb80f
+  title: 'Beyond the Final Layer: Intermediate Representations for Better Multilingual Calibration in Large Language Models'
+  authors:
+  - Ej Zhou
+  - Caiqi Zhang
+  - Tiancheng Hu
+  - Chengzu Li
+  - Nigel Collier
+  - Ivan Vulić
+  - Anna Korhonen
+  venue_group: cs-conference
+  venue: EMNLP
+  year: 2026
+  track: main
+  publication_status: published
+  doi: 10.18653/2026.emnlp-main.958
+  official_url: https://aclanthology.org/2026.emnlp-main.958/
+  paper_url: https://aclanthology.org/2026.emnlp-main.958.pdf
+  arxiv_id: '2510.03136'
+  openreview_id: null
+  topics:
+  - uncertainty
+  summary_zh: 作者比较多语种问答中的置信度和实际正确率，发现部分非英语任务的校准误差偏大，接近输出端的中间层有时比最终层提供更好的置信度信号。
+  llm_role_zh: 提供不同网络层的答题置信度。
+  method_zh: LACE 按语言选择并组合多个层的信号，在选择题和开放问答中考察校准表现。
+  evidence_basis: official-abstract
+  evidence_locator: EMNLP 2026 main, pp. 22097–22121, official abstract.
+  scope_decision: include
+  decision_reason_zh: 为跨语言比较提供一种检查方法，可检验同一置信度在不同语言中是否对应相近的正确率。
+  limitations_zh: 仅核读正式摘要。方法需要访问模型内部表示，能否迁移到新语种和任务仍需检验。
+  verified_on: '2026-12-26'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.emnlp-main.958/
+  - https://arxiv.org/abs/2510.03136
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: abstract-only
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: EMNLP
+    year: 2026
+    track: main
+    publication_status: published
+    doi: 10.18653/2026.emnlp-main.958
+    official_url: https://aclanthology.org/2026.emnlp-main.958/
+    paper_url: https://aclanthology.org/2026.emnlp-main.958.pdf
+- work_id: w-16ee2aa99c13
+  title: 'Before You Poll with LLMs: A Deliberative Diagnostic Framework'
+  authors:
+  - Ahmed Wali
+  - Hassaan Tayyab
+  venue_group: cs-conference
+  venue: EMNLP
+  year: 2026
+  track: main
+  publication_status: published
+  doi: 10.18653/2026.emnlp-main.2291
+  official_url: https://aclanthology.org/2026.emnlp-main.2291/
+  paper_url: https://aclanthology.org/2026.emnlp-main.2291.pdf
+  arxiv_id: '2609.15849'
+  openreview_id: null
+  topics:
+  - simulation
+  - synthetic-data
+  summary_zh: 研究让模拟受访者和真人接触相同的新增信息，再比较态度变化。作者发现，模拟回答即使在起点接近真人，也可能把变化方向预测反，或几乎不随材料变化。
+  llm_role_zh: 扮演有特定背景的调查参与者，给出阅读材料前后的回答。
+  method_zh: 根据美国协商式民调，把起点意见与后续变化分开评价，并通过消融检查议题内容和身份条件。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: EMNLP 2026 main, pp. 52129–52145, official abstract, PDF p. 9, Limitations.
+  scope_decision: include
+  decision_reason_zh: 补充了静态回答分布之外的检验，尤其适合评估模型模拟意见修正的能力。
+  limitations_zh: 研究基于一次美国政治民调，无法据此保证其他国家或新议题上的表现。
+  verified_on: '2026-12-26'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.emnlp-main.2291/
+  - https://aclanthology.org/2026.emnlp-main.2291.pdf
+  - https://arxiv.org/abs/2609.15849
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: EMNLP
+    year: 2026
+    track: main
+    publication_status: published
+    doi: 10.18653/2026.emnlp-main.2291
+    official_url: https://aclanthology.org/2026.emnlp-main.2291/
+    paper_url: https://aclanthology.org/2026.emnlp-main.2291.pdf

@@ -2,12 +2,13 @@
 
 # LLM 行为、经济与社会模拟
 
-[返回目录](../README.md) · 15 篇主目录论文
+[返回目录](../README.md) · 16 篇主目录论文
 
 | 年份 / Venue | 论文 | 方法或应用与 LLM 的关系 |
 | --- | --- | --- |
 | 2026 · ACL | [Survey Response Generation: Generating Closed-Ended Survey Responses In-Silico with Large Language Models](https://aclanthology.org/2026.acl-long.1927/) | 同一份封闭式问卷，如何让模型选出答案会影响模拟结果。作者报告，在所测政治态度调查中，限定可选答案的生成方法总体表现较好，要求给出推理过程的收益并不稳定。 |
 | 2026 · ACL | [Valid Survey Simulations with Limited Human Data: The Roles of Prompting, Fine-Tuning, and Rectification](https://aclanthology.org/2026.acl-long.498/) | 比较LLM调查回答的提示、微调与PPI式事后校正，显示仅合成带来显著偏差，而把多数有限真人预算用于校正可大幅降低总体均值估计偏差。 |
+| 2026 · EMNLP | [Before You Poll with LLMs: A Deliberative Diagnostic Framework](https://aclanthology.org/2026.emnlp-main.2291/) | 研究让模拟受访者和真人接触相同的新增信息，再比较态度变化。作者发现，模拟回答即使在起点接近真人，也可能把变化方向预测反，或几乎不随材料变化。 |
 | 2026 · EMNLP | [CLASP: A Closed-Loop Behavior Alignment Framework for Social Media Agent Simulation](https://aclanthology.org/2026.emnlp-main.1426/) | CLASP 按用户行为预测中的偏差更新人物画像，再用新画像生成下一步动作。作者报告，在 Bluesky 行为序列上，模拟与真实行为更接近，长序列的表现也更稳定。 |
 | 2026 · EMNLP | [PALMs: Using Multi-Construct Grounded Rationales for Modeling Population Preferences in LLMs](https://aclanthology.org/2026.emnlp-main.888/) | PALMs 用心理和文化构念解释群体偏好，把生成的理由用于偏好训练。作者报告，在所测国家的人格、价值观、规范和道德任务上，这种训练优于其对照方法。 |
 | 2026 · EMNLP | [Understanding Reliability in LLM-based Human Behavior Simulation](https://aclanthology.org/2026.emnlp-main.1269/) | 作者用 ReliMap 分开考察模型能否模拟某个人的回答，以及汇总后的回答能否匹配群体分布。提供个人特征可以减少部分偏差，但个体预测改善时，群体分布也可能偏得更远。 |
