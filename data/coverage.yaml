@@ -1671,7 +1671,7 @@ coverage:
   venue_group: cs-conference
   year: 2026
   status: partial
-  included_count: 2
+  included_count: 3
   official_issue_audit_complete: false
   search_logs:
   - venue: CLeaR
@@ -1709,10 +1709,20 @@ coverage:
     status: no-candidate-in-search
     notes: Targeted official-proceedings searches did not surface a substantive LLM-plus-statistics
       paper meeting scope. This is not an exhaustive volume-by-volume negative result.
+  - date: '2026-12-27'
+    years:
+    - 2026
+    queries:
+    - 'Unveiling Causal Calibration: How LLM Scale Influences Statistical Information Interpolation'
+    source_urls:
+    - https://proceedings.mlr.press/v323/englberger26a.html
+    status: partial
+    notes: Checked the individual proceedings entry. The full volume was not screened.
   verified_article_urls:
   - https://proceedings.mlr.press/v323/sheth26a.html
   - https://proceedings.mlr.press/v323/baldo26a.html
-  gap_zh: 未逐项核对全部卷期/会议录及所有 track；零收录不代表零相关论文。2026 仅截至 9 月 9 日；尚未公开的录用/发表记录不计入。
+  - https://proceedings.mlr.press/v323/englberger26a.html
+  gap_zh: 仅补核所列论文，尚未逐篇筛查 2026 年完整卷次或全部分轨。
 - venue: ACL
   venue_group: cs-conference
   year: 2022
@@ -2027,7 +2037,7 @@ coverage:
   venue_group: cs-conference
   year: 2026
   status: partial
-  included_count: 10
+  included_count: 11
   official_issue_audit_complete: false
   search_logs:
   - venue: EMNLP
@@ -2139,6 +2149,15 @@ coverage:
     - https://aclanthology.org/2026.emnlp-main.2291/
     status: partial
     notes: Checked the individual publication in ACL Anthology. The full volume was not screened.
+  - date: '2026-12-27'
+    years:
+    - 2026
+    queries:
+    - Can LLMs Use Linguistic Uncertainty Markers to Reliably Reflect Intrinsic Confidence?
+    source_urls:
+    - https://aclanthology.org/2026.emnlp-main.2529/
+    status: partial
+    notes: Checked the individual proceedings entry. The full volume was not screened.
   verified_article_urls:
   - https://aclanthology.org/2026.emnlp-main.786/
   - https://aclanthology.org/2026.emnlp-main.1808/
@@ -2150,6 +2169,7 @@ coverage:
   - https://aclanthology.org/2026.emnlp-main.1057/
   - https://aclanthology.org/2026.emnlp-main.958/
   - https://aclanthology.org/2026.emnlp-main.2291/
+  - https://aclanthology.org/2026.emnlp-main.2529/
   gap_zh: 仅补核所列论文，尚未逐篇筛查 2026 年完整卷次或全部分轨。
 - venue: NAACL
   venue_group: cs-conference

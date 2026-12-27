@@ -2,7 +2,7 @@
 
 # 因果推理能力与评测
 
-[返回目录](../README.md) · 18 篇主目录论文
+[返回目录](../README.md) · 19 篇主目录论文
 
 | 年份 / Venue | 论文 | 方法或应用与 LLM 的关系 |
 | --- | --- | --- |
@@ -10,6 +10,7 @@
 | 2026 · ACL | [Can Large Language Models Infer Causal Relationships from Real-World Text?](https://aclanthology.org/2026.acl-long.1003/) | 构建来自真实学术文献的 ReCITE 基准，按显式性、关系数量、文本长度和领域评估 LLM 从复杂文本推断因果关系。 |
 | 2026 · ACL | [METER: Evaluating Multi-Level Contextual Causal Reasoning in Large Language Models](https://aclanthology.org/2026.acl-long.1668/) | 提出 METER，在统一上下文中覆盖因果阶梯三层，并结合错误模式与内部信息流追踪分析 LLM 随层级上升的性能退化。 |
 | 2026 · ACL | [NoisyCausal: A Benchmark for Evaluating Causal Reasoning Under Structured Noise](https://aclanthology.org/2026.acl-long.1833/) | 构建从真值因果图生成、含干扰项、数值扰动、混杂与部分可观测性的 NoisyCausal，并提出显式构图后再推理的模块化方法。 |
+| 2026 · CLeaR | [Unveiling Causal Calibration: How LLM Scale Influences Statistical Information Interpolation](https://proceedings.mlr.press/v323/englberger26a.html) | 作者研究模型能否把表格和情景中隐含的统计信息，与文字明确陈述的概率或因果关系结合。实验提示，较大模型在两类信息之间的迁移较明显。 |
 | 2025 · ACL | [On the Reliability of Large Language Models for Causal Discovery](https://aclanthology.org/2025.acl-long.471/) | 利用可访问预训练语料的 OLMo 和 BLOOM 分析 LLM 因果发现的可靠性，区分记忆、错误预训练关系和上下文变化的影响。 |
 | 2025 · CLeaR | [Counterfactual Token Generation in Large Language Models](https://proceedings.mlr.press/v275/chatzi25a.html) | 基于 Gumbel-Max 结构因果模型建立 token 生成的反事实耦合，使现有 LLM 无需微调即可生成“若早先 token 不同”的反事实文本。 |
 | 2025 · ICML | [Teaching Transformers Causal Reasoning through Axiomatic Training](https://proceedings.mlr.press/v267/vashishtha25a.html) | 提出因果公理训练，将传递性和 d-separation 等规则转化为示范，使小型 transformer 能从线性链泛化到更长、反序和分支图。 |

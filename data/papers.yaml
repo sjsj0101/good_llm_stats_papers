@@ -5618,3 +5618,100 @@
     doi: 10.18653/2026.emnlp-main.2291
     official_url: https://aclanthology.org/2026.emnlp-main.2291/
     paper_url: https://aclanthology.org/2026.emnlp-main.2291.pdf
+- work_id: w-f96d1ece7619
+  title: Can LLMs Use Linguistic Uncertainty Markers to Reliably Reflect Intrinsic Confidence?
+  authors:
+  - Gabrielle Kaili-May Liu
+  - Arman Cohan
+  venue_group: cs-conference
+  venue: EMNLP
+  year: 2026
+  track: main
+  publication_status: published
+  doi: 10.18653/2026.emnlp-main.2529
+  official_url: https://aclanthology.org/2026.emnlp-main.2529/
+  paper_url: https://aclanthology.org/2026.emnlp-main.2529.pdf
+  arxiv_id: '2605.28778'
+  openreview_id: null
+  topics:
+  - uncertainty
+  summary_zh: 论文检验模型说“可能”等措辞时，对应的把握程度能否在不同任务间保持稳定。作者发现，措辞的相对排序较稳定，但对应的置信水平会随分布变化。
+  llm_role_zh: 生成含不确定性措辞的回答，并提供模型内部的置信信号。
+  method_zh: 对每个措辞估计模型赋予它的置信水平，分别检查同一任务和跨分布的稳定性。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: ACL Anthology, 2026.emnlp-main.2529, pp. 57515–57547, abstract and PDF p. 9 (limitations).
+  scope_decision: include
+  decision_reason_zh: 把措辞强弱顺序与概率校准分开检验，可判断自然语言信心表达能否跨场景使用。
+  limitations_zh: 实验关注最终答案中的特定措辞，尚不能涵盖语境、语气及人对这些措辞的不同理解。
+  verified_on: '2026-12-27'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.emnlp-main.2529/
+  - https://aclanthology.org/2026.emnlp-main.2529.pdf
+  - https://arxiv.org/abs/2605.28778
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: EMNLP
+    year: 2026
+    track: main
+    publication_status: published
+    doi: 10.18653/2026.emnlp-main.2529
+    official_url: https://aclanthology.org/2026.emnlp-main.2529/
+    paper_url: https://aclanthology.org/2026.emnlp-main.2529.pdf
+- work_id: w-baa20335d4bb
+  title: 'Unveiling Causal Calibration: How LLM Scale Influences Statistical Information Interpolation'
+  authors:
+  - Markus Englberger
+  - Devendra Singh Dhami
+  venue_group: cs-conference
+  venue: CLeaR
+  year: 2026
+  track: main
+  publication_status: published
+  doi: null
+  official_url: https://proceedings.mlr.press/v323/englberger26a.html
+  paper_url: https://raw.githubusercontent.com/mlresearch/v323/main/assets/englberger26a/englberger26a.pdf
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - causal-reasoning
+  - stats-inference
+  summary_zh: 作者研究模型能否把表格和情景中隐含的统计信息，与文字明确陈述的概率或因果关系结合。实验提示，较大模型在两类信息之间的迁移较明显。
+  llm_role_zh: 读取表格或场景，再回答明确的统计和因果问题。
+  method_zh: 分别改变微调材料和提示中两种信息的组合，观察回答怎样改变。
+  evidence_basis: official-abstract
+  evidence_locator: PMLR 323, pp. 757–775, official abstract and proceedings metadata.
+  scope_decision: include
+  decision_reason_zh: 能检验模型是否从样例中提取关系，以及这些信息如何影响后续的明确判断。
+  limitations_zh: 仅核读出版摘要。实验中的知识迁移无法证明模型能从真实观察数据中识别干预效应。
+  verified_on: '2026-12-27'
+  discovered_via:
+  - web
+  source_urls:
+  - https://proceedings.mlr.press/v323/englberger26a.html
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: abstract-only
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: CLeaR
+    year: 2026
+    track: main
+    publication_status: published
+    doi: null
+    official_url: https://proceedings.mlr.press/v323/englberger26a.html
+    paper_url: https://raw.githubusercontent.com/mlresearch/v323/main/assets/englberger26a/englberger26a.pdf

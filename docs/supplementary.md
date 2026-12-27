@@ -64,6 +64,9 @@
 | 2026 · Findings of the Association for Computational Linguistics: EMNLP · findings | [Emulate or Estimate? The Divergent Strengths of Base and Post-Trained Language Models for Opinion Simulation](https://aclanthology.org/2026.findings-emnlp.1379/) | 同一道调查题可以先模拟个人再汇总，也可以直接预测群体比例。作者在 Pew 调查上发现，基础模型更擅长前者，后训练模型通常更擅长后者。 |
 | 2026 · Findings of the Association for Computational Linguistics: ACL · findings | [Distribution Shift Alignment Helps LLMs Simulate Survey Response Distributions](https://aclanthology.org/2026.findings-acl.457/) | 作者让模型先学习回答分布，再学习不同受访背景下比例如何变化，报告在所测公开调查上得到更接近目标分布的估计。 |
 | 2026 · EMNLP System Demonstrations | [Alyas: Evidence-Grounded Synthetic Populations for Simulated Social and Market Research](https://aclanthology.org/2026.emnlp-demos.30/) | Alyas 根据统计资料构造合成人群，再由语言模型生成受访者画像和回答。作者用意大利与美国留出数据核对人口结构，并在意大利样本上比较子群回答。 |
+| 2026 · Findings of the Association for Computational Linguistics: EMNLP · findings | [Can LLMs Reliably Identify Causal Conclusions in Scientific Literature? A Multidisciplinary Evaluation](https://aclanthology.org/2026.findings-emnlp.597/) | 作者用跨学科人工标注的英文摘要检验模型能否识别作者提出的因果结论。模型容易把非因果表述误判为因果，给出少量示例后校准改善较稳定。 |
+| 2026 · Findings of the Association for Computational Linguistics: EMNLP · findings | [CALIBER: Calibrating Confidence Before and After Reasoning in Language Models](https://aclanthology.org/2026.findings-emnlp.2420/) | CALIBER 让模型在推理前估计解决问题的可能性，在推理后估计本次答案正确的可能性。作者报告，在所测数学任务上，分别训练两个目标能改善校准。 |
+| 2026 · Conference on Statistics and Trustworthy AI for Cross (X)-Domain Acceleration | [Generative Synthetic Data for Causal Inference: Pitfalls, Remedies, and Opportunities](https://proceedings.mlr.press/v335/xu26a.html) | 作者比较整表生成与分开生成协变量、处理和结果的方案。模拟显示，合成数据预测表现好时，平均处理效应仍可能失真，分开建模在所测情形下更能保留效应。 |
 
 ## 范围与证据
 
@@ -123,3 +126,6 @@
 - **Emulate or Estimate? The Divergent Strengths of Base and Post-Trained Language Models for Opinion Simulation**（published）：两种任务对应不同的模型选择标准。发表于 EMNLP Findings，列入补充。
 - **Distribution Shift Alignment Helps LLMs Simulate Survey Response Distributions**（published）：把跨组差异作为单独的训练目标。发表于 ACL Findings，列入补充。
 - **Alyas: Evidence-Grounded Synthetic Populations for Simulated Social and Market Research**（published）：为市场调查预试提供可分步核查的实例。属于 EMNLP 系统演示，列入补充。
+- **Can LLMs Reliably Identify Causal Conclusions in Scientific Literature? A Multidisciplinary Evaluation**（published）：可用来诊断自动汇总因果证据时的误报风险。发表于 Findings，列入补充。
+- **CALIBER: Calibrating Confidence Before and After Reasoning in Language Models**（published）：两个分数可以分别支持任务分派和回答复核。发表于 Findings，列入补充。
+- **Generative Synthetic Data for Causal Inference: Pitfalls, Remedies, and Opportunities**（published）：将生成质量检验直接落在平均处理效应上。会议不在主目录来源内，列入补充。

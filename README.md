@@ -8,7 +8,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 
 2022–2026 · 计算机、统计、经济与营销：方法和应用
 
-[![Papers](https://img.shields.io/badge/Papers-106-0B7285?style=flat-square)](#paper-index) [![Target%20venues](https://img.shields.io/badge/Target_venues-33-364FC7?style=flat-square)](docs/coverage.md) [![Verified](https://img.shields.io/badge/Verified-2026--09--09-5F3DC4?style=flat-square)](data/coverage.yaml) [![License](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
+[![Papers](https://img.shields.io/badge/Papers-108-0B7285?style=flat-square)](#paper-index) [![Target%20venues](https://img.shields.io/badge/Target_venues-33-364FC7?style=flat-square)](docs/coverage.md) [![Verified](https://img.shields.io/badge/Verified-2026--09--09-5F3DC4?style=flat-square)](data/coverage.yaml) [![License](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
 
 [**Suggest a Paper**](https://github.com/sjsj0101/good_llm_stats_papers/issues/new?template=paper-suggestion.yml)
 
@@ -28,9 +28,9 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 
 | Metric | Value |
 | --- | ---: |
-| 主目录论文 | 106 |
-| 正式发表 / 官方已接收稿 | 105 / 1 |
-| 补充 / 待核验 | 56 / 1 |
+| 主目录论文 | 108 |
+| 正式发表 / 官方已接收稿 | 107 / 1 |
+| 补充 / 待核验 | 59 / 1 |
 | 目标 venue / 年份单元 | 33 / 165 |
 | 基础检索截止日 | 2026-09-09 |
 
@@ -46,12 +46,12 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 
 ## Browse by Topic
 
-- [LLM 辅助统计推断](topics/stats-inference.md)：34 篇
+- [LLM 辅助统计推断](topics/stats-inference.md)：35 篇
 - [统计学习理论与上下文学习](topics/statistical-theory.md)：23 篇
-- [不确定性、校准与统计评测](topics/uncertainty.md)：37 篇
+- [不确定性、校准与统计评测](topics/uncertainty.md)：38 篇
 - [因果发现与识别](topics/causal-discovery.md)：12 篇
 - [因果估计与推断](topics/causal-estimation.md)：12 篇
-- [因果推理能力与评测](topics/causal-reasoning.md)：18 篇
+- [因果推理能力与评测](topics/causal-reasoning.md)：19 篇
 - [LLM 的因果与概率分析](topics/causal-llm-analysis.md)：9 篇
 - [合成数据与调查有效性](topics/synthetic-data.md)：19 篇
 - [营销研究与消费者洞察](topics/marketing.md)：7 篇
@@ -69,9 +69,9 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 | AISTATS | [2](papers/2026/aistats.md) | [2](papers/2025/aistats.md) | 0 | 0 | 0 |
 | UAI | [1](papers/2026/uai.md) | [2](papers/2025/uai.md) | [1](papers/2024/uai.md) | 0 | 0 |
 | COLT | [1](papers/2026/colt.md) | 0 | [1](papers/2024/colt.md) | 0 | 0 |
-| CLeaR | [2](papers/2026/clear.md) | [1](papers/2025/clear.md) | 0 | 0 | 0 |
+| CLeaR | [3](papers/2026/clear.md) | [1](papers/2025/clear.md) | 0 | 0 | 0 |
 | ACL | [7](papers/2026/acl.md) | [1](papers/2025/acl.md) | [1](papers/2024/acl.md) | 0 | 0 |
-| EMNLP | [10](papers/2026/emnlp.md) | [1](papers/2025/emnlp.md) | [1](papers/2024/emnlp.md) | [1](papers/2023/emnlp.md) | 0 |
+| EMNLP | [11](papers/2026/emnlp.md) | [1](papers/2025/emnlp.md) | [1](papers/2024/emnlp.md) | [1](papers/2023/emnlp.md) | 0 |
 | NAACL | 0 | 0 | [2](papers/2024/naacl.md) | 0 | 0 |
 | AAAI | [1](papers/2026/aaai.md) | [1](papers/2025/aaai.md) | 0 | 0 | 0 |
 | IJCAI | 0 | [1](papers/2025/ijcai.md) | 0 | 0 | 0 |
@@ -110,9 +110,9 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 - **2026** · [JASA](papers/2026/jasa.md) — 2 篇
 - **2026** · [ICML](papers/2026/icml.md) — 1 篇
 - **2026** · [ICLR](papers/2026/iclr.md) — 1 篇
-- **2026** · [EMNLP](papers/2026/emnlp.md) — 10 篇
+- **2026** · [EMNLP](papers/2026/emnlp.md) — 11 篇
 - **2026** · [COLT](papers/2026/colt.md) — 1 篇
-- **2026** · [CLeaR](papers/2026/clear.md) — 2 篇
+- **2026** · [CLeaR](papers/2026/clear.md) — 3 篇
 - **2026** · [Biometrika](papers/2026/biometrika.md) — 1 篇
 - **2026** · [AISTATS](papers/2026/aistats.md) — 2 篇
 - **2026** · [ACL](papers/2026/acl.md) — 7 篇
@@ -230,6 +230,7 @@ python3 scripts/render.py --check
 | 2026 · EMNLP | [Beyond the Final Layer: Intermediate Representations for Better Multilingual Calibration in Large Language Models](https://aclanthology.org/2026.emnlp-main.958/) | 作者比较多语种问答中的置信度和实际正确率，发现部分非英语任务的校准误差偏大，接近输出端的中间层有时比最终层提供更好的置信度信号。 |
 | 2026 · EMNLP | [CAS: Conformalized Agentic Search via Adaptive Retrieval and Policy Weighting](https://aclanthology.org/2026.emnlp-main.1054/) | 作者让搜索智能体随问题调整保留的文档数量，并用校准后的答案置信信息调整训练。文中报告，所测问答任务的准确率提高，重复搜索减少。 |
 | 2026 · EMNLP | [CLASP: A Closed-Loop Behavior Alignment Framework for Social Media Agent Simulation](https://aclanthology.org/2026.emnlp-main.1426/) | CLASP 按用户行为预测中的偏差更新人物画像，再用新画像生成下一步动作。作者报告，在 Bluesky 行为序列上，模拟与真实行为更接近，长序列的表现也更稳定。 |
+| 2026 · EMNLP | [Can LLMs Use Linguistic Uncertainty Markers to Reliably Reflect Intrinsic Confidence?](https://aclanthology.org/2026.emnlp-main.2529/) | 论文检验模型说“可能”等措辞时，对应的把握程度能否在不同任务间保持稳定。作者发现，措辞的相对排序较稳定，但对应的置信水平会随分布变化。 |
 | 2026 · EMNLP | [Confidence Before Answering: A Paradigm Shift for Efficient LLM Uncertainty Estimation](https://aclanthology.org/2026.emnlp-main.1057/) | CoCA 让模型先报告本题答对的概率，再生成答案。作者报告，在数学、代码与事实问答测试中，置信度和实际正确率更接近，答案质量得以保持。 |
 | 2026 · EMNLP | [Conformalized Large Language Models under Configuration Shift](https://aclanthology.org/2026.emnlp-main.786/) | 作者改变提示模板、解码温度和权重量化方式，发现沿用旧配置的校准结果时，预测集合可能漏掉更多正确答案，集合大小却变化不大。 |
 | 2026 · EMNLP | [PALMs: Using Multi-Construct Grounded Rationales for Modeling Population Preferences in LLMs](https://aclanthology.org/2026.emnlp-main.888/) | PALMs 用心理和文化构念解释群体偏好，把生成的理由用于偏好训练。作者报告，在所测国家的人格、价值观、规范和道德任务上，这种训练优于其对照方法。 |
@@ -249,6 +250,7 @@ python3 scripts/render.py --check
 | --- | --- | --- |
 | 2026 · CLeaR | [IV Co-Scientist: Multi-Agent LLM Framework for Causal Instrumental Variable Discovery](https://proceedings.mlr.press/v323/sheth26a.html) | 提出多智能体 IV Co-Scientist，为给定处理—结果对提出、批判和改进工具变量，并检验能否复现已知及避开失效 IV。 |
 | 2026 · CLeaR | [Retrieving Classes of Causal Orders with Inconsistent Knowledge Bases](https://proceedings.mlr.press/v323/baldo26a.html) | 把易幻觉的 LLM 因果知识转化为成对一致性分数，恢复因果顺序的抽象与最优无环竞赛图集合，并用于效应估计。 |
+| 2026 · CLeaR | [Unveiling Causal Calibration: How LLM Scale Influences Statistical Information Interpolation](https://proceedings.mlr.press/v323/englberger26a.html) | 作者研究模型能否把表格和情景中隐含的统计信息，与文字明确陈述的概率或因果关系结合。实验提示，较大模型在两类信息之间的迁移较明显。 |
 
 ### Biometrika 2026
 

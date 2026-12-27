@@ -3034,3 +3034,157 @@
     official_url: https://aclanthology.org/2026.emnlp-demos.30/
     paper_url: https://aclanthology.org/2026.emnlp-demos.30.pdf
   notes: 按正式分卷归入补充目录。
+- work_id: w-47a9bc98706c
+  title: Can LLMs Reliably Identify Causal Conclusions in Scientific Literature? A Multidisciplinary Evaluation
+  authors:
+  - Young Soo Ko
+  - Nadia Sharief
+  - Xuan Lu
+  venue_group: cs-conference
+  venue: 'Findings of the Association for Computational Linguistics: EMNLP'
+  year: 2026
+  track: findings
+  publication_status: published
+  doi: 10.18653/2026.findings-emnlp.597
+  official_url: https://aclanthology.org/2026.findings-emnlp.597/
+  paper_url: https://aclanthology.org/2026.findings-emnlp.597.pdf
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - causal-reasoning
+  - uncertainty
+  summary_zh: 作者用跨学科人工标注的英文摘要检验模型能否识别作者提出的因果结论。模型容易把非因果表述误判为因果，给出少量示例后校准改善较稳定。
+  llm_role_zh: 区分摘要是否提出因果结论。
+  method_zh: 比较不同模型与提示下的误报和跨学科表现。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: ACL Anthology, 2026.findings-emnlp.597, pp. 12592–12609, abstract and PDF p. 9 (limitations).
+  scope_decision: supplement
+  decision_reason_zh: 可用来诊断自动汇总因果证据时的误报风险。发表于 Findings，列入补充。
+  limitations_zh: 摘要可能省略识别策略。识别出一句因果表述仍需另查研究设计是否支持它。
+  verified_on: '2026-12-27'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.findings-emnlp.597/
+  - https://aclanthology.org/2026.findings-emnlp.597.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: 'Findings of the Association for Computational Linguistics: EMNLP'
+    year: 2026
+    track: findings
+    publication_status: published
+    doi: 10.18653/2026.findings-emnlp.597
+    official_url: https://aclanthology.org/2026.findings-emnlp.597/
+    paper_url: https://aclanthology.org/2026.findings-emnlp.597.pdf
+  notes: 发表于 EMNLP Findings 分卷，单列补充。
+- work_id: w-7d6502af6c52
+  title: 'CALIBER: Calibrating Confidence Before and After Reasoning in Language Models'
+  authors:
+  - Conor Finlay
+  - Joshua Kurien
+  - Saurabh Dash
+  - Marzieh Fadaee
+  - Beyza Ermis
+  venue_group: cs-conference
+  venue: 'Findings of the Association for Computational Linguistics: EMNLP'
+  year: 2026
+  track: findings
+  publication_status: published
+  doi: 10.18653/2026.findings-emnlp.2420
+  official_url: https://aclanthology.org/2026.findings-emnlp.2420/
+  paper_url: https://aclanthology.org/2026.findings-emnlp.2420.pdf
+  arxiv_id: '2606.24281'
+  openreview_id: null
+  topics:
+  - uncertainty
+  summary_zh: CALIBER 让模型在推理前估计解决问题的可能性，在推理后估计本次答案正确的可能性。作者报告，在所测数学任务上，分别训练两个目标能改善校准。
+  llm_role_zh: 在两个信息条件下各给出一次信心估计。
+  method_zh: 用题目层面的成功率监督事前估计，用本次答案对错监督事后估计。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: ACL Anthology, 2026.findings-emnlp.2420, pp. 51966–51980, abstract and PDF p. 9 (limitations).
+  scope_decision: supplement
+  decision_reason_zh: 两个分数可以分别支持任务分派和回答复核。发表于 Findings，列入补充。
+  limitations_zh: 对照实验聚焦估计时点和监督目标，未涵盖其他奖励分配方法的全部组合。
+  verified_on: '2026-12-27'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.findings-emnlp.2420/
+  - https://aclanthology.org/2026.findings-emnlp.2420.pdf
+  - https://arxiv.org/abs/2606.24281
+  - https://aclanthology.org/volumes/2026.findings-emnlp/
+  - https://aclanthology.org/2026.findings-emnlp.2420.bib
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: 'Findings of the Association for Computational Linguistics: EMNLP'
+    year: 2026
+    track: findings
+    publication_status: published
+    doi: 10.18653/2026.findings-emnlp.2420
+    official_url: https://aclanthology.org/2026.findings-emnlp.2420/
+    paper_url: https://aclanthology.org/2026.findings-emnlp.2420.pdf
+  notes: 发表于 EMNLP Findings 分卷，单列补充。单篇网页未能直读，按论文集目录、正式 PDF 与 BibTeX 记录核实。
+- work_id: w-a2050a73b96f
+  title: 'Generative Synthetic Data for Causal Inference: Pitfalls, Remedies, and Opportunities'
+  authors:
+  - Yichen Xu
+  venue_group: other
+  venue: Conference on Statistics and Trustworthy AI for Cross (X)-Domain Acceleration
+  year: 2026
+  track: main
+  publication_status: published
+  doi: null
+  official_url: https://proceedings.mlr.press/v335/xu26a.html
+  paper_url: https://raw.githubusercontent.com/mlresearch/v335/main/assets/xu26a/xu26a.pdf
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - synthetic-data
+  - causal-estimation
+  summary_zh: 作者比较整表生成与分开生成协变量、处理和结果的方案。模拟显示，合成数据预测表现好时，平均处理效应仍可能失真，分开建模在所测情形下更能保留效应。
+  llm_role_zh: 作为合成表格或混合生成流程的组成部分。
+  method_zh: 改变处理组与对照组的重叠程度及结果模型设定，比较生成后效应估计与预测表现。
+  evidence_basis: official-abstract
+  evidence_locator: PMLR 335, pp. 40–64, official abstract and proceedings metadata.
+  scope_decision: supplement
+  decision_reason_zh: 将生成质量检验直接落在平均处理效应上。会议不在主目录来源内，列入补充。
+  limitations_zh: 仅核读摘要。模拟可直接比较真实效应，应用数据的预测表现不能提供同等的因果验证。
+  verified_on: '2026-12-27'
+  discovered_via:
+  - web
+  source_urls:
+  - https://proceedings.mlr.press/v335/xu26a.html
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: abstract-only
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: Conference on Statistics and Trustworthy AI for Cross (X)-Domain Acceleration
+    year: 2026
+    track: main
+    publication_status: published
+    doi: null
+    official_url: https://proceedings.mlr.press/v335/xu26a.html
+    paper_url: https://raw.githubusercontent.com/mlresearch/v335/main/assets/xu26a/xu26a.pdf
+  notes: 会议在主目录来源清单之外，纳入补充。
