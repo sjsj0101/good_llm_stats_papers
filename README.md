@@ -30,7 +30,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 | --- | ---: |
 | 主目录论文 | 108 |
 | 正式发表 / 官方已接收稿 | 107 / 1 |
-| 补充 / 待核验 | 59 / 1 |
+| 补充 / 待核验 | 60 / 1 |
 | 目标 venue / 年份单元 | 33 / 165 |
 | 基础检索截止日 | 2026-09-09 |
 

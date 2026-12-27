@@ -93,3 +93,11 @@ EDITH 推进 1 篇 BERT 评论分析应用，官方在线年核实为 2022，现
 补充收录[RankCert](https://arxiv.org/abs/2612.04061)预印本。核验十位作者及2026-12-02首发，阅读摘要与审计界、结论类型和LLM评审实验选段。肯定性认证依赖有效误差上界与抽样条件；否定性判断也不是无条件保证。未通读证明、核验正式录用或复现实验。
 
 本轮EDITH三项定向查询成功、零命中，新增来自原始网络来源。ICML2026的conformal-PPI论文已确认发表，但LLM相关性待正文核验，未纳入。主目录、基础覆盖日期及正式待核验清单保持。
+
+## 2026-12-28 多种模型评分下的回归推断
+
+补充收录 [Generative Measurement Systems](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7441858)。[Crossref 注册信息与摘要](https://api.crossref.org/works/10.2139/ssrn.7441858)确认预印本类型，作者按 SSRN 和注册记录列为 Kun Li、Lin Hu、Bin Gu。[WISE 2026 议程](https://wiseconf2026.github.io/WISE-2026-Program.pdf?v=20261214)列出同题短文报告，署名顺序不同，按同一研究处理。
+
+作者在模拟和受控测试中检查能否恢复已知回归系数。众筹样本中，项目披露的风险程度缺少可直接核对的真值，作者用留出的评分数据检验模型预测的相关性。全文未取得，导读依据摘要，未复现实验。[文本测量目录的导读](https://github.com/sjsj0101/text-measurement-papers/blob/main/topics/measurement-error-and-inference.md#li-2026-generative-measurement-systems)侧重多个评分流程之间的共同误差。
+
+本轮面向 EDITH 全部期刊和年份，按题名、作者、校准案例和共享测量误差执行五项元数据查询，另核对题名和 DOI。检索成功，零命中，EDITH 纳入 0 篇。网络核验后新增 1 篇补充，沿用原有主目录覆盖范围。

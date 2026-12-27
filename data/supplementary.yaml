@@ -3188,3 +3188,55 @@
     official_url: https://proceedings.mlr.press/v335/xu26a.html
     paper_url: https://raw.githubusercontent.com/mlresearch/v335/main/assets/xu26a/xu26a.pdf
   notes: 会议在主目录来源清单之外，纳入补充。
+- work_id: w-4b47900b3ca3
+  title: Generative Measurement Systems
+  authors:
+  - Kun Li
+  - Lin Hu
+  - Bin Gu
+  venue_group: other
+  venue: SSRN
+  year: 2026
+  track: other
+  publication_status: preprint
+  doi: 10.2139/ssrn.7441858
+  official_url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7441858
+  paper_url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7441858
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - stats-inference
+  summary_zh: 几种大语言模型评分的误差可能相关，取平均后仍会影响回归系数。作者用受控案例校准各项评分与潜在构念的关系，报告在模拟与受控测试中能较好地恢复已知系数。Kickstarter 应用考察项目披露的风险与融资成功之间的关联。
+  llm_role_zh: 同一组大语言模型评分流程分别处理校准案例与实际披露文本，为每份文本生成多项有误差的测量值。
+  method_zh: 利用校准案例估计每项评分随构念变化的方向以及残差之间的相关性。结合实际样本中评分的相关性与标准差，估计综合评分的构念载荷（构念每变化一个单位时评分的预期变化量），再将综合评分与结果的协方差除以该载荷。
+  estimand_zh: 以标准化潜在构念为解释变量时的下游回归系数。
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets:
+  - Kickstarter campaigns
+  code_url: null
+  evidence_basis: official-abstract
+  evidence_locator: Crossref 出版方注册摘要及 SSRN 索引记录。WISE 2026 官方议程 12 月 17 日第 2 场第 3 分会核对同题报告与作者名单，署名顺序采用 SSRN 和 Crossref 记录。
+  verification_status: preprint-record-checked
+  fulltext_status: abstract-only
+  scope_decision: supplement
+  decision_reason_zh: 直接讨论多个模型评分共享测量误差时，如何估计潜在构念的回归系数。按 SSRN 工作论文收录，WISE 议程仅用来核对论文身份。
+  limitations_zh: 应用样本中没有可直接观察的构念真值。能否将校准信息用于实际样本取决于模型条件，众筹案例提供关联证据。SSRN 全文未能取得，仅核读摘要，未独立核对完整假设、理论证明或复现实验。
+  verified_on: '2026-12-28'
+  publication_dates:
+    date_written: '2026-09-07'
+    first_preprint: '2026-09-11'
+  discovered_via:
+  - web
+  source_urls:
+  - https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7441858
+  - https://api.crossref.org/works/10.2139/ssrn.7441858
+  - https://wiseconf2026.github.io/WISE-2026-Program.pdf?v=20261214
+  publication_records:
+  - venue: SSRN
+    year: 2026
+    track: other
+    publication_status: preprint
+    doi: 10.2139/ssrn.7441858
+    official_url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7441858
+    paper_url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7441858

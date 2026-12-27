@@ -67,6 +67,7 @@
 | 2026 · Findings of the Association for Computational Linguistics: EMNLP · findings | [Can LLMs Reliably Identify Causal Conclusions in Scientific Literature? A Multidisciplinary Evaluation](https://aclanthology.org/2026.findings-emnlp.597/) | 作者用跨学科人工标注的英文摘要检验模型能否识别作者提出的因果结论。模型容易把非因果表述误判为因果，给出少量示例后校准改善较稳定。 |
 | 2026 · Findings of the Association for Computational Linguistics: EMNLP · findings | [CALIBER: Calibrating Confidence Before and After Reasoning in Language Models](https://aclanthology.org/2026.findings-emnlp.2420/) | CALIBER 让模型在推理前估计解决问题的可能性，在推理后估计本次答案正确的可能性。作者报告，在所测数学任务上，分别训练两个目标能改善校准。 |
 | 2026 · Conference on Statistics and Trustworthy AI for Cross (X)-Domain Acceleration | [Generative Synthetic Data for Causal Inference: Pitfalls, Remedies, and Opportunities](https://proceedings.mlr.press/v335/xu26a.html) | 作者比较整表生成与分开生成协变量、处理和结果的方案。模拟显示，合成数据预测表现好时，平均处理效应仍可能失真，分开建模在所测情形下更能保留效应。 |
+| 2026 · SSRN · 预印本 | [Generative Measurement Systems](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7441858) | 几种大语言模型评分的误差可能相关，取平均后仍会影响回归系数。作者用受控案例校准各项评分与潜在构念的关系，报告在模拟与受控测试中能较好地恢复已知系数。Kickstarter 应用考察项目披露的风险与融资成功之间的关联。 |
 
 ## 范围与证据
 
@@ -129,3 +130,4 @@
 - **Can LLMs Reliably Identify Causal Conclusions in Scientific Literature? A Multidisciplinary Evaluation**（published）：可用来诊断自动汇总因果证据时的误报风险。发表于 Findings，列入补充。
 - **CALIBER: Calibrating Confidence Before and After Reasoning in Language Models**（published）：两个分数可以分别支持任务分派和回答复核。发表于 Findings，列入补充。
 - **Generative Synthetic Data for Causal Inference: Pitfalls, Remedies, and Opportunities**（published）：将生成质量检验直接落在平均处理效应上。会议不在主目录来源内，列入补充。
+- **Generative Measurement Systems**（preprint）：直接讨论多个模型评分共享测量误差时，如何估计潜在构念的回归系数。按 SSRN 工作论文收录，WISE 议程仅用来核对论文身份。
