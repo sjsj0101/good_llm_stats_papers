@@ -2037,7 +2037,7 @@ coverage:
   venue_group: cs-conference
   year: 2026
   status: partial
-  included_count: 11
+  included_count: 14
   official_issue_audit_complete: false
   search_logs:
   - venue: EMNLP
@@ -2158,6 +2158,33 @@ coverage:
     - https://aclanthology.org/2026.emnlp-main.2529/
     status: partial
     notes: Checked the individual proceedings entry. The full volume was not screened.
+  - date: '2026-12-28'
+    years:
+    - 2026
+    queries:
+    - 'Confident Rankings with Fewer Items: Adaptive LLM Evaluation with Continuous Scores'
+    source_urls:
+    - https://aclanthology.org/2026.emnlp-main.2068/
+    status: partial
+    notes: Checked the individual publication in ACL Anthology. The full volume was not screened.
+  - date: '2026-12-28'
+    years:
+    - 2026
+    queries:
+    - 'When Calibration Rankings Reverse: Accuracy-Controlled Evaluation for Fair Comparison of LLMs'
+    source_urls:
+    - https://aclanthology.org/2026.emnlp-main.1144/
+    status: partial
+    notes: Checked the individual publication in ACL Anthology. The full volume was not screened.
+  - date: '2026-12-28'
+    years:
+    - 2026
+    queries:
+    - 'PRICE: Preemptive Confidence Estimation in LLMs via Internal Representations'
+    source_urls:
+    - https://aclanthology.org/2026.emnlp-main.1445/
+    status: partial
+    notes: Checked the individual publication in ACL Anthology. The full volume was not screened.
   verified_article_urls:
   - https://aclanthology.org/2026.emnlp-main.786/
   - https://aclanthology.org/2026.emnlp-main.1808/
@@ -2170,6 +2197,9 @@ coverage:
   - https://aclanthology.org/2026.emnlp-main.958/
   - https://aclanthology.org/2026.emnlp-main.2291/
   - https://aclanthology.org/2026.emnlp-main.2529/
+  - https://aclanthology.org/2026.emnlp-main.2068/
+  - https://aclanthology.org/2026.emnlp-main.1144/
+  - https://aclanthology.org/2026.emnlp-main.1445/
   gap_zh: 仅补核所列论文，尚未逐篇筛查 2026 年完整卷次或全部分轨。
 - venue: NAACL
   venue_group: cs-conference

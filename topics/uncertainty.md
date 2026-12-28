@@ -2,7 +2,7 @@
 
 # 不确定性、校准与统计评测
 
-[返回目录](../README.md) · 38 篇主目录论文
+[返回目录](../README.md) · 41 篇主目录论文
 
 | 年份 / Venue | 论文 | 方法或应用与 LLM 的关系 |
 | --- | --- | --- |
@@ -15,8 +15,11 @@
 | 2026 · EMNLP | [CAS: Conformalized Agentic Search via Adaptive Retrieval and Policy Weighting](https://aclanthology.org/2026.emnlp-main.1054/) | 作者让搜索智能体随问题调整保留的文档数量，并用校准后的答案置信信息调整训练。文中报告，所测问答任务的准确率提高，重复搜索减少。 |
 | 2026 · EMNLP | [Can LLMs Use Linguistic Uncertainty Markers to Reliably Reflect Intrinsic Confidence?](https://aclanthology.org/2026.emnlp-main.2529/) | 论文检验模型说“可能”等措辞时，对应的把握程度能否在不同任务间保持稳定。作者发现，措辞的相对排序较稳定，但对应的置信水平会随分布变化。 |
 | 2026 · EMNLP | [Confidence Before Answering: A Paradigm Shift for Efficient LLM Uncertainty Estimation](https://aclanthology.org/2026.emnlp-main.1057/) | CoCA 让模型先报告本题答对的概率，再生成答案。作者报告，在数学、代码与事实问答测试中，置信度和实际正确率更接近，答案质量得以保持。 |
+| 2026 · EMNLP | [Confident Rankings with Fewer Items: Adaptive LLM Evaluation with Continuous Scores](https://aclanthology.org/2026.emnlp-main.2068/) | 比较生成模型时，两个模型的得分差距有多大把握反映真实排序？作者把自适应测验推广到连续评分，报告在所测基准中，先校准题目再按需选题能用更少的题目恢复模型排序。 |
 | 2026 · EMNLP | [Conformalized Large Language Models under Configuration Shift](https://aclanthology.org/2026.emnlp-main.786/) | 作者改变提示模板、解码温度和权重量化方式，发现沿用旧配置的校准结果时，预测集合可能漏掉更多正确答案，集合大小却变化不大。 |
+| 2026 · EMNLP | [PRICE: Preemptive Confidence Estimation in LLMs via Internal Representations](https://aclanthology.org/2026.emnlp-main.1445/) | PRICE 在模型开始作答前估计它答对的把握。作者报告，使用一次前向计算提取的信号，在所测模型与任务中可与依赖分类器的方法竞争。 |
 | 2026 · EMNLP | [Per-Step Conformal Calibration Does Not Transfer to Agent Trajectories](https://aclanthology.org/2026.emnlp-main.1808/) | 逐步校准的智能体连续行动时，整条轨迹中至少一次超出阈值的概率会随步骤累积。作者报告，按步骤分配错误概率能改善所测任务的整段覆盖。 |
+| 2026 · EMNLP | [When Calibration Rankings Reverse: Accuracy-Controlled Evaluation for Fair Comparison of LLMs](https://aclanthology.org/2026.emnlp-main.1144/) | 直接比较两个模型的校准误差，容易把答题正确率差异混进结论。作者报告，在对齐正确率后，部分模型原有的校准优势缩小，有些排名发生反转。 |
 | 2026 · ICLR | [Multiple-Prediction-Powered Inference](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d79ead018586772763ee1e486bd12b3a-Abstract-Conference.html) | 在昂贵高质量测量与多个成本、精度和相关性不同的预测代理之间分配预算，构造多预测器辅助估计。作者在LLM评测中比较估计误差，并给出MultiPPI的条件性理论分析。 |
 | 2026 · ICML | [Efficient Inference for Noisy LLM-as-a-Judge Evaluation](https://proceedings.mlr.press/v306/chen26cq.html) | 把有系统误差的LLM评审视为带噪声代理，比较直接误分类校正与用少量人工标签校准的预测辅助推断；通过半参数效率理论分析均值、基准平均分或两两胜率的估计。 |
 | 2026 · JASA | [Towards Better Statistical Understanding of Watermarking LLMs](https://www.tandfonline.com/doi/full/10.1080/01621459.2026.2618290) | 把红绿词表水印的质量—可检测性权衡写成约束优化问题，并给出在线生成算法和渐近最优性分析。 |

@@ -5715,3 +5715,155 @@
     doi: null
     official_url: https://proceedings.mlr.press/v323/englberger26a.html
     paper_url: https://raw.githubusercontent.com/mlresearch/v323/main/assets/englberger26a/englberger26a.pdf
+- work_id: w-5a73536e17e3
+  title: 'Confident Rankings with Fewer Items: Adaptive LLM Evaluation with Continuous Scores'
+  authors:
+  - Esma Balkir
+  - Alice Pernthaller
+  - Marco Basaldella
+  - Jose Hernandez-Orallo
+  - Nigel Collier
+  venue_group: cs-conference
+  venue: EMNLP
+  year: 2026
+  track: main
+  publication_status: published
+  doi: 10.18653/2026.emnlp-main.2068
+  official_url: https://aclanthology.org/2026.emnlp-main.2068/
+  paper_url: https://aclanthology.org/2026.emnlp-main.2068.pdf
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - stats-inference
+  - uncertainty
+  summary_zh: 比较生成模型时，两个模型的得分差距有多大把握反映真实排序？作者把自适应测验推广到连续评分，报告在所测基准中，先校准题目再按需选题能用更少的题目恢复模型排序。
+  llm_role_zh: 生成待评分的答案，部分任务另由模型给分。
+  method_zh: 用方差可随题目或能力变化的正态模型描述连续分数，按排序的不确定性决定是否继续出题。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: ACL Anthology, 2026.emnlp-main.2068, pp. 47092–47108, abstract and opening sections of the proceedings PDF.
+  scope_decision: include
+  decision_reason_zh: 把评估题目选择与排序精度联系起来，可用于规划模型比较的样本量。
+  limitations_zh: 节省的题量取决于前期校准和题库代表性。评分偏差仍可能影响排序，未复现。
+  verified_on: '2026-12-28'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.emnlp-main.2068/
+  - https://aclanthology.org/2026.emnlp-main.2068.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: EMNLP
+    year: 2026
+    track: main
+    publication_status: published
+    doi: 10.18653/2026.emnlp-main.2068
+    official_url: https://aclanthology.org/2026.emnlp-main.2068/
+    paper_url: https://aclanthology.org/2026.emnlp-main.2068.pdf
+- work_id: w-aa0fb2f9aed4
+  title: 'When Calibration Rankings Reverse: Accuracy-Controlled Evaluation for Fair Comparison of LLMs'
+  authors:
+  - Zhichao Yang
+  - Caiqi Zhang
+  - Ruihan Yang
+  - Chengzu Li
+  - Nigel Collier
+  - Deqing Yang
+  venue_group: cs-conference
+  venue: EMNLP
+  year: 2026
+  track: main
+  publication_status: published
+  doi: 10.18653/2026.emnlp-main.1144
+  official_url: https://aclanthology.org/2026.emnlp-main.1144/
+  paper_url: https://aclanthology.org/2026.emnlp-main.1144.pdf
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - uncertainty
+  summary_zh: 直接比较两个模型的校准误差，容易把答题正确率差异混进结论。作者报告，在对齐正确率后，部分模型原有的校准优势缩小，有些排名发生反转。
+  llm_role_zh: 回答问题并提供用于比较的置信度。
+  method_zh: ACE 分别从题目、分布和候选答案三个层面对齐比较条件，再评价信心与实际表现的吻合程度。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: ACL Anthology, 2026.emnlp-main.1144, pp. 26206–26231, abstract and opening sections of the proceedings PDF.
+  scope_decision: include
+  decision_reason_zh: 有助于解释换模型后校准分数的变化究竟来自哪些比较条件。
+  limitations_zh: 对齐会改变所比较的样本或答案集合。需结合原始任务上的准确率一起解读，未复现。
+  verified_on: '2026-12-28'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.emnlp-main.1144/
+  - https://aclanthology.org/2026.emnlp-main.1144.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: EMNLP
+    year: 2026
+    track: main
+    publication_status: published
+    doi: 10.18653/2026.emnlp-main.1144
+    official_url: https://aclanthology.org/2026.emnlp-main.1144/
+    paper_url: https://aclanthology.org/2026.emnlp-main.1144.pdf
+- work_id: w-7e5982f505b4
+  title: 'PRICE: Preemptive Confidence Estimation in LLMs via Internal Representations'
+  authors:
+  - Jonghak Jang
+  - Misuk Kim
+  venue_group: cs-conference
+  venue: EMNLP
+  year: 2026
+  track: main
+  publication_status: published
+  doi: 10.18653/2026.emnlp-main.1445
+  official_url: https://aclanthology.org/2026.emnlp-main.1445/
+  paper_url: https://aclanthology.org/2026.emnlp-main.1445.pdf
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - uncertainty
+  summary_zh: PRICE 在模型开始作答前估计它答对的把握。作者报告，使用一次前向计算提取的信号，在所测模型与任务中可与依赖分类器的方法竞争。
+  llm_role_zh: 提供生成答案前的注意力与隐藏状态。
+  method_zh: 综合不同注意力头之间的模式一致性以及内部表示的语义清晰程度，无需另行训练置信度分类器。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: ACL Anthology, 2026.emnlp-main.1445, pp. 32993–33018, abstract and opening sections of the proceedings PDF.
+  scope_decision: include
+  decision_reason_zh: 适合研究在回答前如何决定是否增加推理预算或请求复核。
+  limitations_zh: 需要读取模型内部表示。区分对错的能力还需与概率校准分开检验，未复现。
+  verified_on: '2026-12-28'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.emnlp-main.1445/
+  - https://aclanthology.org/2026.emnlp-main.1445.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: EMNLP
+    year: 2026
+    track: main
+    publication_status: published
+    doi: 10.18653/2026.emnlp-main.1445
+    official_url: https://aclanthology.org/2026.emnlp-main.1445/
+    paper_url: https://aclanthology.org/2026.emnlp-main.1445.pdf

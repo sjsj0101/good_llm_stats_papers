@@ -3240,3 +3240,53 @@
     doi: 10.2139/ssrn.7441858
     official_url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7441858
     paper_url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7441858
+- work_id: w-ff2561708bc2
+  title: 'SAGE: Answer-Conditioned Uncertainty Targets for Verbal Confidence Alignment'
+  authors:
+  - Kaiwen Shi
+  - Zheyuan Zhang
+  - Yanfang Ye
+  venue_group: cs-conference
+  venue: 'Findings of the Association for Computational Linguistics: EMNLP'
+  year: 2026
+  track: findings
+  publication_status: published
+  doi: 10.18653/2026.findings-emnlp.1214
+  official_url: https://aclanthology.org/2026.findings-emnlp.1214/
+  paper_url: https://aclanthology.org/2026.findings-emnlp.1214.pdf
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - uncertainty
+  summary_zh: 模型多次作答时，措辞不同的回答可能给出同一答案。SAGE 依据任务中的答案差异构造训练信号，作者在事实、数学与选择题中报告了置信度排序和校准表现的改善。
+  llm_role_zh: 多次生成答案并用语言表达不确定性。
+  method_zh: 依据答案之间的关系定义一组回答的不确定性，再用偏好优化重点训练表达信心的部分。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: ACL Anthology, 2026.findings-emnlp.1214, pp. 25717–25737, abstract and opening sections of the proceedings PDF.
+  scope_decision: supplement
+  decision_reason_zh: 考察训练时如何区分答案差异和表述差异，按 Findings 规则收入补充。
+  limitations_zh: 对开放任务需先定义哪些回答等价，受测任务的改善未必能延伸到新的评分标准，未复现。
+  verified_on: '2026-12-28'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.findings-emnlp.1214/
+  - https://aclanthology.org/2026.findings-emnlp.1214.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: 'Findings of the Association for Computational Linguistics: EMNLP'
+    year: 2026
+    track: findings
+    publication_status: published
+    doi: 10.18653/2026.findings-emnlp.1214
+    official_url: https://aclanthology.org/2026.findings-emnlp.1214/
+    paper_url: https://aclanthology.org/2026.findings-emnlp.1214.pdf
+  notes: 发表于 EMNLP Findings 分卷，单列补充。

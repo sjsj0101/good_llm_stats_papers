@@ -68,6 +68,7 @@
 | 2026 · Findings of the Association for Computational Linguistics: EMNLP · findings | [CALIBER: Calibrating Confidence Before and After Reasoning in Language Models](https://aclanthology.org/2026.findings-emnlp.2420/) | CALIBER 让模型在推理前估计解决问题的可能性，在推理后估计本次答案正确的可能性。作者报告，在所测数学任务上，分别训练两个目标能改善校准。 |
 | 2026 · Conference on Statistics and Trustworthy AI for Cross (X)-Domain Acceleration | [Generative Synthetic Data for Causal Inference: Pitfalls, Remedies, and Opportunities](https://proceedings.mlr.press/v335/xu26a.html) | 作者比较整表生成与分开生成协变量、处理和结果的方案。模拟显示，合成数据预测表现好时，平均处理效应仍可能失真，分开建模在所测情形下更能保留效应。 |
 | 2026 · SSRN · 预印本 | [Generative Measurement Systems](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7441858) | 几种大语言模型评分的误差可能相关，取平均后仍会影响回归系数。作者用受控案例校准各项评分与潜在构念的关系，报告在模拟与受控测试中能较好地恢复已知系数。Kickstarter 应用考察项目披露的风险与融资成功之间的关联。 |
+| 2026 · Findings of the Association for Computational Linguistics: EMNLP · findings | [SAGE: Answer-Conditioned Uncertainty Targets for Verbal Confidence Alignment](https://aclanthology.org/2026.findings-emnlp.1214/) | 模型多次作答时，措辞不同的回答可能给出同一答案。SAGE 依据任务中的答案差异构造训练信号，作者在事实、数学与选择题中报告了置信度排序和校准表现的改善。 |
 
 ## 范围与证据
 
@@ -131,3 +132,4 @@
 - **CALIBER: Calibrating Confidence Before and After Reasoning in Language Models**（published）：两个分数可以分别支持任务分派和回答复核。发表于 Findings，列入补充。
 - **Generative Synthetic Data for Causal Inference: Pitfalls, Remedies, and Opportunities**（published）：将生成质量检验直接落在平均处理效应上。会议不在主目录来源内，列入补充。
 - **Generative Measurement Systems**（preprint）：直接讨论多个模型评分共享测量误差时，如何估计潜在构念的回归系数。按 SSRN 工作论文收录，WISE 议程仅用来核对论文身份。
+- **SAGE: Answer-Conditioned Uncertainty Targets for Verbal Confidence Alignment**（published）：考察训练时如何区分答案差异和表述差异，按 Findings 规则收入补充。
