@@ -3290,3 +3290,159 @@
     official_url: https://aclanthology.org/2026.findings-emnlp.1214/
     paper_url: https://aclanthology.org/2026.findings-emnlp.1214.pdf
   notes: 发表于 EMNLP Findings 分卷，单列补充。
+- work_id: w-7b624b0ac47e
+  title: 'TRACE: Single-Pass Decoding-Trace Risk Localization for Generation Calibration'
+  authors:
+  - Yuebin Xu
+  - Xuemei Peng
+  - Junlan Chen
+  - Zhiyi Chen
+  - Zeyi Wen
+  venue_group: cs-conference
+  venue: 'Findings of the Association for Computational Linguistics: EMNLP'
+  year: 2026
+  track: findings
+  publication_status: published
+  official_url: https://aclanthology.org/2026.findings-emnlp.253/
+  paper_url: https://aclanthology.org/2026.findings-emnlp.253.pdf
+  doi: 10.18653/2026.findings-emnlp.253
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - uncertainty
+  summary_zh: 一段流畅回答中的错误可能集中在某个数字或实体。TRACE 保留生成时局部不确定性的峰值，TRACE+ 再用留出的样本校准回答层面的信心。
+  llm_role_zh: 提供逐词生成的概率信号。
+  method_zh: 记录每步的意外程度和预测熵，定位局部风险后汇总为回答分数。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: ACL Anthology 2026.findings-emnlp.253, pp. 5318–5335, abstract and opening page of the paper.
+  scope_decision: supplement
+  decision_reason_zh: 把局部风险与整段回答的校准联系起来，按 Findings 规则收入补充。
+  limitations_zh: 需读取解码信号。未校准风险分数和回答正确概率的用途不同。未复现。
+  verified_on: '2026-12-29'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.findings-emnlp.253/
+  - https://aclanthology.org/2026.findings-emnlp.253.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: 'Findings of the Association for Computational Linguistics: EMNLP'
+    year: 2026
+    track: findings
+    publication_status: published
+    official_url: https://aclanthology.org/2026.findings-emnlp.253/
+    paper_url: https://aclanthology.org/2026.findings-emnlp.253.pdf
+    doi: 10.18653/2026.findings-emnlp.253
+  notes: 按 EMNLP Findings 分卷收入补充目录。
+- work_id: w-187aabef6260
+  title: 'Post-Training Shifts Confidence: A Three-Stage Analysis of How SFT, RL, and OPD Shape CoT Calibration'
+  authors:
+  - Shuhao Li
+  - Guodong DU
+  - Anhao Zhao
+  - Wanyu Lin
+  - Tianyu Yuan
+  - Xiaoyu Shen
+  venue_group: cs-conference
+  venue: 'Findings of the Association for Computational Linguistics: EMNLP'
+  year: 2026
+  track: findings
+  publication_status: published
+  official_url: https://aclanthology.org/2026.findings-emnlp.1602/
+  paper_url: https://aclanthology.org/2026.findings-emnlp.1602.pdf
+  doi: 10.18653/2026.findings-emnlp.1602
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - uncertainty
+  summary_zh: 作者分别比较推理前的难度判断、推理中的停止信号和结束后的答案汇总。数学推理实验中，不同训练方法的置信度优势出现在不同阶段。
+  llm_role_zh: 产生推理步骤与不同时点的信心信号。
+  method_zh: 比较监督微调、强化学习和同策略蒸馏，并按推理进度选择较可靠的信号。
+  evidence_basis: official-abstract
+  evidence_locator: ACL Anthology 2026.findings-emnlp.1602, pp. 34126–34141, official abstract only.
+  scope_decision: supplement
+  decision_reason_zh: 区分校准发生的阶段与最终答案准确率，按 Findings 规则收入补充。
+  limitations_zh: 结论受数学基准、训练配置和推理预算约束。未复现。
+  verified_on: '2026-12-29'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.findings-emnlp.1602/
+  - https://github.com/EIT-NLP/Post-Training-Calibration
+  code_url: https://github.com/EIT-NLP/Post-Training-Calibration
+  verification_status: official-record-checked
+  fulltext_status: abstract-only
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: 'Findings of the Association for Computational Linguistics: EMNLP'
+    year: 2026
+    track: findings
+    publication_status: published
+    official_url: https://aclanthology.org/2026.findings-emnlp.1602/
+    paper_url: https://aclanthology.org/2026.findings-emnlp.1602.pdf
+    doi: 10.18653/2026.findings-emnlp.1602
+  notes: 按 EMNLP Findings 分卷收入补充目录。
+- work_id: w-632be86281ad
+  title: Towards Reliable Truth-Aligned Uncertainty Estimation in Large Language Models
+  authors:
+  - Ponhvoan Srey
+  - Quang Minh Nguyen
+  - Xiaobao Wu
+  - Anh Tuan Luu
+  venue_group: cs-conference
+  venue: 'Findings of the Association for Computational Linguistics: EMNLP'
+  year: 2026
+  track: findings
+  publication_status: published
+  official_url: https://aclanthology.org/2026.findings-emnlp.1471/
+  paper_url: https://aclanthology.org/2026.findings-emnlp.1471.pdf
+  doi: 10.18653/2026.findings-emnlp.1471
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - uncertainty
+  summary_zh: 模型的行为波动有时几乎不能区分回答对错。作者分析不确定性指标与事实正确性之间的信息联系，并用少量监督把分数映射到回答正确的概率。
+  llm_role_zh: 产生待核验的回答及其不确定性分数。
+  method_zh: TAC 将原始分数与已核验的正确性标签配对，进行事后校准。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: ACL Anthology 2026.findings-emnlp.1471, pp. 31306–31321, abstract and opening page of the paper.
+  scope_decision: supplement
+  decision_reason_zh: 讨论代理分数能携带多少正确性信息，按 Findings 规则收入补充。
+  limitations_zh: 校准需要可用的正确性标记，低信息分数的区分能力仍然有限。未复现。
+  verified_on: '2026-12-29'
+  discovered_via:
+  - web
+  source_urls:
+  - https://aclanthology.org/2026.findings-emnlp.1471/
+  - https://aclanthology.org/2026.findings-emnlp.1471.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: 'Findings of the Association for Computational Linguistics: EMNLP'
+    year: 2026
+    track: findings
+    publication_status: published
+    official_url: https://aclanthology.org/2026.findings-emnlp.1471/
+    paper_url: https://aclanthology.org/2026.findings-emnlp.1471.pdf
+    doi: 10.18653/2026.findings-emnlp.1471
+  notes: 按 EMNLP Findings 分卷收入补充目录。

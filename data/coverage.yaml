@@ -201,7 +201,7 @@ coverage:
   venue_group: cs-conference
   year: 2026
   status: partial
-  included_count: 1
+  included_count: 7
   official_issue_audit_complete: false
   search_logs:
   - venue: ICML
@@ -238,9 +238,34 @@ coverage:
     checked_on: '2026-11-24'
     notes: One official PMLR main paper verified in targeted follow-up;not a full proceedings audit. Prior September
       availability notes are historical.
+  - date: '2026-12-29'
+    years:
+    - 2026
+    queries:
+    - 'CauSciBench: Can LLMs Automate Causal Inference in Real-World Scientific Research?'
+    - How to Correctly Report LLM-as-a-Judge Evaluations
+    - Quantifying Biases in LLM-as-a-Judge Evaluations
+    - Who can we trust? LLM-as-a-jury for Comparative Assessment
+    - A Judge-Aware Ranking Framework for Evaluating Large Language Models without Ground Truth
+    - A Probabilistic Framework for LLM-Based Model Discovery
+    source_urls:
+    - https://proceedings.mlr.press/v306/acharya26a.html
+    - https://proceedings.mlr.press/v306/lee26bl.html
+    - https://proceedings.mlr.press/v306/dubois26a.html
+    - https://proceedings.mlr.press/v306/qian26i.html
+    - https://proceedings.mlr.press/v306/xu26ay.html
+    - https://proceedings.mlr.press/v306/wahl26a.html
+    status: partial
+    notes: Checked six individual ICML main papers in PMLR volume 306. The full volume was not screened. EMNLP Findings entries are in the supplement.
   verified_article_urls:
   - https://proceedings.mlr.press/v306/chen26cq.html
-  gap_zh: 2026-11-24定向核验1篇主会论文；原2026-09-09基线保留，未逐项核对完整proceedings或所有track，不声称穷尽。
+  - https://proceedings.mlr.press/v306/acharya26a.html
+  - https://proceedings.mlr.press/v306/lee26bl.html
+  - https://proceedings.mlr.press/v306/dubois26a.html
+  - https://proceedings.mlr.press/v306/qian26i.html
+  - https://proceedings.mlr.press/v306/xu26ay.html
+  - https://proceedings.mlr.press/v306/wahl26a.html
+  gap_zh: 2026-12-29 补核 6 篇主会论文，累计 7 篇。保留原检索基线，尚未逐项核对完整论文集和全部分轨。
 - venue: NeurIPS
   venue_group: cs-conference
   year: 2022
