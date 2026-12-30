@@ -6193,3 +6193,218 @@
     paper_url: https://proceedings.mlr.press/v306/wahl26a.html
     volume: 306
     pages: 124224–124278
+- work_id: w-d87e533b0998
+  title: Domain-Shift-Aware Conformal Prediction for Large Language Models
+  authors:
+  - Zhexiao Lin
+  - Yuanyuan Li
+  - Neeraj Sarna
+  - Yuanyuan Gao
+  - Michael Berger
+  venue_group: cs-conference
+  venue: ICML
+  year: 2026
+  track: main
+  publication_status: published
+  official_url: https://proceedings.mlr.press/v306/lin26t.html
+  paper_url: https://proceedings.mlr.press/v306/lin26t.html
+  doi: null
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - uncertainty
+  summary_zh: 当测试问题与校准样本来自不同领域时，直接沿用校准结果可能使预测集合漏掉更多正确答案。作者根据样本与问题的接近程度调整权重，在 MMLU 实验中报告了更稳定的覆盖率。
+  llm_role_zh: 为不同领域的选择题提供候选答案和预测信号。
+  method_zh: 按测试问题对校准样本重新加权，构建共形预测集合。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: PMLR 306, pp. 74585–74605, abstract and opening page of the paper.
+  scope_decision: include
+  decision_reason_zh: 将领域变化下的答案可靠性转化为可以检验的覆盖问题。
+  limitations_zh: 结果受相似度度量、校准样本和领域变化方式影响，无法据此保证任意新领域的覆盖率。未复现。
+  verified_on: '2026-12-30'
+  discovered_via:
+  - web
+  source_urls:
+  - https://proceedings.mlr.press/v306/lin26t.html
+  - https://github.com/zhexiaolin/CP
+  code_url: https://github.com/zhexiaolin/CP
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: ICML
+    year: 2026
+    track: main
+    publication_status: published
+    official_url: https://proceedings.mlr.press/v306/lin26t.html
+    paper_url: https://proceedings.mlr.press/v306/lin26t.html
+    volume: 306
+    pages: 74585–74605
+- work_id: w-716a1a934f4c
+  title: 'Beyond Reactivity: Proactive Adaptive Conformal Inference for Online LLM Factuality'
+  authors:
+  - Xinyu Liu
+  - Jun Wu
+  venue_group: cs-conference
+  venue: ICML
+  year: 2026
+  track: main
+  publication_status: published
+  official_url: https://proceedings.mlr.press/v306/liu26eu.html
+  paper_url: https://proceedings.mlr.press/v306/liu26eu.html
+  doi: null
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - uncertainty
+  summary_zh: 当用户关心的话题随时间变化时，历史误差可能来不及反映新的风险。作者将分布变化和近期覆盖偏差一起用于更新校准规则，在所测数据流上报告覆盖表现改善。
+  llm_role_zh: 连续回答问题，输出是事实性校准的对象。
+  method_zh: PACE 根据分布变化信号和近期覆盖误差调整更新步长，逐步修正目标漏覆盖率。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: PMLR 306, pp. 79050–79072, abstract and opening page of the paper.
+  scope_decision: include
+  decision_reason_zh: 提供了检验在线校准如何跟随问题分布变化的方法。
+  limitations_zh: 平均覆盖表现不能保证每个时点的回答都可靠，变化检测与反馈条件会影响效果。未复现。
+  verified_on: '2026-12-30'
+  discovered_via:
+  - web
+  source_urls:
+  - https://proceedings.mlr.press/v306/liu26eu.html
+  - https://github.com/hint-group/pace-adaptive-conformal-factuality
+  code_url: https://github.com/hint-group/pace-adaptive-conformal-factuality
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: ICML
+    year: 2026
+    track: main
+    publication_status: published
+    official_url: https://proceedings.mlr.press/v306/liu26eu.html
+    paper_url: https://proceedings.mlr.press/v306/liu26eu.html
+    volume: 306
+    pages: 79050–79072
+- work_id: w-92feef0d88b7
+  title: 'HumanLM: Simulating Users with State Alignment Beats Response Imitation'
+  authors:
+  - Shirley Wu
+  - Evelyn Choi
+  - Arpandeep Khatua
+  - Zhanghan Wang
+  - Joy He-Yueya
+  - Tharindu Cyril Weerasooriya
+  - Wei Wei
+  - Diyi Yang
+  - Jure Leskovec
+  - James Zou
+  venue_group: cs-conference
+  venue: ICML
+  year: 2026
+  track: main
+  publication_status: published
+  official_url: https://proceedings.mlr.press/v306/wu26k.html
+  paper_url: https://proceedings.mlr.press/v306/wu26k.html
+  doi: null
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - simulation
+  - synthetic-data
+  summary_zh: HumanLM 先生成描述用户信念和情绪的文字，再生成回答。作者根据真实回复训练模拟器，在公开数据评测和参与者研究中报告模拟回答更接近观察到的回答。
+  llm_role_zh: 生成用户状态描述及相应回复。
+  method_zh: 用真实回复提供反馈，通过强化学习训练状态生成与回答过程。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: PMLR 306, pp. 135746–135775, abstract and opening page of the paper.
+  scope_decision: include
+  decision_reason_zh: 把模拟用户的评价与实际用户回复联系起来，可用于考察模拟数据的行为可信度。
+  limitations_zh: 回复相似不代表正确识别用户的心理状态，也无法直接证明样本具有总体代表性。未复现。
+  verified_on: '2026-12-30'
+  discovered_via:
+  - web
+  source_urls:
+  - https://proceedings.mlr.press/v306/wu26k.html
+  - https://github.com/zou-group/humanlm
+  code_url: https://github.com/zou-group/humanlm
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: ICML
+    year: 2026
+    track: main
+    publication_status: published
+    official_url: https://proceedings.mlr.press/v306/wu26k.html
+    paper_url: https://proceedings.mlr.press/v306/wu26k.html
+    volume: 306
+    pages: 135746–135775
+- work_id: w-f42dd17d147f
+  title: 'Conformal Thinking: Risk Control for Reasoning on a Compute Budget'
+  authors:
+  - Xi Wang
+  - Anushri Suresh
+  - Alvin Zhang
+  - Rishi More
+  - William Jurayj
+  - Mehrdad Farajtabar
+  - Daniel Khashabi
+  - Eric Nalisnick
+  venue_group: cs-conference
+  venue: ICML
+  year: 2026
+  track: main
+  publication_status: published
+  official_url: https://proceedings.mlr.press/v306/wang26hd.html
+  paper_url: https://proceedings.mlr.press/v306/wang26hd.html
+  doi: null
+  arxiv_id: null
+  openreview_id: null
+  topics:
+  - uncertainty
+  - stats-inference
+  summary_zh: 作者在验证集上校准提前停止推理的规则，分别处理模型已有较高把握和继续计算也难以答对的情形。在所测任务中，作者报告该规则能在给定风险目标下节约计算。
+  llm_role_zh: 产生分步推理与决策信号，回答错误是需要控制的风险。
+  method_zh: 用分布无关的风险控制方法选择停止阈值，比较不同预算下的错误率与推理成本。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: PMLR 306, pp. 130032–130046, abstract and opening page of the paper.
+  scope_decision: include
+  decision_reason_zh: 研究问题是如何用验证样本校准决策风险，计算成本是另一个评价维度。
+  limitations_zh: 换模型、任务或目标风险后需要重新评估，整体错误率约束不提供逐题保证。未复现。
+  verified_on: '2026-12-30'
+  discovered_via:
+  - web
+  source_urls:
+  - https://proceedings.mlr.press/v306/wang26hd.html
+  - https://github.com/xidulu/reasoning_risk_control/
+  code_url: https://github.com/xidulu/reasoning_risk_control/
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: ICML
+    year: 2026
+    track: main
+    publication_status: published
+    official_url: https://proceedings.mlr.press/v306/wang26hd.html
+    paper_url: https://proceedings.mlr.press/v306/wang26hd.html
+    volume: 306
+    pages: 130032–130046

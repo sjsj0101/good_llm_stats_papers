@@ -201,7 +201,7 @@ coverage:
   venue_group: cs-conference
   year: 2026
   status: partial
-  included_count: 7
+  included_count: 11
   official_issue_audit_complete: false
   search_logs:
   - venue: ICML
@@ -257,6 +257,21 @@ coverage:
     - https://proceedings.mlr.press/v306/wahl26a.html
     status: partial
     notes: Checked six individual ICML main papers in PMLR volume 306. The full volume was not screened. EMNLP Findings entries are in the supplement.
+  - date: '2026-12-30'
+    years:
+    - 2026
+    queries:
+    - Domain-Shift-Aware Conformal Prediction for Large Language Models
+    - 'Beyond Reactivity: Proactive Adaptive Conformal Inference for Online LLM Factuality'
+    - 'HumanLM: Simulating Users with State Alignment Beats Response Imitation'
+    - 'Conformal Thinking: Risk Control for Reasoning on a Compute Budget'
+    source_urls:
+    - https://proceedings.mlr.press/v306/lin26t.html
+    - https://proceedings.mlr.press/v306/liu26eu.html
+    - https://proceedings.mlr.press/v306/wu26k.html
+    - https://proceedings.mlr.press/v306/wang26hd.html
+    status: partial
+    notes: Checked four ICML main papers on calibration, risk control and user simulation against PMLR 306 and the conference program. No full volume audit.
   verified_article_urls:
   - https://proceedings.mlr.press/v306/chen26cq.html
   - https://proceedings.mlr.press/v306/acharya26a.html
@@ -265,7 +280,11 @@ coverage:
   - https://proceedings.mlr.press/v306/qian26i.html
   - https://proceedings.mlr.press/v306/xu26ay.html
   - https://proceedings.mlr.press/v306/wahl26a.html
-  gap_zh: 2026-12-29 补核 6 篇主会论文，累计 7 篇。保留原检索基线，尚未逐项核对完整论文集和全部分轨。
+  - https://proceedings.mlr.press/v306/lin26t.html
+  - https://proceedings.mlr.press/v306/liu26eu.html
+  - https://proceedings.mlr.press/v306/wu26k.html
+  - https://proceedings.mlr.press/v306/wang26hd.html
+  gap_zh: 2026-12-30 增核 4 篇主会论文，累计 11 篇。整卷与其他分轨仍待筛查。
 - venue: NeurIPS
   venue_group: cs-conference
   year: 2022

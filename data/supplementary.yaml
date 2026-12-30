@@ -3363,23 +3363,24 @@
   openreview_id: null
   topics:
   - uncertainty
-  summary_zh: 作者分别比较推理前的难度判断、推理中的停止信号和结束后的答案汇总。数学推理实验中，不同训练方法的置信度优势出现在不同阶段。
+  summary_zh: 在所测数学推理任务中，作者发现，推理开始前用同策略蒸馏模型的信心判断题目难度表现较好，推理中用监督微调模型的信号决定何时停止更有效，结束后用强化学习模型的信心筛选答案获益较大。三项评价针对不同决策。
   llm_role_zh: 产生推理步骤与不同时点的信心信号。
   method_zh: 比较监督微调、强化学习和同策略蒸馏，并按推理进度选择较可靠的信号。
-  evidence_basis: official-abstract
-  evidence_locator: ACL Anthology 2026.findings-emnlp.1602, pp. 34126–34141, official abstract only.
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: ACL Anthology 2026.findings-emnlp.1602, pp. 34126–34141. Abstract, benchmark descriptions and section 4 on p. 34129, Tables 1–2.
   scope_decision: supplement
   decision_reason_zh: 区分校准发生的阶段与最终答案准确率，按 Findings 规则收入补充。
-  limitations_zh: 结论受数学基准、训练配置和推理预算约束。未复现。
-  verified_on: '2026-12-29'
+  limitations_zh: 比较使用特定模型和训练设置，覆盖 AIME 2024、AIME 2025、AMC 2023 和 MATH500。各阶段使用的评价指标不同，无法据此给出跨任务的训练方法排名。未复现。
+  verified_on: '2026-12-30'
   discovered_via:
   - web
   source_urls:
   - https://aclanthology.org/2026.findings-emnlp.1602/
   - https://github.com/EIT-NLP/Post-Training-Calibration
+  - https://aclanthology.org/2026.findings-emnlp.1602.pdf
   code_url: https://github.com/EIT-NLP/Post-Training-Calibration
   verification_status: official-record-checked
-  fulltext_status: abstract-only
+  fulltext_status: available-partially-read
   estimand_zh: null
   assumptions_zh: null
   guarantee_zh: null
