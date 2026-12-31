@@ -201,7 +201,7 @@ coverage:
   venue_group: cs-conference
   year: 2026
   status: partial
-  included_count: 11
+  included_count: 15
   official_issue_audit_complete: false
   search_logs:
   - venue: ICML
@@ -272,6 +272,21 @@ coverage:
     - https://proceedings.mlr.press/v306/wang26hd.html
     status: partial
     notes: Checked four ICML main papers on calibration, risk control and user simulation against PMLR 306 and the conference program. No full volume audit.
+  - date: '2026-12-31'
+    years:
+    - 2026
+    queries:
+    - 'CausalGame: Benchmarking Causal Thinking of LLM Agents in Games'
+    - 'Beyond Benchmarks: Toward Causally Faithful Evaluation of Large Language Models'
+    - 'Spiked-CFR: Causal Representation Learning from LLMs via Wasserstein Projection Pursuit'
+    - Generative Augmented Inference
+    source_urls:
+    - https://proceedings.mlr.press/v306/chen26l.html
+    - https://proceedings.mlr.press/v306/tian26d.html
+    - https://proceedings.mlr.press/v306/wang26ke.html
+    - https://proceedings.mlr.press/v306/lu26am.html
+    status: partial
+    notes: Checked four ICML main papers on causal reasoning, causal estimation, evaluation design and inference with machine labels in PMLR 306. Screening was targeted.
   verified_article_urls:
   - https://proceedings.mlr.press/v306/chen26cq.html
   - https://proceedings.mlr.press/v306/acharya26a.html
@@ -284,7 +299,11 @@ coverage:
   - https://proceedings.mlr.press/v306/liu26eu.html
   - https://proceedings.mlr.press/v306/wu26k.html
   - https://proceedings.mlr.press/v306/wang26hd.html
-  gap_zh: 2026-12-30 增核 4 篇主会论文，累计 11 篇。整卷与其他分轨仍待筛查。
+  - https://proceedings.mlr.press/v306/chen26l.html
+  - https://proceedings.mlr.press/v306/tian26d.html
+  - https://proceedings.mlr.press/v306/wang26ke.html
+  - https://proceedings.mlr.press/v306/lu26am.html
+  gap_zh: 2026-12-31 增核 4 篇主会论文，累计 15 篇。整卷与其他分轨仍待筛查。
 - venue: NeurIPS
   venue_group: cs-conference
   year: 2022

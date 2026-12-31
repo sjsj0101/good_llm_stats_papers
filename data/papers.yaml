@@ -6408,3 +6408,228 @@
     paper_url: https://proceedings.mlr.press/v306/wang26hd.html
     volume: 306
     pages: 130032–130046
+- work_id: w-3936e1ea966e
+  title: 'CausalGame: Benchmarking Causal Thinking of LLM Agents in Games'
+  authors:
+  - Zhenhao Chen
+  - Yongqiang Chen
+  - Chenxi Liu
+  - Junchi Yu
+  - Xiangchen Song
+  - Zijian Li
+  - Jialin Li
+  - Philip Torr
+  - Bo Han
+  - Kun Zhang
+  venue_group: cs-conference
+  venue: ICML
+  year: 2026
+  track: main
+  publication_status: published
+  official_url: https://proceedings.mlr.press/v306/chen26l.html
+  paper_url: https://proceedings.mlr.press/v306/chen26l.html
+  doi: null
+  arxiv_id: null
+  openreview_id: WNqIX3IFZU
+  topics:
+  - causal-reasoning
+  - causal-discovery
+  summary_zh: CausalGame 让模型自行设计实验、收集观测并解释结果。作者发现，在存在隐藏混杂、选择偏差或测量噪声的游戏中，受测智能体常常无法找出决定结果的因果关系。
+  llm_role_zh: 自主选择实验操作，并根据观测提出因果解释。
+  method_zh: 在带有已知机制的互动游戏中考察实验选择、结论与解释。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: PMLR 306, pp. 13726–13765, abstract and opening page of the paper.
+  scope_decision: include
+  decision_reason_zh: 可以区分模型能否答对问题，以及它能否主动获得支持因果判断的证据。
+  limitations_zh: 模拟机制和可执行操作限定了测试范围，现实研究中的干预约束可能不同。未复现。
+  verified_on: '2026-12-31'
+  discovered_via:
+  - web
+  source_urls:
+  - https://proceedings.mlr.press/v306/chen26l.html
+  - https://openreview.net/forum?id=WNqIX3IFZU
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: ICML
+    year: 2026
+    track: main
+    publication_status: published
+    official_url: https://proceedings.mlr.press/v306/chen26l.html
+    paper_url: https://proceedings.mlr.press/v306/chen26l.html
+    volume: 306
+    pages: 13726–13765
+- work_id: w-bc9cf2169317
+  title: 'Beyond Benchmarks: Toward Causally Faithful Evaluation of Large Language Models'
+  authors:
+  - Zhengshuyuan Tian
+  - Wanling Gao
+  - Chuanxin Lan
+  - Chenxi Wang
+  - Lei Wang
+  - Guoxin Kang
+  - Zhengxin Yang
+  - Yunyou Huang
+  - Xuehai Hong
+  - Jianfeng Zhan
+  venue_group: cs-conference
+  venue: ICML
+  year: 2026
+  track: main
+  publication_status: published
+  official_url: https://proceedings.mlr.press/v306/tian26d.html
+  paper_url: https://proceedings.mlr.press/v306/tian26d.html
+  doi: null
+  arxiv_id: null
+  openreview_id: XAp0VUy20q
+  topics:
+  - causal-llm-analysis
+  - stats-inference
+  summary_zh: 同一个模型在不同测评流程中可能得到不同分数。作者把模型、提示、解码方式和题目变化纳入同一实验设计，分析各环节及其组合对成绩的影响。
+  llm_role_zh: 在不同测评条件下回答问题，作为归因分析的研究对象。
+  method_zh: 结合结构因果模型、析因实验与单题改写，分析主效应和交互效应。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: PMLR 306, pp. 120838–120872, abstract and opening page of the paper.
+  scope_decision: include
+  decision_reason_zh: 帮助判断基准分数的变化能在多大程度上归因于模型或评测流程。
+  limitations_zh: 解释依赖实际改变的因素和题目变体，未测环节仍可能影响比较。未复现。
+  verified_on: '2026-12-31'
+  discovered_via:
+  - web
+  source_urls:
+  - https://proceedings.mlr.press/v306/tian26d.html
+  - https://openreview.net/forum?id=XAp0VUy20q
+  - https://github.com/BenchCouncil/llm-evaluatology
+  code_url: https://github.com/BenchCouncil/llm-evaluatology
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: ICML
+    year: 2026
+    track: main
+    publication_status: published
+    official_url: https://proceedings.mlr.press/v306/tian26d.html
+    paper_url: https://proceedings.mlr.press/v306/tian26d.html
+    volume: 306
+    pages: 120838–120872
+- work_id: w-b0ae1a65abb9
+  title: 'Spiked-CFR: Causal Representation Learning from LLMs via Wasserstein Projection Pursuit'
+  authors:
+  - Fan Wang
+  - Hengyu Yue
+  - Yu Bowen
+  - Weiming Liu
+  - Zongxin Yang
+  - Xuyun Zhang
+  - Xiaolin Zheng
+  - Chaochao Chen
+  - Shuiguang Deng
+  venue_group: cs-conference
+  venue: ICML
+  year: 2026
+  track: main
+  publication_status: published
+  official_url: https://proceedings.mlr.press/v306/wang26ke.html
+  paper_url: https://proceedings.mlr.press/v306/wang26ke.html
+  doi: null
+  arxiv_id: null
+  openreview_id: LqXY6aCtkA
+  topics:
+  - causal-estimation
+  summary_zh: 比较处理组与对照组的长文本时，高维表示使两组难以直接匹配。作者在低维投影中平衡组间差异，并在所测半合成与临床数据上报告效应估计表现改善。
+  llm_role_zh: 把观测文本编码为高维向量，供效应估计使用。
+  method_zh: 在保留结果预测信息的同时，寻找并平衡两组表示中分布差异较大的方向。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: PMLR 306, pp. 132043–132076, abstract and opening page of the paper.
+  scope_decision: include
+  decision_reason_zh: 直接讨论语言模型表示的维数与处理效应估计之间的关系。
+  limitations_zh: 方法假定主要选择差异集中在低维子空间。平衡可见文本特征无法排除未观测混杂。未复现。
+  verified_on: '2026-12-31'
+  discovered_via:
+  - web
+  source_urls:
+  - https://proceedings.mlr.press/v306/wang26ke.html
+  - https://openreview.net/forum?id=LqXY6aCtkA
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: ICML
+    year: 2026
+    track: main
+    publication_status: published
+    official_url: https://proceedings.mlr.press/v306/wang26ke.html
+    paper_url: https://proceedings.mlr.press/v306/wang26ke.html
+    volume: 306
+    pages: 132043–132076
+- work_id: w-c529c892b61a
+  title: Generative Augmented Inference
+  authors:
+  - Cheng Lu
+  - Mengxin Wang
+  - Dennis Zhang
+  - Heng Zhang
+  venue_group: cs-conference
+  venue: ICML
+  year: 2026
+  track: main
+  publication_status: published
+  official_url: https://proceedings.mlr.press/v306/lu26am.html
+  paper_url: https://proceedings.mlr.press/v306/lu26am.html
+  doi: null
+  arxiv_id: null
+  openreview_id: JLvbqyMPl6
+  topics:
+  - stats-inference
+  - causal-estimation
+  summary_zh: 部分样本有人工标签，其余样本只有模型输出时，作者学习模型输出与人工标签之间的关系，用来改进统计估计。作者在所测数据中报告估计误差下降，区间表现改善。
+  llm_role_zh: 为样本生成可用作预测特征的标注和文本。
+  method_zh: 用非参数方法从模型输出预测人工判断，再将少量人工数据与较大规模的模型输出结合做推断。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: PMLR 306, pp. 81730–81751, abstract and opening page of the paper.
+  scope_decision: include
+  decision_reason_zh: 把自动标注与人工目标之间的差异纳入统计推断。
+  limitations_zh: 效率改善依赖人工标注的抽样方式以及生成信息的预测价值，选择性核验需要另行分析。未复现。
+  verified_on: '2026-12-31'
+  discovered_via:
+  - web
+  source_urls:
+  - https://proceedings.mlr.press/v306/lu26am.html
+  - https://openreview.net/forum?id=JLvbqyMPl6
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: null
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates:
+    conference_year: 2026
+  publication_records:
+  - venue: ICML
+    year: 2026
+    track: main
+    publication_status: published
+    official_url: https://proceedings.mlr.press/v306/lu26am.html
+    paper_url: https://proceedings.mlr.press/v306/lu26am.html
+    volume: 306
+    pages: 81730–81751
