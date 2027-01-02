@@ -8,7 +8,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 
 2022–2026 · 计算机、统计、经济与营销：方法和应用
 
-[![Papers](https://img.shields.io/badge/Papers-125-0B7285?style=flat-square)](#paper-index) [![Target%20venues](https://img.shields.io/badge/Target_venues-33-364FC7?style=flat-square)](docs/coverage.md) [![Verified](https://img.shields.io/badge/Verified-2026--09--09-5F3DC4?style=flat-square)](data/coverage.yaml) [![License](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
+[![Papers](https://img.shields.io/badge/Papers-131-0B7285?style=flat-square)](#paper-index) [![Target%20venues](https://img.shields.io/badge/Target_venues-33-364FC7?style=flat-square)](docs/coverage.md) [![Verified](https://img.shields.io/badge/Verified-2026--09--09-5F3DC4?style=flat-square)](data/coverage.yaml) [![License](https://img.shields.io/badge/License-CC_BY_4.0-2B8A3E?style=flat-square)](LICENSE)
 
 [**Suggest a Paper**](https://github.com/sjsj0101/good_llm_stats_papers/issues/new?template=paper-suggestion.yml)
 
@@ -28,8 +28,8 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 
 | Metric | Value |
 | --- | ---: |
-| 主目录论文 | 125 |
-| 正式发表 / 官方已接收稿 | 124 / 1 |
+| 主目录论文 | 131 |
+| 正式发表 / 官方已接收稿 | 130 / 1 |
 | 补充 / 待核验 | 64 / 1 |
 | 目标 venue / 年份单元 | 33 / 165 |
 | 基础检索截止日 | 2026-09-09 |
@@ -46,9 +46,9 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 
 ## Browse by Topic
 
-- [LLM 辅助统计推断](topics/stats-inference.md)：44 篇
-- [统计学习理论与上下文学习](topics/statistical-theory.md)：23 篇
-- [不确定性、校准与统计评测](topics/uncertainty.md)：48 篇
+- [LLM 辅助统计推断](topics/stats-inference.md)：48 篇
+- [统计学习理论与上下文学习](topics/statistical-theory.md)：24 篇
+- [不确定性、校准与统计评测](topics/uncertainty.md)：53 篇
 - [因果发现与识别](topics/causal-discovery.md)：13 篇
 - [因果估计与推断](topics/causal-estimation.md)：15 篇
 - [因果推理能力与评测](topics/causal-reasoning.md)：21 篇
@@ -65,7 +65,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 | --- | ---: | ---: | ---: | ---: | ---: |
 | ICML | [15](papers/2026/icml.md) | [7](papers/2025/icml.md) | [1](papers/2024/icml.md) | [2](papers/2023/icml.md) | 0 |
 | NeurIPS | [1](papers/2026/neurips.md) | [8](papers/2025/neurips.md) | [8](papers/2024/neurips.md) | [7](papers/2023/neurips.md) | [2](papers/2022/neurips.md) |
-| ICLR | [1](papers/2026/iclr.md) | [2](papers/2025/iclr.md) | [3](papers/2024/iclr.md) | [1](papers/2023/iclr.md) | [1](papers/2022/iclr.md) |
+| ICLR | [7](papers/2026/iclr.md) | [2](papers/2025/iclr.md) | [3](papers/2024/iclr.md) | [1](papers/2023/iclr.md) | [1](papers/2022/iclr.md) |
 | AISTATS | [2](papers/2026/aistats.md) | [2](papers/2025/aistats.md) | 0 | 0 | 0 |
 | UAI | [1](papers/2026/uai.md) | [2](papers/2025/uai.md) | [1](papers/2024/uai.md) | 0 | 0 |
 | COLT | [1](papers/2026/colt.md) | 0 | [1](papers/2024/colt.md) | 0 | 0 |
@@ -109,7 +109,7 @@ Curated research on LLMs, statistics, causal inference, marketing, and behaviora
 - **2026** · [JMLR](papers/2026/jmlr.md) — 1 篇
 - **2026** · [JASA](papers/2026/jasa.md) — 2 篇
 - **2026** · [ICML](papers/2026/icml.md) — 15 篇
-- **2026** · [ICLR](papers/2026/iclr.md) — 1 篇
+- **2026** · [ICLR](papers/2026/iclr.md) — 7 篇
 - **2026** · [EMNLP](papers/2026/emnlp.md) — 14 篇
 - **2026** · [COLT](papers/2026/colt.md) — 1 篇
 - **2026** · [CLeaR](papers/2026/clear.md) — 3 篇
@@ -234,7 +234,13 @@ python3 scripts/render.py --check
 
 | 年份 / Venue | 论文 | 方法或应用与 LLM 的关系 |
 | --- | --- | --- |
+| 2026 · ICLR | [CoFact: Conformal Factuality Guarantees for Language Models under Covariate Shift](https://proceedings.iclr.cc/paper_files/paper/2026/hash/bd074b828bbd782d4bece89306caff84-Abstract-Conference.html) | CoFact 针对提问分布随时间变化的情形，在线估计权重并重新校准事实过滤阈值。作者给出平均幻觉率偏离目标值的界。 |
+| 2026 · ICLR | [Counterfactual LLM-based Framework for Measuring Rhetorical Style](https://proceedings.iclr.cc/paper_files/paper/2026/hash/085b4b5d1f81ad9e057ad2b3de922ad4-Abstract-Conference.html) | 研究让多个模型角色围绕同一研究内容改写，再将成对风格判断转成量表。作者将量表与人工判断比较，并在会议投稿样本中研究措辞和后续关注度的关联。 |
+| 2026 · ICLR | [Multi-LLM Adaptive Conformal Inference for Reliable LLM Response](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b7971d31a7d5eb0f1eed2f8f6f368195-Abstract-Conference.html) | MACI 合并多个模型对陈述的评分，并按组校准筛选标准。作者在所测任务中报告，在达到目标覆盖率时能保留更多内容。 |
 | 2026 · ICLR | [Multiple-Prediction-Powered Inference](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d79ead018586772763ee1e486bd12b3a-Abstract-Conference.html) | 在昂贵高质量测量与多个成本、精度和相关性不同的预测代理之间分配预算，构造多预测器辅助估计。作者在LLM评测中比较估计误差，并给出MultiPPI的条件性理论分析。 |
+| 2026 · ICLR | [Noisy but Valid: Robust Statistical Evaluation of LLMs with Imperfect Judges](https://proceedings.iclr.cc/paper_files/paper/2026/hash/08a67eb74bfb9ded9e949dd52973e997-Abstract-Conference.html) | 作者用少量人工标签估计自动评委的误判率，再检验模型的失败率是否低于指定上限。研究比较了校准误差对检验效力的影响。 |
+| 2026 · ICLR | [SAFER: Risk-Constrained Sample-then-Filter in Large Language Models](https://proceedings.iclr.cc/paper_files/paper/2026/hash/582e9771ac8527cb6390e5e9444a0fee-Abstract-Conference.html) | 开放问答可能在抽样阶段就漏掉正确答案。SAFER 分别校准采样次数与过滤阈值，并在采样上限内无法满足风险要求时允许弃答。 |
+| 2026 · ICLR | [Trained on Tokens, Calibrated on Concepts: The Emergence of Semantic Calibration in LLMs](https://proceedings.iclr.cc/paper_files/paper/2026/hash/39b228b1a83232b14a1c81b0ed5a7a05-Abstract-Conference.html) | 论文将含义相近的回答归为一类，考察模型给该类答案的置信度与实际正确率能否对应。作者发现，指令微调和链式推理会改变所测任务上的校准表现。 |
 
 ### EMNLP 2026
 

@@ -2,7 +2,7 @@
 
 # 不确定性、校准与统计评测
 
-[返回目录](../README.md) · 48 篇主目录论文
+[返回目录](../README.md) · 53 篇主目录论文
 
 | 年份 / Venue | 论文 | 方法或应用与 LLM 的关系 |
 | --- | --- | --- |
@@ -20,7 +20,12 @@
 | 2026 · EMNLP | [PRICE: Preemptive Confidence Estimation in LLMs via Internal Representations](https://aclanthology.org/2026.emnlp-main.1445/) | PRICE 在模型开始作答前估计它答对的把握。作者报告，使用一次前向计算提取的信号，在所测模型与任务中可与依赖分类器的方法竞争。 |
 | 2026 · EMNLP | [Per-Step Conformal Calibration Does Not Transfer to Agent Trajectories](https://aclanthology.org/2026.emnlp-main.1808/) | 逐步校准的智能体连续行动时，整条轨迹中至少一次超出阈值的概率会随步骤累积。作者报告，按步骤分配错误概率能改善所测任务的整段覆盖。 |
 | 2026 · EMNLP | [When Calibration Rankings Reverse: Accuracy-Controlled Evaluation for Fair Comparison of LLMs](https://aclanthology.org/2026.emnlp-main.1144/) | 直接比较两个模型的校准误差，容易把答题正确率差异混进结论。作者报告，在对齐正确率后，部分模型原有的校准优势缩小，有些排名发生反转。 |
+| 2026 · ICLR | [CoFact: Conformal Factuality Guarantees for Language Models under Covariate Shift](https://proceedings.iclr.cc/paper_files/paper/2026/hash/bd074b828bbd782d4bece89306caff84-Abstract-Conference.html) | CoFact 针对提问分布随时间变化的情形，在线估计权重并重新校准事实过滤阈值。作者给出平均幻觉率偏离目标值的界。 |
+| 2026 · ICLR | [Multi-LLM Adaptive Conformal Inference for Reliable LLM Response](https://proceedings.iclr.cc/paper_files/paper/2026/hash/b7971d31a7d5eb0f1eed2f8f6f368195-Abstract-Conference.html) | MACI 合并多个模型对陈述的评分，并按组校准筛选标准。作者在所测任务中报告，在达到目标覆盖率时能保留更多内容。 |
 | 2026 · ICLR | [Multiple-Prediction-Powered Inference](https://proceedings.iclr.cc/paper_files/paper/2026/hash/d79ead018586772763ee1e486bd12b3a-Abstract-Conference.html) | 在昂贵高质量测量与多个成本、精度和相关性不同的预测代理之间分配预算，构造多预测器辅助估计。作者在LLM评测中比较估计误差，并给出MultiPPI的条件性理论分析。 |
+| 2026 · ICLR | [Noisy but Valid: Robust Statistical Evaluation of LLMs with Imperfect Judges](https://proceedings.iclr.cc/paper_files/paper/2026/hash/08a67eb74bfb9ded9e949dd52973e997-Abstract-Conference.html) | 作者用少量人工标签估计自动评委的误判率，再检验模型的失败率是否低于指定上限。研究比较了校准误差对检验效力的影响。 |
+| 2026 · ICLR | [SAFER: Risk-Constrained Sample-then-Filter in Large Language Models](https://proceedings.iclr.cc/paper_files/paper/2026/hash/582e9771ac8527cb6390e5e9444a0fee-Abstract-Conference.html) | 开放问答可能在抽样阶段就漏掉正确答案。SAFER 分别校准采样次数与过滤阈值，并在采样上限内无法满足风险要求时允许弃答。 |
+| 2026 · ICLR | [Trained on Tokens, Calibrated on Concepts: The Emergence of Semantic Calibration in LLMs](https://proceedings.iclr.cc/paper_files/paper/2026/hash/39b228b1a83232b14a1c81b0ed5a7a05-Abstract-Conference.html) | 论文将含义相近的回答归为一类，考察模型给该类答案的置信度与实际正确率能否对应。作者发现，指令微调和链式推理会改变所测任务上的校准表现。 |
 | 2026 · ICML | [A Judge-Aware Ranking Framework for Evaluating Large Language Models without Ground Truth](https://proceedings.mlr.press/v306/xu26ay.html) | 缺少标准答案时，增加评审模型数量可能使错误排序看起来更确定。论文从成对判断中联合估计参评模型的潜在质量和评审模型的可靠性。 |
 | 2026 · ICML | [Beyond Reactivity: Proactive Adaptive Conformal Inference for Online LLM Factuality](https://proceedings.mlr.press/v306/liu26eu.html) | 当用户关心的话题随时间变化时，历史误差可能来不及反映新的风险。作者将分布变化和近期覆盖偏差一起用于更新校准规则，在所测数据流上报告覆盖表现改善。 |
 | 2026 · ICML | [Conformal Thinking: Risk Control for Reasoning on a Compute Budget](https://proceedings.mlr.press/v306/wang26hd.html) | 作者在验证集上校准提前停止推理的规则，分别处理模型已有较高把握和继续计算也难以答对的情形。在所测任务中，作者报告该规则能在给定风险目标下节约计算。 |

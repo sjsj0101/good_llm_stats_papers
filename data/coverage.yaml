@@ -784,7 +784,7 @@ coverage:
   venue_group: cs-conference
   year: 2026
   status: partial
-  included_count: 1
+  included_count: 7
   official_issue_audit_complete: false
   search_logs:
   - venue: ICLR
@@ -835,9 +835,35 @@ coverage:
     status: partial
     checked_on: '2026-11-25'
     notes: One official main paper verified from conference proceedings;not complete roster screening.
+  - venue: ICLR
+    checked_on: '2027-01-02'
+    years:
+    - 2026
+    queries:
+    - 'Noisy but Valid: Robust Statistical Evaluation of LLMs with Imperfect Judges'
+    - 'CoFact: Conformal Factuality Guarantees for Language Models under Covariate Shift'
+    - 'SAFER: Risk-Constrained Sample-then-Filter in Large Language Models'
+    - Multi-LLM Adaptive Conformal Inference for Reliable LLM Response
+    - 'Trained on Tokens, Calibrated on Concepts: The Emergence of Semantic Calibration in LLMs'
+    - Counterfactual LLM-based Framework for Measuring Rhetorical Style
+    source_urls:
+    - https://proceedings.iclr.cc/paper_files/paper/2026/hash/08a67eb74bfb9ded9e949dd52973e997-Abstract-Conference.html
+    - https://proceedings.iclr.cc/paper_files/paper/2026/hash/bd074b828bbd782d4bece89306caff84-Abstract-Conference.html
+    - https://proceedings.iclr.cc/paper_files/paper/2026/hash/582e9771ac8527cb6390e5e9444a0fee-Abstract-Conference.html
+    - https://proceedings.iclr.cc/paper_files/paper/2026/hash/b7971d31a7d5eb0f1eed2f8f6f368195-Abstract-Conference.html
+    - https://proceedings.iclr.cc/paper_files/paper/2026/hash/39b228b1a83232b14a1c81b0ed5a7a05-Abstract-Conference.html
+    - https://proceedings.iclr.cc/paper_files/paper/2026/hash/085b4b5d1f81ad9e057ad2b3de922ad4-Abstract-Conference.html
+    status: partial
+    notes: Checked six ICLR main papers on semantic calibration, conformal risk, judge error and text measurement against the proceedings and poster program. Targeted screening only.
   verified_article_urls:
   - https://proceedings.iclr.cc/paper_files/paper/2026/hash/d79ead018586772763ee1e486bd12b3a-Abstract-Conference.html
-  gap_zh: 2026-11-25定向补核MultiPPI，维持partial；原2026-09-09基线及既有条目核验日不变，不声称完整proceedings/track覆盖。
+  - https://proceedings.iclr.cc/paper_files/paper/2026/hash/08a67eb74bfb9ded9e949dd52973e997-Abstract-Conference.html
+  - https://proceedings.iclr.cc/paper_files/paper/2026/hash/bd074b828bbd782d4bece89306caff84-Abstract-Conference.html
+  - https://proceedings.iclr.cc/paper_files/paper/2026/hash/582e9771ac8527cb6390e5e9444a0fee-Abstract-Conference.html
+  - https://proceedings.iclr.cc/paper_files/paper/2026/hash/b7971d31a7d5eb0f1eed2f8f6f368195-Abstract-Conference.html
+  - https://proceedings.iclr.cc/paper_files/paper/2026/hash/39b228b1a83232b14a1c81b0ed5a7a05-Abstract-Conference.html
+  - https://proceedings.iclr.cc/paper_files/paper/2026/hash/085b4b5d1f81ad9e057ad2b3de922ad4-Abstract-Conference.html
+  gap_zh: 2027-01-02 定向增核 6 篇主会论文，累计 7 篇。完整论文集及其他分轨仍待筛查。
 - venue: AISTATS
   venue_group: cs-conference
   year: 2022

@@ -6633,3 +6633,300 @@
     paper_url: https://proceedings.mlr.press/v306/lu26am.html
     volume: 306
     pages: 81730–81751
+- work_id: w-9d6c2955af9e
+  title: 'Noisy but Valid: Robust Statistical Evaluation of LLMs with Imperfect Judges'
+  authors:
+  - Chen Feng
+  - Minghe Shen
+  - Ananth Balashankar
+  - Carsten Gerner-Beuerle
+  - Miguel Rodrigues
+  venue_group: cs-conference
+  venue: ICLR
+  year: 2026
+  track: main
+  publication_status: published
+  official_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/08a67eb74bfb9ded9e949dd52973e997-Abstract-Conference.html
+  paper_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/08a67eb74bfb9ded9e949dd52973e997-Abstract-Conference.html
+  doi: null
+  arxiv_id: null
+  openreview_id: hEhxreaLdU
+  topics:
+  - stats-inference
+  - uncertainty
+  summary_zh: 作者用少量人工标签估计自动评委的误判率，再检验模型的失败率是否低于指定上限。研究比较了校准误差对检验效力的影响。
+  llm_role_zh: 语言模型给出大量带误差的二元判断，人工标注用于校准。
+  method_zh: 根据真阳性率和假阳性率调整检验阈值，并计入这两个比率的估计误差。
+  evidence_basis: official-abstract
+  evidence_locator: 已核对 ICLR 2026 主会论文集和会议海报。本轮仅核读正式摘要。
+  scope_decision: include
+  decision_reason_zh: 把评委可靠性与第一类错误控制、检验效力联系起来。
+  limitations_zh: 结果取决于校准样本能否反映待评数据上的误判行为。未独立核验证明，无法据此认定任意评委都能提高检验效力。未复现实验。
+  verified_on: '2027-01-02'
+  discovered_via:
+  - web
+  source_urls:
+  - https://proceedings.iclr.cc/paper_files/paper/2026/hash/08a67eb74bfb9ded9e949dd52973e997-Abstract-Conference.html
+  - https://iclr.cc/virtual/2026/poster/10008079
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: abstract-only
+  estimand_zh: 相对于给定安全阈值的真实失败率。
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates: null
+  publication_records:
+  - venue: ICLR
+    year: 2026
+    track: main
+    publication_status: published
+    official_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/08a67eb74bfb9ded9e949dd52973e997-Abstract-Conference.html
+    paper_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/08a67eb74bfb9ded9e949dd52973e997-Abstract-Conference.html
+- work_id: w-c0935937e998
+  title: 'CoFact: Conformal Factuality Guarantees for Language Models under Covariate Shift'
+  authors:
+  - Zirui Hu
+  - Zheng Zhang
+  - Yingjie Wang
+  - Leszek Rutkowski
+  - Dacheng Tao
+  venue_group: cs-conference
+  venue: ICLR
+  year: 2026
+  track: main
+  publication_status: published
+  official_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/bd074b828bbd782d4bece89306caff84-Abstract-Conference.html
+  paper_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/bd074b828bbd782d4bece89306caff84-Abstract-Conference.html
+  doi: null
+  arxiv_id: null
+  openreview_id: eiBp7rsc3K
+  topics:
+  - uncertainty
+  - stats-inference
+  summary_zh: CoFact 针对提问分布随时间变化的情形，在线估计权重并重新校准事实过滤阈值。作者给出平均幻觉率偏离目标值的界。
+  llm_role_zh: 语言模型生成回答，算法据校准数据筛选回答中的陈述。
+  method_zh: 在线估计测试数据相对校准数据的密度比，以此加权共形校准样本。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: 已核对 ICLR 2026 主会论文集和会议海报。核读正式摘要及论文第 5、7–8 页的假设与定理 1。
+  scope_decision: include
+  decision_reason_zh: 直接研究分布变化下的事实性风险及其统计控制。
+  limitations_zh: 定理要求给定输入与回答后的标签分布稳定、密度比有界等条件。偏差界还取决于累计分布变化，不能逐条保证事实正确。未复现实验。
+  verified_on: '2027-01-02'
+  discovered_via:
+  - web
+  source_urls:
+  - https://proceedings.iclr.cc/paper_files/paper/2026/hash/bd074b828bbd782d4bece89306caff84-Abstract-Conference.html
+  - https://iclr.cc/virtual/2026/poster/10008295
+  - https://proceedings.iclr.cc/paper_files/paper/2026/file/bd074b828bbd782d4bece89306caff84-Paper-Conference.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: 跨轮次平均幻觉率与目标风险之间的差距。
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates: null
+  publication_records:
+  - venue: ICLR
+    year: 2026
+    track: main
+    publication_status: published
+    official_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/bd074b828bbd782d4bece89306caff84-Abstract-Conference.html
+    paper_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/bd074b828bbd782d4bece89306caff84-Abstract-Conference.html
+- work_id: w-cb6c7229eb77
+  title: 'SAFER: Risk-Constrained Sample-then-Filter in Large Language Models'
+  authors:
+  - Qingni Wang
+  - Yue Fan
+  - Xin Wang
+  venue_group: cs-conference
+  venue: ICLR
+  year: 2026
+  track: main
+  publication_status: published
+  official_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/582e9771ac8527cb6390e5e9444a0fee-Abstract-Conference.html
+  paper_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/582e9771ac8527cb6390e5e9444a0fee-Abstract-Conference.html
+  doi: null
+  arxiv_id: null
+  openreview_id: kJmLmOvwLC
+  topics:
+  - uncertainty
+  - stats-inference
+  summary_zh: 开放问答可能在抽样阶段就漏掉正确答案。SAFER 分别校准采样次数与过滤阈值，并在采样上限内无法满足风险要求时允许弃答。
+  llm_role_zh: 语言模型生成多个回答，过滤步骤基于不确定性筛掉部分候选。
+  method_zh: 用二项分布的精确置信界选择采样预算，再对可得到正确答案的校准样本使用共形风险控制。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: 已核对 ICLR 2026 主会论文集和会议海报。论文集和海报第三作者为 Xin Wang，论文首页署名 Xin Eric Wang。核读正式摘要及论文第 4、9–10 页的抽样风险、过滤与适用条件。
+  scope_decision: include
+  decision_reason_zh: 区分未采到正确答案与筛选时剔除正确答案两种失误。
+  limitations_zh: 结果依赖样本可交换性、采样上限和判断答案合格的规则。两个阶段对应不同风险，不能直接当成单次回答的准确率。未复现实验。
+  verified_on: '2027-01-02'
+  discovered_via:
+  - web
+  source_urls:
+  - https://proceedings.iclr.cc/paper_files/paper/2026/hash/582e9771ac8527cb6390e5e9444a0fee-Abstract-Conference.html
+  - https://iclr.cc/virtual/2026/poster/10007799
+  - https://proceedings.iclr.cc/paper_files/paper/2026/file/582e9771ac8527cb6390e5e9444a0fee-Paper-Conference.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: 候选集遗漏合格答案的风险及过滤造成的额外遗漏风险。
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates: null
+  publication_records:
+  - venue: ICLR
+    year: 2026
+    track: main
+    publication_status: published
+    official_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/582e9771ac8527cb6390e5e9444a0fee-Abstract-Conference.html
+    paper_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/582e9771ac8527cb6390e5e9444a0fee-Abstract-Conference.html
+- work_id: w-724b58777a32
+  title: Multi-LLM Adaptive Conformal Inference for Reliable LLM Response
+  authors:
+  - Kangjun Noh
+  - Seongchan Lee
+  - Ilmun Kim
+  - Kyungwoo Song
+  venue_group: cs-conference
+  venue: ICLR
+  year: 2026
+  track: main
+  publication_status: published
+  official_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/b7971d31a7d5eb0f1eed2f8f6f368195-Abstract-Conference.html
+  paper_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/b7971d31a7d5eb0f1eed2f8f6f368195-Abstract-Conference.html
+  doi: null
+  arxiv_id: null
+  openreview_id: opuQH9Xyu9
+  topics:
+  - uncertainty
+  summary_zh: MACI 合并多个模型对陈述的评分，并按组校准筛选标准。作者在所测任务中报告，在达到目标覆盖率时能保留更多内容。
+  llm_role_zh: 不同语言模型为回答中的各项陈述提供事实性评分。
+  method_zh: 将陈述得分相乘并结合模型集成与分组共形校准。
+  evidence_basis: official-abstract
+  evidence_locator: 已核对 ICLR 2026 主会论文集和会议海报。本轮仅核读正式摘要。
+  scope_decision: include
+  decision_reason_zh: 同时考察分组覆盖要求和回答内容的保留程度。
+  limitations_zh: 覆盖结论取决于分组和校准条件，未逐项审计理论假设。组内校准无法逐句认证。未复现实验。
+  verified_on: '2027-01-02'
+  discovered_via:
+  - web
+  source_urls:
+  - https://proceedings.iclr.cc/paper_files/paper/2026/hash/b7971d31a7d5eb0f1eed2f8f6f368195-Abstract-Conference.html
+  - https://iclr.cc/virtual/2026/poster/10007370
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: abstract-only
+  estimand_zh: 分组覆盖率与过滤后保留的内容比例。
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates: null
+  publication_records:
+  - venue: ICLR
+    year: 2026
+    track: main
+    publication_status: published
+    official_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/b7971d31a7d5eb0f1eed2f8f6f368195-Abstract-Conference.html
+    paper_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/b7971d31a7d5eb0f1eed2f8f6f368195-Abstract-Conference.html
+- work_id: w-ab0843c1b96b
+  title: 'Trained on Tokens, Calibrated on Concepts: The Emergence of Semantic Calibration in LLMs'
+  authors:
+  - Preetum Nakkiran
+  - Arwen Bradley
+  - Adam Golinski
+  - Eugene Ndiaye
+  - Michael Kirchhof
+  - Sinead Williamson
+  venue_group: cs-conference
+  venue: ICLR
+  year: 2026
+  track: main
+  publication_status: published
+  official_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/39b228b1a83232b14a1c81b0ed5a7a05-Abstract-Conference.html
+  paper_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/39b228b1a83232b14a1c81b0ed5a7a05-Abstract-Conference.html
+  doi: null
+  arxiv_id: null
+  openreview_id: 0sCyk9Tr5J
+  topics:
+  - uncertainty
+  - statistical-theory
+  summary_zh: 论文将含义相近的回答归为一类，考察模型给该类答案的置信度与实际正确率能否对应。作者发现，指令微调和链式推理会改变所测任务上的校准表现。
+  llm_role_zh: 比较基础模型和经过指令微调的模型对回答语义分布的预测。
+  method_zh: 按等价类定义校准，分析局部损失最优性与生成前预测答案分布的关系。
+  evidence_basis: official-abstract
+  evidence_locator: 已核对 ICLR 2026 主会论文集和会议海报。本轮仅核读正式摘要。
+  scope_decision: include
+  decision_reason_zh: 给出语义层面可检验的校准定义与机制。
+  limitations_zh: 结论限于论文的采样方式、语义分组和问答任务。未逐条核验理论推导。未复现实验。
+  verified_on: '2027-01-02'
+  discovered_via:
+  - web
+  source_urls:
+  - https://proceedings.iclr.cc/paper_files/paper/2026/hash/39b228b1a83232b14a1c81b0ed5a7a05-Abstract-Conference.html
+  - https://iclr.cc/virtual/2026/poster/10011892
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: abstract-only
+  estimand_zh: 按语义等价类汇总的预测置信度与正确频率之差。
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates: null
+  publication_records:
+  - venue: ICLR
+    year: 2026
+    track: main
+    publication_status: published
+    official_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/39b228b1a83232b14a1c81b0ed5a7a05-Abstract-Conference.html
+    paper_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/39b228b1a83232b14a1c81b0ed5a7a05-Abstract-Conference.html
+- work_id: w-1b82009c43cf
+  title: Counterfactual LLM-based Framework for Measuring Rhetorical Style
+  authors:
+  - Jingyi Qiu
+  - Hong Chen
+  - Zongyi Li
+  venue_group: cs-conference
+  venue: ICLR
+  year: 2026
+  track: main
+  publication_status: published
+  official_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/085b4b5d1f81ad9e057ad2b3de922ad4-Abstract-Conference.html
+  paper_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/085b4b5d1f81ad9e057ad2b3de922ad4-Abstract-Conference.html
+  doi: null
+  arxiv_id: null
+  openreview_id: fiohEI16sf
+  topics:
+  - stats-inference
+  summary_zh: 研究让多个模型角色围绕同一研究内容改写，再将成对风格判断转成量表。作者将量表与人工判断比较，并在会议投稿样本中研究措辞和后续关注度的关联。
+  llm_role_zh: 模型生成风格不同的参照文本并充当评委。
+  method_zh: 用 Bradley–Terry 模型汇总成对比较，检查不同写作角色下结果是否稳定。
+  evidence_basis: abstract-and-selected-full-text
+  evidence_locator: 已核对 ICLR 2026 主会论文集和会议海报。核读正式摘要及论文第 1–2 页的反事实改写与成对比较设计。
+  scope_decision: include
+  decision_reason_zh: 将语言模型判断转化为可比较的潜在特质估计，并检验测量稳定性。
+  limitations_zh: 改写可能改变信息量，评委也可能偏向某些措辞。与后续关注度的相关性不足以识别文风的因果作用。未复现实验。
+  verified_on: '2027-01-02'
+  discovered_via:
+  - web
+  source_urls:
+  - https://proceedings.iclr.cc/paper_files/paper/2026/hash/085b4b5d1f81ad9e057ad2b3de922ad4-Abstract-Conference.html
+  - https://iclr.cc/virtual/2026/poster/10008211
+  - https://proceedings.iclr.cc/paper_files/paper/2026/file/085b4b5d1f81ad9e057ad2b3de922ad4-Paper-Conference.pdf
+  code_url: null
+  verification_status: official-record-checked
+  fulltext_status: available-partially-read
+  estimand_zh: 给定研究内容后论文措辞的相对修辞强度。
+  assumptions_zh: null
+  guarantee_zh: null
+  datasets: null
+  publication_dates: null
+  publication_records:
+  - venue: ICLR
+    year: 2026
+    track: main
+    publication_status: published
+    official_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/085b4b5d1f81ad9e057ad2b3de922ad4-Abstract-Conference.html
+    paper_url: https://proceedings.iclr.cc/paper_files/paper/2026/hash/085b4b5d1f81ad9e057ad2b3de922ad4-Abstract-Conference.html
